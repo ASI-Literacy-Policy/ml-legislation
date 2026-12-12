@@ -166,6 +166,8 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
 .ex-controls .grp:first-child{margin-left:0}
 .ex-controls .drow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;width:100%}
 .ex-controls .drow .grp{min-width:74px;margin-left:0}
+.ex-controls .dnote{font-size:12.5px;color:var(--muted)}
+.ex-controls .dclear{font:600 12px 'Source Sans 3',sans-serif;border:none;background:none;color:var(--blue-deep);text-decoration:underline;cursor:pointer;margin-left:6px}
 .ex-controls input[type=range]{width:min(360px,70vw);accent-color:var(--blue-deep)}
 .ex-controls .yr{font-family:'Playfair Display',Georgia,serif;font-size:22px;color:var(--blue-deep);min-width:60px;font-variant-numeric:tabular-nums}
 .ex-controls .play{font:600 13px 'Source Sans 3',sans-serif;padding:6px 12px;border-radius:6px;border:1px solid var(--blue-deep);background:var(--white);color:var(--blue-deep);cursor:pointer}
@@ -479,7 +481,11 @@ var DOM=[["Student Protections","sys"],["Funding","sys"],["Accountability","sys"
 var CL={b:["Broader ML Integration","#0C447C","#fff"],s:["Limited, Some Core","#C98A3C","#fff"],y:["Limited, Systemic Only","#F2E1C4","#5A4520"],n:["No ML Provisions","#E4E2DD","#8A8F96"]};
 var map=document.getElementById('tilemap'),leg=document.getElementById('ex-legend'),pan=document.getElementById('ex-panel'),ctl=document.getElementById('ex-controls');
 if(!map) return;
-var mode='class',dom=0,year=2025,sel=null,timer=null,tiles={};
+var mode='class',doms=[0],year=2025,sel=null,timer=null,tiles={};
+function has(s){return doms.length>0&&doms.every(function(i){return s.d[i]})}
+function dkind(){var k=doms.map(function(i){return DOM[i][1]});return k.every(function(x){return x==='core'})?'core':(k.every(function(x){return x==='sys'})?'sys':'mix')}
+function dcol(){return {core:'#2271B3',sys:'#C98A3C',mix:'#0C447C'}[dkind()]}
+function dnames(){return doms.map(function(i){return DOM[i][0]})}
 S.forEach(function(s){var b=document.createElement('button');b.type='button';b.className='tile';b.textContent=s.a;
   b.style.left=((s.c+(s.r%2?0.5:0)+0.03)/11.5*100)+'%';b.style.top=(s.r*0.75*1.1547/7.217*100)+'%';b.setAttribute('aria-label',s.n);
   b.addEventListener('mouseenter',function(){show(s)});b.addEventListener('focus',function(){show(s)});
@@ -488,7 +494,7 @@ S.forEach(function(s){var b=document.createElement('button');b.type='button';b.c
 map.addEventListener('mouseleave',function(){show(sel)});
 function colorFor(s){
   if(mode==='class') return CL[s.k];
-  if(mode==='domain'){ if(s.d[dom]) return DOM[dom][1]==='core'?['','#2271B3','#fff']:['','#C98A3C','#fff']; return ['','#E4E2DD','#8A8F96']; }
+  if(mode==='domain'){ if(has(s)) return ['',dcol(),'#fff']; return ['','#E4E2DD','#8A8F96']; }
   if(s.y&&s.y<=year) return ['','#0C447C','#fff']; return ['','#E4E2DD','#8A8F96'];
 }
 function paint(){S.forEach(function(s){var c=colorFor(s),b=tiles[s.a];b.style.background=c[1];b.style.color=c[2];b.classList.toggle('sel',sel===s);});legend();}
@@ -496,14 +502,15 @@ function count(fn){return S.filter(fn).length}
 function units(arr){var dc=arr.some(function(s){return s.a==='DC'});var n=arr.length-(dc?1:0);return dc?(n+' states and DC'):(n+' state'+(n===1?'':'s'))}
 function legend(){var h='';
   if(mode==='class'){['b','s','y','n'].forEach(function(k){h+='<span><i style="background:'+CL[k][1]+'"></i>'+CL[k][0]+' <b>'+count(function(s){return s.k===k})+'</b></span>'});}
-  else if(mode==='domain'){var n=count(function(s){return s.d[dom]});h='<span><i style="background:'+(DOM[dom][1]==='core'?'#2271B3':'#C98A3C')+'"></i>'+DOM[dom][0]+': <b>'+units(S.filter(function(s){return s.d[dom]}))+'</b></span><span><i style="background:#E4E2DD"></i>Not addressed</span>';}
+  else if(mode==='domain'){h=doms.length?'<span><i style="background:'+dcol()+'"></i>'+(doms.length>1?'All selected domains':dnames()[0])+': <b>'+units(S.filter(has))+'</b></span><span><i style="background:#E4E2DD"></i>'+(doms.length>1?'Not all':'Not addressed')+'</span>':'<span>Select one or more domains.</span>';}
   else {var by=count(function(s){return s.y&&s.y<=year}),nw=count(function(s){return s.y===year});
     h='<span><i style="background:#0C447C"></i>ML provisions by end of '+year+': <b>'+by+'</b> of 51</span><span><i style="background:#E4E2DD"></i>Not yet</span>';}
   leg.innerHTML=h;}
 function overview(){
   if(mode==='class') return '<h3>How Broadly Laws Reference MLs</h3><p class="sumlab">States and DC grouped by how many of the nine policy domains their literacy laws reach for multilingual learners, and whether any of those domains is in the instructional core.</p><div class="sum">'+count(function(s){return s.k!=='n'})+'</div><p class="sumlab">of 51 reference MLs in their literacy laws</p><p class="hint">Hover over or select a state for its profile.</p>';
-  if(mode==='domain'){var hs=S.filter(function(s){return s.d[dom]}),ns=hs.map(function(s){return s.n});
-    return '<h3>'+DOM[dom][0]+'</h3><p class="cl" style="color:'+(DOM[dom][1]==='core'?'#2271B3':'#854F0B')+'">'+(DOM[dom][1]==='core'?'Instructional core domain':'Systemic domain')+'</p><div class="sum">'+ns.length+'</div><p class="sumlab">'+(hs.some(function(s){return s.a==='DC'})?'states and DC':'states')+' with an ML provision in this domain</p><div class="names">'+ns.join(' · ')+'</div>';}
+  if(mode==='domain'){ if(!doms.length) return '<h3>By Policy Domain</h3><p class="sumlab">Select one or more domains. With several selected, the map shows only states whose literacy laws reference MLs in all of them.</p>';
+    var hs=S.filter(has),ns=hs.map(function(s){return s.n}),k=dkind();
+    return '<h3>'+(doms.length>1?dnames().join(' + '):dnames()[0])+'</h3><p class="cl" style="color:'+(k==='core'?'#2271B3':(k==='sys'?'#854F0B':'#0C447C'))+'">'+(doms.length>1?'All '+doms.length+' selected domains':(k==='core'?'Instructional core domain':'Systemic domain'))+'</p><div class="sum">'+ns.length+'</div><p class="sumlab">'+(hs.some(function(s){return s.a==='DC'})?'states and DC':(ns.length===1?'state':'states'))+' with ML provisions in '+(doms.length>1?'all selected domains':'this domain')+'</p><div class="names">'+(ns.length?ns.join(' · '):'None')+'</div>';}
   var by=S.filter(function(s){return s.y&&s.y<=year}),nw=S.filter(function(s){return s.y===year}).map(function(s){return s.n});
   return '<h3>By the End of '+year+'</h3><div class="sum">'+by.length+'</div><p class="sumlab">of 51 had literacy laws with ML provisions ('+Math.round(by.length/51*100)+'%)</p><div class="sub">First ML provision in '+year+'</div><div class="names">'+(nw.length?nw.join(' · '):'None')+'</div>';
 }
@@ -517,11 +524,12 @@ function show(s){
   h+='</ul><div class="sub">Systemic</div><ul>';DOM.forEach(function(d,i){if(d[1]==='sys')h+='<li class="'+(s.d[i]?'y ':'')+'sys"><span class="dot"></span>'+d[0]+'</li>'});
   h+='</ul>';pan.innerHTML=h;}
 function controls(){var h='';
-  if(mode==='domain'){h+='<div class="drow"><span class="grp">Core</span>';DOM.forEach(function(d,i){if(d[1]==='core')h+='<button type="button" class="dchip core'+(i===dom?' on':'')+'" data-i="'+i+'">'+d[0]+'</button>'});
-    h+='</div><div class="drow"><span class="grp">Systemic</span>';DOM.forEach(function(d,i){if(d[1]==='sys')h+='<button type="button" class="dchip sys'+(i===dom?' on':'')+'" data-i="'+i+'">'+d[0]+'</button>'});h+='</div>';}
+  if(mode==='domain'){h+='<div class="drow"><span class="grp">Core</span>';DOM.forEach(function(d,i){if(d[1]==='core')h+='<button type="button" class="dchip core'+(doms.indexOf(i)>-1?' on':'')+'" data-i="'+i+'" aria-pressed="'+(doms.indexOf(i)>-1)+'">'+d[0]+'</button>'});
+    h+='</div><div class="drow"><span class="grp">Systemic</span>';DOM.forEach(function(d,i){if(d[1]==='sys')h+='<button type="button" class="dchip sys'+(doms.indexOf(i)>-1?' on':'')+'" data-i="'+i+'" aria-pressed="'+(doms.indexOf(i)>-1)+'">'+d[0]+'</button>'});h+='</div><div class="drow"><span class="grp"></span><span class="dnote">Select several to see states that address all of them.'+(doms.length?' <button type="button" class="dclear">Clear</button>':'')+'</span></div>';}
   if(mode==='time'){h='<button type="button" class="play" id="ex-play">&#9654; Play</button><input type="range" id="ex-year" min="2019" max="2025" step="1" value="'+year+'" aria-label="Year"><span class="yr" id="ex-yr">'+year+'</span>';}
   ctl.innerHTML=h;
-  ctl.querySelectorAll('.dchip').forEach(function(b){b.addEventListener('click',function(){dom=+b.dataset.i;sel=null;controls();paint();show(null)})});
+  ctl.querySelectorAll('.dchip').forEach(function(b){b.addEventListener('click',function(){var i=+b.dataset.i,p=doms.indexOf(i);if(p>-1)doms.splice(p,1);else doms.push(i);doms.sort();sel=null;controls();paint();show(null)})});
+  var cl=ctl.querySelector('.dclear');if(cl)cl.addEventListener('click',function(){doms=[];sel=null;controls();paint();show(null)});
   var r=document.getElementById('ex-year');
   if(r){r.addEventListener('input',function(){stop();year=+r.value;document.getElementById('ex-yr').textContent=year;sel=null;paint();show(null)});
     document.getElementById('ex-play').addEventListener('click',function(){if(timer){stop();return;}year=2019;tick();timer=setInterval(function(){if(year>=2025){stop();return;}year++;tick()},1100);this.innerHTML='&#10074;&#10074; Pause';});}
