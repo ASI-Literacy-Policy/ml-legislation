@@ -492,16 +492,17 @@ function colorFor(s){
 }
 function paint(){S.forEach(function(s){var c=colorFor(s),b=tiles[s.a];b.style.background=c[1];b.style.color=c[2];b.classList.toggle('sel',sel===s);});legend();}
 function count(fn){return S.filter(fn).length}
+function units(arr){var dc=arr.some(function(s){return s.a==='DC'});var n=arr.length-(dc?1:0);return dc?(n+' states and DC'):(n+' state'+(n===1?'':'s'))}
 function legend(){var h='';
   if(mode==='class'){['b','s','y','n'].forEach(function(k){h+='<span><i style="background:'+CL[k][1]+'"></i>'+CL[k][0]+' <b>'+count(function(s){return s.k===k})+'</b></span>'});}
-  else if(mode==='domain'){var n=count(function(s){return s.d[dom]});h='<span><i style="background:'+(DOM[dom][1]==='core'?'#2271B3':'#C98A3C')+'"></i>'+DOM[dom][0]+' <b>'+n+'</b> states and DC</span><span><i style="background:#E4E2DD"></i>Not addressed</span>';}
+  else if(mode==='domain'){var n=count(function(s){return s.d[dom]});h='<span><i style="background:'+(DOM[dom][1]==='core'?'#2271B3':'#C98A3C')+'"></i>'+DOM[dom][0]+': <b>'+units(S.filter(function(s){return s.d[dom]}))+'</b></span><span><i style="background:#E4E2DD"></i>Not addressed</span>';}
   else {var by=count(function(s){return s.y&&s.y<=year}),nw=count(function(s){return s.y===year});
     h='<span><i style="background:#0C447C"></i>Before '+year+'</span><span><i style="background:#F5A623"></i>First ML provision in '+year+' <b>'+nw+'</b></span><span><i style="background:#E4E2DD"></i>Not yet</span><span>Total by end of '+year+': <b>'+by+'</b> of 51</span>';}
   leg.innerHTML=h;}
 function overview(){
   if(mode==='class') return '<h3>How Broadly Laws Reference MLs</h3><p class="sumlab">States and DC grouped by how many of the nine policy domains their literacy laws reach for multilingual learners, and whether any of those domains is in the instructional core.</p><div class="sum">'+count(function(s){return s.k!=='n'})+'</div><p class="sumlab">of 51 reference MLs in their literacy laws</p><p class="hint">Hover over or select a state for its profile.</p>';
-  if(mode==='domain'){var ns=S.filter(function(s){return s.d[dom]}).map(function(s){return s.n});
-    return '<h3>'+DOM[dom][0]+'</h3><p class="cl" style="color:'+(DOM[dom][1]==='core'?'#2271B3':'#854F0B')+'">'+(DOM[dom][1]==='core'?'Instructional core domain':'Systemic domain')+'</p><div class="sum">'+ns.length+'</div><p class="sumlab">states and DC with an ML provision in this domain</p><div class="names">'+ns.join(' · ')+'</div>';}
+  if(mode==='domain'){var hs=S.filter(function(s){return s.d[dom]}),ns=hs.map(function(s){return s.n});
+    return '<h3>'+DOM[dom][0]+'</h3><p class="cl" style="color:'+(DOM[dom][1]==='core'?'#2271B3':'#854F0B')+'">'+(DOM[dom][1]==='core'?'Instructional core domain':'Systemic domain')+'</p><div class="sum">'+ns.length+'</div><p class="sumlab">'+(hs.some(function(s){return s.a==='DC'})?'states and DC':'states')+' with an ML provision in this domain</p><div class="names">'+ns.join(' · ')+'</div>';}
   var by=S.filter(function(s){return s.y&&s.y<=year}),nw=S.filter(function(s){return s.y===year}).map(function(s){return s.n});
   return '<h3>By the End of '+year+'</h3><div class="sum">'+by.length+'</div><p class="sumlab">of 51 had literacy laws with ML provisions ('+Math.round(by.length/51*100)+'%)</p><div class="sub">First ML provision in '+year+'</div><div class="names">'+(nw.length?nw.join(' · '):'None')+'</div>';
 }
