@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="asi-icon.png"><link rel="apple-touch-icon" href="asi-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multilingual Learners in State Literacy Law (2019–2025) — Albert Shanker Institute</title>
+<meta name="description" content="How state literacy laws enacted between 2019 and 2025 address multilingual learners, and what the next generation of literacy laws could do.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue-deep:#0C447C; --blue-mid:#2271B3; --blue-light:#E6F1FB;
+  --amber:#F5A623; --amber-light:#FAEEDA; --bronze:#854F0B; --copper:#C98A3C;
+  --ink:#2B3340; --gray-text:#4A4F57; --muted:#6B7280;
+  --gray-light:#F3F2EF; --gray-border:#D8D6D0; --white:#FFFFFF; --paper:#FAF8F4;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+section{scroll-margin-top:12px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;color:var(--gray-text);background:var(--paper);line-height:1.6}
+a{color:var(--blue-deep)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+/* ASI header (shared with the rest of the site) */
+.asibar{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;background:#fff;
+  border-bottom:3px solid var(--blue-deep);box-shadow:inset 0 -6px 0 -3px var(--copper);padding:12px 24px}
+.asibrand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.asibrand img{display:block;height:44px;width:auto}
+.asibrand span{font:bold 11px -apple-system,Helvetica,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:var(--bronze);
+  line-height:1.35;border-left:2px solid var(--copper);padding-left:13px}
+.asinav{display:flex;gap:20px;flex-wrap:wrap}
+.asinav a{color:#1F4E79;text-decoration:none;font:13px Georgia,'Times New Roman',serif}
+.asinav a:hover{color:var(--blue-deep);text-decoration:underline}
+.asinav a.ext{color:var(--bronze)}
+.asinav a[aria-current="page"]{color:var(--blue-deep);font-weight:bold;border-bottom:2px solid var(--copper);padding-bottom:2px}
+
+/* Hero */
+.hero{background:var(--blue-deep);color:#fff;padding:4.5rem 32px 3.5rem}
+.hero h1{max-width:900px}
+.hero-inner{max-width:1176px;margin:0 auto}
+.kicker{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-bottom:1rem}
+.hero h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(28px,4.2vw,44px);font-weight:600;line-height:1.18;margin-bottom:.6rem;text-wrap:balance}
+.hero .sub{font-family:'Playfair Display',Georgia,serif;font-size:clamp(17px,2.2vw,22px);color:rgba(255,255,255,.82);margin-bottom:1.4rem;text-wrap:balance}
+.hero .byline{font-size:14px;color:rgba(255,255,255,.7);margin-bottom:2rem}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;border-top:1px solid rgba(255,255,255,.18);padding-top:1.5rem}
+.stat-n{font-family:'Playfair Display',Georgia,serif;font-size:30px;color:var(--amber);line-height:1;font-variant-numeric:tabular-nums}
+.stat-l{font-size:12px;color:rgba(255,255,255,.68);margin-top:6px;line-height:1.4}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:2rem}
+.btn{display:inline-block;font:600 14px 'Source Sans 3',sans-serif;padding:10px 18px;border-radius:6px;text-decoration:none}
+.btn.primary{background:var(--amber);color:#3A2300}
+.btn.primary[aria-disabled="true"]{background:rgba(255,255,255,.14);color:rgba(255,255,255,.7);cursor:default}
+.btn.ghost{border:1px solid rgba(255,255,255,.4);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.08)}
+
+/* Sections */
+section{max-width:1240px;margin:0 auto;padding:3rem 32px}
+section + section{border-top:1px solid var(--gray-border)}
+.skick{font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-mid);margin-bottom:.5rem}
+h2{font-family:'Playfair Display',Georgia,serif;font-size:24px;font-weight:600;color:var(--blue-deep);margin-bottom:.8rem;text-wrap:balance}
+section > p,.summary-text p{font-size:15.5px;line-height:1.7;max-width:none;margin-bottom:.9rem}
+.summary-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:start}
+.key-ideas{margin-top:1.6rem}
+.ki-label{font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--bronze);margin-bottom:.6rem}
+.ki-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ki-grid .premise{margin-top:0;max-width:none;display:flex;align-items:center}
+.ki-grid .premise p{font-size:18px;line-height:1.5}
+.ki-grid .premise strong{font-weight:600;color:var(--blue-deep)}
+
+/* Premise */
+.premise{max-width:900px;background:var(--white);border:1px solid var(--gray-border);border-left:4px solid var(--copper);padding:1.4rem 1.6rem;margin-top:1.2rem}
+.premise p{font-family:'Playfair Display',Georgia,serif;font-size:19px;line-height:1.5;color:var(--ink)}
+.premise p + p{font-family:'Source Sans 3',sans-serif;font-size:14.5px;color:var(--gray-text);margin-top:.8rem;line-height:1.65}
+
+/* Findings */
+.findings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:1.4rem}
+.finding{display:grid;grid-template-columns:1fr;gap:.6rem;align-items:start;background:var(--gray-light);border-radius:8px;padding:1rem 1.2rem}
+.finding .n{font-family:'Playfair Display',Georgia,serif;font-size:28px;line-height:1;color:var(--bronze);font-variant-numeric:tabular-nums}
+.finding .n small{display:block;font-family:'Source Sans 3',sans-serif;font-size:11px;color:var(--muted);margin-top:5px;letter-spacing:.02em}
+.finding p{font-size:14.5px;line-height:1.6}
+
+/* Domain bars */
+.domains{max-width:820px;margin:1.6rem auto 0;background:var(--white);border:1px solid var(--gray-border);border-radius:8px;padding:1.3rem 1.4rem}
+.domains h3{font-size:14px;font-weight:600;color:var(--blue-deep);margin-bottom:.2rem}
+.domains .note{font-size:12.5px;color:var(--muted);margin-bottom:1rem}
+.bar{display:grid;grid-template-columns:200px 1fr 34px;gap:10px;align-items:center;margin:6px 0;font-size:13.5px}
+.bar .track{height:14px;background:var(--gray-light);border-radius:2px;overflow:hidden}
+.bar .fill{height:100%;border-radius:2px}
+.bar.sys .fill{background:var(--copper)}
+.bar.core .fill{background:var(--blue-mid)}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;color:var(--ink)}
+.group-label{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:14px 0 4px}
+.group-label:first-of-type{margin-top:0}
+
+/* Classification */
+.classes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:1.4rem}
+.cls{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--gray-border);border-top:4px solid var(--c);border-radius:6px;padding:1rem 1.1rem}
+.cls .n{font-family:'Playfair Display',Georgia,serif;font-size:30px;color:var(--c);line-height:1}
+.cls h3{font-size:14.5px;color:var(--ink);margin:.4rem 0 .3rem}
+.cls p{font-size:13px;color:var(--muted);line-height:1.5}
+
+.classes-intro{margin-top:2rem}
+.classes-intro h3{font-family:'Playfair Display',Georgia,serif;font-size:18px;color:var(--blue-deep);margin-bottom:.4rem}
+.classes-intro p{font-size:14.5px;line-height:1.65}
+.classes-intro b{color:var(--ink);font-weight:600}
+.cls .unit{font-family:'Source Sans 3',sans-serif;font-size:12px;color:var(--muted);margin-left:8px;letter-spacing:.02em;vertical-align:middle}
+.cls .abbr{margin-top:auto!important;font-size:12.5px;line-height:1.7;font-weight:600;letter-spacing:.01em;color:var(--c);margin-top:.7rem;padding-top:.6rem;border-top:1px solid var(--gray-border)}
+.cls p{margin-bottom:.7rem;font-size:13.5px;color:var(--gray-text);line-height:1.55}
+.classes-note{font-size:13px;color:var(--muted);margin-top:.8rem}
+/* Figures */
+.figs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:1.2rem}
+.fig{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:6px;background:var(--white);border:1px solid var(--gray-border);border-radius:8px;padding:10px;transition:border-color .15s,box-shadow .15s}
+.fig:hover{border-color:var(--blue-mid);box-shadow:0 4px 16px rgba(34,113,179,.1)}
+.fig:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.fig .thumb{display:block;aspect-ratio:4/3;background:#fff;border:1px solid var(--gray-light);border-radius:4px;overflow:hidden}
+.fig img{width:100%;height:100%;object-fit:contain;display:block}
+.fl{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--bronze)}
+.ft{font-size:13px;line-height:1.4;color:var(--ink)}
+dialog#lightbox{border:none;border-radius:10px;padding:0;width:min(1200px,94vw);max-height:92vh;background:var(--white);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
+.lb-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:14px 18px;border-bottom:1px solid var(--gray-border)}
+.lb-head .fl{display:block;margin-bottom:2px}
+.lb-title{font-family:'Playfair Display',Georgia,serif;font-size:17px;color:var(--blue-deep);line-height:1.3}
+.lb-actions{display:flex;align-items:center;gap:14px;flex-shrink:0}
+.lb-actions a{font-size:13px;color:var(--blue-deep)}
+#lb-close{font-size:26px;line-height:1;background:none;border:none;cursor:pointer;color:var(--muted);padding:0 4px}
+.lb-body{overflow:auto;max-height:calc(92vh - 70px);padding:12px}
+.lb-body img{width:100%;height:auto;display:block}
+.carousel{margin-top:1.2rem}
+.car-stage{position:relative;background:var(--white);border:1px solid var(--gray-border);border-radius:10px;overflow:hidden}
+.car-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+.car-track::-webkit-scrollbar{display:none}
+.car-track:focus-visible{outline:3px solid var(--amber);outline-offset:-3px}
+.slide{flex:0 0 100%;scroll-snap-align:center;margin:0;padding:22px 72px 18px;display:flex;flex-direction:column;gap:12px}
+.slide-img{all:unset;cursor:zoom-in;display:flex;align-items:center;justify-content:center;height:min(560px,60vh);background:#fff}
+.slide-img:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.slide-img img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.slide figcaption{text-align:center;order:-1}
+.slide .fl{display:block;margin-bottom:2px}
+.cap-title{font-family:'Playfair Display',Georgia,serif;font-size:17px;color:var(--blue-deep);line-height:1.35}
+.car-btn{position:absolute;top:calc(50% - 30px);transform:translateY(-50%);z-index:2;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--gray-border);background:var(--white);color:var(--blue-deep);font-size:28px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.car-btn:hover{border-color:var(--blue-mid)}
+.car-btn:disabled{opacity:.35;cursor:default}
+.car-btn.prev{left:14px}.car-btn.next{right:14px}
+.car-thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,200px));justify-content:center;gap:12px;margin-top:12px}
+.cthumb{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px;border:2px solid transparent;border-radius:8px;background:var(--white)}
+.cthumb img{width:100%;aspect-ratio:4/3;object-fit:contain;display:block}
+.cthumb span{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.cthumb.on{border-color:var(--copper)}
+.cthumb.on span{color:var(--bronze)}
+.cthumb:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+@media(max-width:760px){.slide{padding:14px 14px 12px}.car-btn{display:none}.slide-img{height:46vh}.car-thumbs{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.cthumb span{font-size:9px}}
+/* Considerations */
+.cons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:1.4rem}
+.con{background:var(--white);border:1px solid var(--gray-border);border-radius:6px;padding:1.1rem 1.2rem}
+.con h3{font-family:'Playfair Display',Georgia,serif;font-size:17px;color:var(--blue-deep);margin-bottom:.4rem}
+.con p{font-size:13.5px;line-height:1.55}
+.con .ml{margin-top:.6rem;padding-top:.6rem;border-top:1px dashed var(--gray-border);font-size:13px;color:var(--ink)}
+.con .ml b{color:var(--bronze);font-weight:600}
+
+/* Next generation */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 32px;margin-top:1.2rem;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:36px 1fr;gap:12px;font-size:14.5px;line-height:1.6}
+.steps li strong{display:block;font-family:'Playfair Display',Georgia,serif;font-size:17px;font-weight:600;color:var(--blue-deep);margin-bottom:.3rem}
+.steps li::before{content:counter(s);font-family:'Playfair Display',Georgia,serif;font-size:22px;color:var(--copper);line-height:1.1}
+
+/* Explore */
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:1.4rem}
+.tool{display:flex;flex-direction:column;gap:.4rem;background:var(--white);border:1px solid var(--gray-border);border-radius:8px;
+  padding:1.2rem 1.3rem;text-decoration:none;color:inherit;transition:border-color .15s,box-shadow .15s}
+.tool:hover{border-color:var(--blue-mid);box-shadow:0 4px 16px rgba(34,113,179,.1)}
+.tag{font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--blue-deep);background:var(--blue-light);
+  padding:2px 7px;border-radius:4px;width:fit-content}
+.tool h3{font-family:'Playfair Display',Georgia,serif;font-size:17px;color:var(--blue-deep);line-height:1.3}
+.tool p{font-size:13px;color:var(--muted);line-height:1.5}
+
+/* Citation */
+.cite{background:var(--white);border:1px solid var(--gray-border);border-radius:6px;padding:1rem 1.2rem;font-size:14px;line-height:1.6;color:var(--ink)}
+.cite em{font-style:italic}
+
+.endmark{max-width:1240px;margin:0 auto;padding:26px 24px 46px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;border-top:1px solid var(--gray-border)}
+.endmark img{height:40px;width:auto;display:block}
+.endmark p{font-size:12.5px;line-height:1.6;color:#7A828A;max-width:560px}
+
+@media(max-width:1000px){
+  .cons{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .figs{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .classes,.cons,.tools,.findings,.steps,.summary-grid,.ki-grid{grid-template-columns:1fr}
+  .figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bar{grid-template-columns:120px 1fr 30px;font-size:12.5px}
+  .finding{grid-template-columns:1fr;gap:.4rem}
+  .asibar{padding:10px 16px}.asibrand img{height:34px}.asinav{gap:12px}.asinav a{font-size:12px}
+  .hero{padding:3rem 16px 2.5rem} section{padding:2.4rem 16px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="asibar">
+  <a class="asibrand" href="https://www.shankerinstitute.org/issues/literacy/rraa" target="_blank" rel="noopener">
+    <img src="asi-logo.png" alt="Albert Shanker Institute"><span>Reading Reform<br>Across America</span></a>
+  <nav class="asinav" aria-label="Site">
+    <a class="ext" href="https://www.shankerinstitute.org/issues/literacy/rraa" target="_blank" rel="noopener">RRAA Home &#8599;</a>
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="data-coding.html">Data &amp; Coding</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="kicker">Albert Shanker Institute · December 2026</div>
+    <h1>The Urgency and Opportunity of Effective Beginning and Early Literacy Instruction for All</h1>
+    <p class="sub">Multilingual Learners in State Literacy Law (2019–2025)</p>
+    <p class="byline">Esther Quintero, Claude Goldenberg, Susan B. Neuman, and Kayla Reist</p>
+    <div class="stats">
+      <div><div class="stat-n">540+</div><div class="stat-l">state literacy laws enacted, 2019–2025</div></div>
+      <div><div class="stat-n">41</div><div class="stat-l">40 states and DC reference multilingual learners in their literacy laws</div></div>
+      <div><div class="stat-n">8</div><div class="stat-l">address MLs across most policy domains</div></div>
+    </div>
+    <div class="actions">
+      <a class="btn primary" aria-disabled="true" role="link">Full Report — coming soon</a>
+      <a class="btn ghost" href="table-3.html">Explore Laws &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<section id="summary">
+  <div class="skick">Executive summary</div>
+  <h2>How Fully Do State Reading Reforms Serve Multilingual Learners?</h2>
+  <p>Many states have taken important steps to align literacy policies with research on how children learn to read. This report asks how fully those reforms serve multilingual learners (MLs), who represent more than 5 million students nationwide. Drawing on a database of more than 540 state reading laws, we examine whether and how states incorporate MLs across nine domains of literacy legislation.</p>
+  <p>Passing a law is at best a first step in formulating policy, yet legislative statements create the framework within which state agencies, districts, schools, and teachers operate. The analysis examines statutory provisions, not their implementation or effects on student outcomes.</p>
+  <div class="key-ideas">
+    <div class="ki-label">Key ideas</div>
+    <div class="ki-grid">
+    <div class="premise">
+    <p>Multilingual learners need the <strong>same strong</strong> literacy instruction as all students, <strong>coordinated</strong> with English language development that draws on and extends their existing linguistic knowledge.</p>
+  </div>
+    <div class="premise">
+      <p>More states now name multilingual learners in their literacy laws, but few say <strong>how to teach</strong> reading to students who are learning English as they learn to read.</p>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section id="findings">
+  <div class="skick">Key findings</div>
+  <h2>More States Name Multilingual Learners. Few Say How to Teach Them to Read.</h2>
+  <div class="findings">
+    <div class="finding"><div class="n">3 → 8<small>in 10 jurisdictions</small></div>
+      <p>The share of the 50 states and DC whose literacy laws address multilingual learners rose from about three in ten in 2019 to eight in ten by the end of 2025.</p></div>
+    <div class="finding"><div class="n">8<small>states</small></div>
+      <p>Only eight states address MLs across a majority of the policy domains we track. The majority provide limited or no guidance on literacy instruction for MLs.</p></div>
+    <div class="finding"><div class="n">26 · 6<small>of 41 jurisdictions</small></div>
+      <p>All 40 states and DC that name MLs have laws on instruction for all students, yet only 26 reference MLs in instructional domains; just six do so in most or all.</p></div>
+  </div>
+
+  <div class="domains" role="figure" aria-label="States and DC referencing multilingual learners, by policy domain">
+    <h3>Where Laws Reference Multilingual Learners</h3>
+    <p class="note">Of the 40 states and DC that reference MLs, the number with an ML provision in each domain</p>
+    <div class="group-label">The system around instruction</div>
+    <div class="bar sys"><span>Student Protections</span><div class="track"><div class="fill" style="width:70.7%"></div></div><span class="v">29</span></div>
+    <div class="bar sys"><span>Funding</span><div class="track"><div class="fill" style="width:61%"></div></div><span class="v">25</span></div>
+    <div class="bar sys"><span>Accountability</span><div class="track"><div class="fill" style="width:41.5%"></div></div><span class="v">17</span></div>
+    <div class="group-label">The instructional core</div>
+    <div class="bar core"><span>Professional Development</span><div class="track"><div class="fill" style="width:34.1%"></div></div><span class="v">14</span></div>
+    <div class="bar core"><span>Teacher Preparation</span><div class="track"><div class="fill" style="width:29.3%"></div></div><span class="v">12</span></div>
+    <div class="bar core"><span>Assessment</span><div class="track"><div class="fill" style="width:24.4%"></div></div><span class="v">10</span></div>
+    <div class="bar core"><span>Instruction</span><div class="track"><div class="fill" style="width:19.5%"></div></div><span class="v">8</span></div>
+    <div class="bar core"><span>Resources and Staffing</span><div class="track"><div class="fill" style="width:14.6%"></div></div><span class="v">6</span></div>
+  </div>
+  <div class="classes-intro">
+    <h3>How We Grouped the 40 States and DC</h3>
+    <p>We coded ML provisions in nine policy domains. Five make up the <b>instructional core</b>: instruction, assessment and screening, teacher preparation, professional development, and targeted resources and staffing. Four are <b>systemic</b>, governing the systems around instruction: student protections and flexibility, funding, leadership and representation, and accountability. States and DC are grouped by how many domains their literacy laws reach and whether any of them is in the core. The grouping measures breadth, not strength.</p>
+  </div>
+  <div class="classes">
+    <div class="cls" style="--c:#0C447C"><div class="n">8<span class="unit">states</span></div><h3>Broader ML Integration</h3>
+      <p>Literacy laws reference MLs in five or more of the nine domains. Because only four domains are systemic, reaching five always includes the instructional core.</p><div class="abbr">California · Connecticut · Illinois · Michigan · Minnesota · Nevada · Ohio · Texas</div></div>
+    <div class="cls" style="--c:#2271B3"><div class="n">18<span class="unit">17 states and DC</span></div><h3>Limited, Some Core</h3>
+      <p>Laws reference MLs in four or fewer domains, at least one of them in the instructional core, for example a requirement that screeners be validated for multilingual learners, or professional development that names English learners.</p></div>
+    <div class="cls" style="--c:#C98A3C"><div class="n">15<span class="unit">states</span></div><h3>Limited, Systemic Only</h3>
+      <p>Laws reference MLs in four or fewer domains, all outside the core, such as retention exemptions, funding, or accountability. They acknowledge MLs without addressing how they are taught to read.</p></div>
+  </div>
+</section>
+
+<section id="figures">
+  <div class="skick">Report figures</div>
+  <div class="carousel" aria-roledescription="carousel" aria-label="Report figures">
+    <div class="car-stage">
+      <button type="button" class="car-btn prev" aria-label="Previous">&#8249;</button>
+      <div class="car-track" id="car-track" tabindex="0">
+      <figure class="slide" role="group" aria-roledescription="slide" aria-label="1 of 3: Figure 1">
+        <button class="fig slide-img" type="button" data-src="figures/figure-1-web.png" data-label="Figure 1" data-title="Jurisdictions by How Broadly Their Literacy Legislation References Multilingual Learners, 2019–2025" aria-label="View Figure 1 full size">
+          <img src="figures/figure-1-web.png" alt="Figure 1: Jurisdictions by How Broadly Their Literacy Legislation References Multilingual Learners, 2019–2025" loading="lazy">
+        </button>
+        <figcaption><span class="fl">Figure 1</span><span class="cap-title">Jurisdictions by How Broadly Their Literacy Legislation References Multilingual Learners, 2019–2025</span></figcaption>
+      </figure>
+      <figure class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3: Figure 2">
+        <button class="fig slide-img" type="button" data-src="figures/figure-2-web.png" data-label="Figure 2" data-title="Jurisdictions by Number of Instructional Core and Systemic Domains in Which Their Literacy Laws Reference MLs, 2019–2025" aria-label="View Figure 2 full size">
+          <img src="figures/figure-2-web.png" alt="Figure 2: Jurisdictions by Number of Instructional Core and Systemic Domains in Which Their Literacy Laws Reference MLs, 2019–2025" loading="lazy">
+        </button>
+        <figcaption><span class="fl">Figure 2</span><span class="cap-title">Jurisdictions by Number of Instructional Core and Systemic Domains in Which Their Literacy Laws Reference MLs, 2019–2025</span></figcaption>
+      </figure>
+      <figure class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3: Figure 3">
+        <button class="fig slide-img" type="button" data-src="figures/figure-3-web.png" data-label="Figure 3" data-title="Number of Jurisdictions Whose Literacy Legislation Addresses Each Domain, 2019–2025" aria-label="View Figure 3 full size">
+          <img src="figures/figure-3-web.png" alt="Figure 3: Number of Jurisdictions Whose Literacy Legislation Addresses Each Domain, 2019–2025" loading="lazy">
+        </button>
+        <figcaption><span class="fl">Figure 3</span><span class="cap-title">Number of Jurisdictions Whose Literacy Legislation Addresses Each Domain, 2019–2025</span></figcaption>
+      </figure>
+      </div>
+      <button type="button" class="car-btn next" aria-label="Next">&#8250;</button>
+    </div>
+    <div class="car-thumbs">
+      <button type="button" class="cthumb" data-i="0" aria-label="Go to Figure 1"><img src="figures/figure-1-web-thumb.png" alt=""><span>Figure 1</span></button>
+      <button type="button" class="cthumb" data-i="1" aria-label="Go to Figure 2"><img src="figures/figure-2-web-thumb.png" alt=""><span>Figure 2</span></button>
+      <button type="button" class="cthumb" data-i="2" aria-label="Go to Figure 3"><img src="figures/figure-3-web-thumb.png" alt=""><span>Figure 3</span></button>
+    </div>
+  </div>
+</section>
+
+<dialog id="lightbox" aria-label="Figure viewer">
+  <div class="lb-head"><div><span class="fl" id="lb-label"></span><span class="lb-title" id="lb-title"></span></div>
+    <div class="lb-actions"><a id="lb-open" href="#" target="_blank" rel="noopener">Open image &#8599;</a><button type="button" id="lb-close" aria-label="Close">&times;</button></div></div>
+  <div class="lb-body"><img id="lb-img" alt=""></div>
+</dialog>
+
+<section id="considerations">
+  <div class="skick">Policy considerations</div>
+  <h2>Six Areas Where Literacy Policy Could Be Strengthened</h2>
+  <p>Each consideration addresses all students and what multilingual learners specifically need. Not every consideration belongs in statutory text: legislation can set a shared direction and provide resources, while state agencies, researchers, educators, and their professional organizations develop more detailed guidance.</p>
+  <div class="cons">
+    <div class="con"><h3>Early Literacy Instruction</h3>
+      <p>Language and literacy develop together from before kindergarten. Phonics and phonemic awareness work alongside vocabulary, morphology, syntax, and writing.</p>
+      <p class="ml"><b>For MLs:</b> coordinate literacy and English language development from school entry, building on the home language.</p></div>
+    <div class="con"><h3>Digital Technology</h3>
+      <p>Effects are modest and variable, and print stays central in the early grades. Teachers should decide how tools are used, guided by instructional goals.</p>
+      <p class="ml"><b>For MLs:</b> multimedia that builds background knowledge may help; the quality of digital experiences matters as much as access.</p></div>
+    <div class="con"><h3>Screening and Progress Monitoring</h3>
+      <p>Screening is only as valuable as what follows it: progress monitoring and responsive, tiered support for the students who need it.</p>
+      <p class="ml"><b>For MLs:</b> reading difficulty and developing English can look alike, so read results alongside English proficiency and schooling.</p></div>
+    <div class="con"><h3>Educator Knowledge and Supports</h3>
+      <p>Invest in educators throughout their careers, from preparation to coaching. A shared foundation strengthens rather than replaces professional judgment.</p>
+      <p class="ml"><b>For MLs:</b> knowledge of literacy and second-language acquisition should not reside only with ESL and bilingual specialists.</p></div>
+    <div class="con"><h3>Families, Communities, and Systems</h3>
+      <p>Expand access to books and language-rich experiences, fund mandates, and track whether materials, training, and screening reach students.</p>
+      <p class="ml"><b>For MLs:</b> communicate with families in their preferred languages, with practical ways to support reading at home.</p></div>
+    <div class="con"><h3>Bilingual Education for All</h3>
+      <p>Bilingual education does not impede learning English, and the quality of instruction matters more than the language of instruction.</p>
+      <p class="ml"><b>For all students:</b> where resources allow, expand access to long-term bilingual education that builds bilingualism and biliteracy.</p></div>
+  </div>
+</section>
+
+<section id="next">
+  <div class="skick">Looking ahead</div>
+  <h2>Toward a Next Generation of Literacy Laws</h2>
+  <ol class="steps">
+    <li><span><strong>Address MLs within the broader literacy framework.</strong> States whose literacy laws give little attention to MLs, or treat them as wholly separate from other students, can learn from states with broader coverage. A promising direction is to attend not only to protections and system supports but also to the core instructional experiences that shape MLs’ literacy development.</span></li>
+    <li><span><strong>Close the gaps using evidence from within each state.</strong> Every state can examine the gap between its literacy policies and the report’s considerations. That analysis should draw on implementation evidence, such as whether teacher preparation connects reading with English language development, and educators should help lead it. No one state’s model is a blueprint for all.</span></li>
+    <li><span><strong>Use legislation to build coherence.</strong> Legislation may work better as a tool for promoting coherence across state literacy efforts than as a prescription for classroom practice: a few research-grounded principles that guide the evaluation of materials, professional learning, and assessment, while leaving districts and teachers room to choose among programs.</span></li>
+    <li><span><strong>Expand bilingual education for all.</strong> Given the cultural, economic, and vocational benefits of bilingualism, schools could expand access to long-term bilingual education for all students where resources allow. It does not impede learning English, and it builds bilingualism and biliteracy for MLs and English-only students alike.</span></li>
+  </ol>
+</section>
+
+<section id="cite">
+  <div class="skick">Suggested citation</div>
+  <p class="cite">Quintero, E., Goldenberg, C., Neuman, S. B., &amp; Reist, K. (2026). <em>The urgency and opportunity of effective beginning and early literacy instruction for all: Multilingual learners in state literacy law (2019–2025)</em>. Albert Shanker Institute.</p>
+</section>
+
+<div class="endmark">
+  <a href="https://www.shankerinstitute.org/issues/literacy/rraa" target="_blank" rel="noopener"><img src="asi-logo.png" alt="Albert Shanker Institute"></a>
+  <p>Reading Reform Across America · Multilingual learners in state literacy law, 2019–2025.<br>
+  Source: ASI Legislation Database, Albert Shanker Institute.</p>
+</div>
+
+<script>
+(function(){
+  var d=document.getElementById('lightbox'); if(!d||!d.showModal) return;
+  var img=document.getElementById('lb-img'), lab=document.getElementById('lb-label'), ti=document.getElementById('lb-title'), op=document.getElementById('lb-open');
+  document.querySelectorAll('.fig').forEach(function(b){
+    b.addEventListener('click',function(){
+      img.src=b.dataset.src; img.alt=b.dataset.label+': '+b.dataset.title;
+      lab.textContent=b.dataset.label; ti.textContent=b.dataset.title; op.href=b.dataset.src; d.showModal();
+    });
+  });
+  document.getElementById('lb-close').addEventListener('click',function(){d.close();});
+  d.addEventListener('click',function(e){ if(e.target===d) d.close(); });
+})();
+</script>
+<script>
+(function(){
+  var tr=document.getElementById('car-track'); if(!tr) return;
+  var slides=tr.querySelectorAll('.slide'), th=document.querySelectorAll('.cthumb'),
+      prev=document.querySelector('.car-btn.prev'), next=document.querySelector('.car-btn.next'), cur=0;
+  function go(i){ i=Math.max(0,Math.min(slides.length-1,i)); tr.scrollTo({left:i*tr.clientWidth}); }
+  function mark(){ cur=Math.round(tr.scrollLeft/tr.clientWidth);
+    th.forEach(function(b,i){b.classList.toggle('on',i===cur); b.setAttribute('aria-current',i===cur?'true':'false');});
+    prev.disabled=cur===0; next.disabled=cur===slides.length-1; }
+  prev.addEventListener('click',function(){go(cur-1);}); next.addEventListener('click',function(){go(cur+1);});
+  th.forEach(function(b){b.addEventListener('click',function(){go(+b.dataset.i);});});
+  tr.addEventListener('scroll',function(){clearTimeout(tr._t); tr._t=setTimeout(mark,60);});
+  tr.addEventListener('keydown',function(e){ if(e.key==='ArrowRight'){e.preventDefault();go(cur+1);} if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1);} });
+  window.addEventListener('resize',function(){go(cur);});
+  mark();
+})();
+</script>
+</body>
+</html>
