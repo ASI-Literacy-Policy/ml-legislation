@@ -488,7 +488,7 @@ map.addEventListener('mouseleave',function(){show(sel)});
 function colorFor(s){
   if(mode==='class') return CL[s.k];
   if(mode==='domain'){ if(s.d[dom]) return DOM[dom][1]==='core'?['','#2271B3','#fff']:['','#C98A3C','#fff']; return ['','#E4E2DD','#8A8F96']; }
-  if(s.y&&s.y<year) return ['','#0C447C','#fff']; if(s.y===year) return ['','#F5A623','#3A2300']; return ['','#E4E2DD','#8A8F96'];
+  if(s.y&&s.y<=year) return ['','#0C447C','#fff']; return ['','#E4E2DD','#8A8F96'];
 }
 function paint(){S.forEach(function(s){var c=colorFor(s),b=tiles[s.a];b.style.background=c[1];b.style.color=c[2];b.classList.toggle('sel',sel===s);});legend();}
 function count(fn){return S.filter(fn).length}
@@ -497,7 +497,7 @@ function legend(){var h='';
   if(mode==='class'){['b','s','y','n'].forEach(function(k){h+='<span><i style="background:'+CL[k][1]+'"></i>'+CL[k][0]+' <b>'+count(function(s){return s.k===k})+'</b></span>'});}
   else if(mode==='domain'){var n=count(function(s){return s.d[dom]});h='<span><i style="background:'+(DOM[dom][1]==='core'?'#2271B3':'#C98A3C')+'"></i>'+DOM[dom][0]+': <b>'+units(S.filter(function(s){return s.d[dom]}))+'</b></span><span><i style="background:#E4E2DD"></i>Not addressed</span>';}
   else {var by=count(function(s){return s.y&&s.y<=year}),nw=count(function(s){return s.y===year});
-    h='<span><i style="background:#0C447C"></i>Before '+year+'</span><span><i style="background:#F5A623"></i>First ML provision in '+year+' <b>'+nw+'</b></span><span><i style="background:#E4E2DD"></i>Not yet</span><span>Total by end of '+year+': <b>'+by+'</b> of 51</span>';}
+    h='<span><i style="background:#0C447C"></i>ML provisions by end of '+year+': <b>'+by+'</b> of 51</span><span><i style="background:#E4E2DD"></i>Not yet</span>';}
   leg.innerHTML=h;}
 function overview(){
   if(mode==='class') return '<h3>How Broadly Laws Reference MLs</h3><p class="sumlab">States and DC grouped by how many of the nine policy domains their literacy laws reach for multilingual learners, and whether any of those domains is in the instructional core.</p><div class="sum">'+count(function(s){return s.k!=='n'})+'</div><p class="sumlab">of 51 reference MLs in their literacy laws</p><p class="hint">Hover over or select a state for its profile.</p>';
