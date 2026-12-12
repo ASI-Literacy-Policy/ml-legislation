@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="asi-icon.png"><link rel="apple-touch-icon" href="asi-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Executive Summary · Multilingual Learners in State Literacy Law</title>
+<meta name="description" content="Executive summary of the Albert Shanker Institute report on multilingual learners in state literacy law, 2019–2025.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue-deep:#0C447C; --blue-mid:#2271B3; --blue-light:#E6F1FB;
+  --amber:#F5A623; --amber-light:#FAEEDA; --bronze:#854F0B; --copper:#C98A3C;
+  --ink:#2B3340; --gray-text:#4A4F57; --muted:#6B7280;
+  --gray-light:#F3F2EF; --gray-border:#D8D6D0; --white:#FFFFFF; --paper:#FAF8F4;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+section{scroll-margin-top:12px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;color:var(--gray-text);background:var(--paper);line-height:1.6}
+a{color:var(--blue-deep)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+/* ASI header (shared with the rest of the site) */
+.asibar{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;background:#fff;
+  border-bottom:3px solid var(--blue-deep);box-shadow:inset 0 -6px 0 -3px var(--copper);padding:12px 24px}
+.asibrand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.asibrand img{display:block;height:44px;width:auto}
+.asibrand span{font:bold 11px -apple-system,Helvetica,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:var(--bronze);
+  line-height:1.35;border-left:2px solid var(--copper);padding-left:13px}
+.asinav{display:flex;gap:20px;flex-wrap:wrap}
+.asinav a{color:#1F4E79;text-decoration:none;font:13px Georgia,'Times New Roman',serif}
+.asinav a:hover{color:var(--blue-deep);text-decoration:underline}
+.asinav a.ext{color:var(--bronze)}
+.asinav a[aria-current="page"]{color:var(--blue-deep);font-weight:bold;border-bottom:2px solid var(--copper);padding-bottom:2px}
+
+/* Hero */
+.hero{background:var(--blue-deep);color:#fff;padding:4.5rem 32px 3.5rem}
+.hero h1{max-width:900px}
+.hero-inner{max-width:1176px;margin:0 auto}
+.kicker{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-bottom:1rem}
+.hero h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(28px,4.2vw,44px);font-weight:600;line-height:1.18;margin-bottom:.6rem;text-wrap:balance}
+.hero .sub{font-family:'Playfair Display',Georgia,serif;font-size:clamp(17px,2.2vw,22px);color:rgba(255,255,255,.82);margin-bottom:1.4rem;text-wrap:balance}
+.hero .byline{font-size:14px;color:rgba(255,255,255,.7);margin-bottom:2rem}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;border-top:1px solid rgba(255,255,255,.18);padding-top:1.5rem}
+.stat-n{font-family:'Playfair Display',Georgia,serif;font-size:30px;color:var(--amber);line-height:1;font-variant-numeric:tabular-nums}
+.stat-l{font-size:12px;color:rgba(255,255,255,.68);margin-top:6px;line-height:1.4}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:2rem}
+.btn{display:inline-block;font:600 14px 'Source Sans 3',sans-serif;padding:10px 18px;border-radius:6px;text-decoration:none}
+.btn.primary{background:var(--amber);color:#3A2300}
+.btn.primary[aria-disabled="true"]{background:rgba(255,255,255,.14);color:rgba(255,255,255,.7);cursor:default}
+.btn.ghost{border:1px solid rgba(255,255,255,.4);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.08)}
+
+/* Sections */
+section{max-width:1240px;margin:0 auto;padding:3rem 32px}
+section + section{border-top:1px solid var(--gray-border)}
+.skick{font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-mid);margin-bottom:.5rem}
+h2{font-family:'Playfair Display',Georgia,serif;font-size:24px;font-weight:600;color:var(--blue-deep);margin-bottom:.8rem;text-wrap:balance}
+section > p,.summary-text p{font-size:15.5px;line-height:1.7;max-width:none;margin-bottom:.9rem}
+.summary-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:start}
+.key-ideas{margin-top:1.6rem}
+.ki-label{font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--bronze);margin-bottom:.6rem}
+.ki-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ki-grid .premise{margin-top:0;max-width:none;display:flex;align-items:center}
+.ki-grid .premise p{font-size:18px;line-height:1.5}
+.ki-grid .premise strong{font-weight:600;color:var(--blue-deep)}
+
+/* Premise */
+.premise{max-width:900px;background:var(--white);border:1px solid var(--gray-border);border-left:4px solid var(--copper);padding:1.4rem 1.6rem;margin-top:1.2rem}
+.premise p{font-family:'Playfair Display',Georgia,serif;font-size:19px;line-height:1.5;color:var(--ink)}
+.premise p + p{font-family:'Source Sans 3',sans-serif;font-size:14.5px;color:var(--gray-text);margin-top:.8rem;line-height:1.65}
+
+/* Findings */
+.findings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:1.4rem}
+.finding{display:grid;grid-template-columns:1fr;gap:.6rem;align-items:start;background:var(--gray-light);border-radius:8px;padding:1rem 1.2rem}
+.finding .n{font-family:'Playfair Display',Georgia,serif;font-size:28px;line-height:1;color:var(--bronze);font-variant-numeric:tabular-nums}
+.finding .n small{display:block;font-family:'Source Sans 3',sans-serif;font-size:11px;color:var(--muted);margin-top:5px;letter-spacing:.02em}
+.finding p{font-size:14.5px;line-height:1.6}
+
+/* Domain bars */
+.domains{max-width:820px;margin:1.6rem auto 0;background:var(--white);border:1px solid var(--gray-border);border-radius:8px;padding:1.3rem 1.4rem}
+.domains h3{font-size:14px;font-weight:600;color:var(--blue-deep);margin-bottom:.2rem}
+.domains .note{font-size:12.5px;color:var(--muted);margin-bottom:1rem}
+.bar{display:grid;grid-template-columns:200px 1fr 34px;gap:10px;align-items:center;margin:6px 0;font-size:13.5px}
+.bar .track{height:14px;background:var(--gray-light);border-radius:2px;overflow:hidden}
+.bar .fill{height:100%;border-radius:2px}
+.bar.sys .fill{background:var(--copper)}
+.bar.core .fill{background:var(--blue-mid)}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;color:var(--ink)}
+.group-label{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:14px 0 4px}
+.group-label:first-of-type{margin-top:0}
+
+/* Classification */
+.classes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:1.4rem}
+.cls{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--gray-border);border-top:4px solid var(--c);border-radius:6px;padding:1rem 1.1rem}
+.cls .n{font-family:'Playfair Display',Georgia,serif;font-size:30px;color:var(--c);line-height:1}
+.cls h3{font-size:14.5px;color:var(--ink);margin:.4rem 0 .3rem}
+.cls p{font-size:13px;color:var(--muted);line-height:1.5}
+
+.classes-intro{margin-top:2rem}
+.classes-intro h3{font-family:'Playfair Display',Georgia,serif;font-size:18px;color:var(--blue-deep);margin-bottom:.4rem}
+.classes-intro p{font-size:14.5px;line-height:1.65}
+.classes-intro b{color:var(--ink);font-weight:600}
+.cls .unit{font-family:'Source Sans 3',sans-serif;font-size:12px;color:var(--muted);margin-left:8px;letter-spacing:.02em;vertical-align:middle}
+.cls .abbr{margin-top:auto!important;font-size:12.5px;line-height:1.7;font-weight:600;letter-spacing:.01em;color:var(--c);margin-top:.7rem;padding-top:.6rem;border-top:1px solid var(--gray-border)}
+.cls p{margin-bottom:.7rem;font-size:13.5px;color:var(--gray-text);line-height:1.55}
+.classes-note{font-size:13px;color:var(--muted);margin-top:.8rem}
+/* Figures */
+.figs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:1.2rem}
+.fig{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:6px;background:var(--white);border:1px solid var(--gray-border);border-radius:8px;padding:10px;transition:border-color .15s,box-shadow .15s}
+.fig:hover{border-color:var(--blue-mid);box-shadow:0 4px 16px rgba(34,113,179,.1)}
+.fig:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.fig .thumb{display:block;aspect-ratio:4/3;background:#fff;border:1px solid var(--gray-light);border-radius:4px;overflow:hidden}
+.fig img{width:100%;height:100%;object-fit:contain;display:block}
+.fl{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--bronze)}
+.ft{font-size:13px;line-height:1.4;color:var(--ink)}
+dialog#lightbox{border:none;border-radius:10px;padding:0;width:min(1200px,94vw);max-height:92vh;background:var(--white);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
+.lb-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:14px 18px;border-bottom:1px solid var(--gray-border)}
+.lb-head .fl{display:block;margin-bottom:2px}
+.lb-title{font-family:'Playfair Display',Georgia,serif;font-size:17px;color:var(--blue-deep);line-height:1.3}
+.lb-actions{display:flex;align-items:center;gap:14px;flex-shrink:0}
+.lb-actions a{font-size:13px;color:var(--blue-deep)}
+#lb-close{font-size:26px;line-height:1;background:none;border:none;cursor:pointer;color:var(--muted);padding:0 4px}
+.lb-body{overflow:auto;max-height:calc(92vh - 70px);padding:12px}
+.lb-body img{width:100%;height:auto;display:block}
+.carousel{margin-top:1.2rem}
+.car-stage{position:relative;background:var(--white);border:1px solid var(--gray-border);border-radius:10px;overflow:hidden}
+.car-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+.car-track::-webkit-scrollbar{display:none}
+.car-track:focus-visible{outline:3px solid var(--amber);outline-offset:-3px}
+.slide{flex:0 0 100%;scroll-snap-align:center;margin:0;padding:22px 72px 18px;display:flex;flex-direction:column;gap:12px}
+.slide-img{all:unset;cursor:zoom-in;display:flex;align-items:center;justify-content:center;height:min(560px,60vh);background:#fff}
+.slide-img:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.slide-img img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.slide figcaption{text-align:center;order:-1}
+.slide .fl{display:block;margin-bottom:2px}
+.cap-title{font-family:'Playfair Display',Georgia,serif;font-size:17px;color:var(--blue-deep);line-height:1.35}
+.car-btn{position:absolute;top:calc(50% - 30px);transform:translateY(-50%);z-index:2;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--gray-border);background:var(--white);color:var(--blue-deep);font-size:28px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.car-btn:hover{border-color:var(--blue-mid)}
+.car-btn:disabled{opacity:.35;cursor:default}
+.car-btn.prev{left:14px}.car-btn.next{right:14px}
+.car-thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,200px));justify-content:center;gap:12px;margin-top:12px}
+.cthumb{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px;border:2px solid transparent;border-radius:8px;background:var(--white)}
+.cthumb img{width:100%;aspect-ratio:4/3;object-fit:contain;display:block}
+.cthumb span{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.cthumb.on{border-color:var(--copper)}
+.cthumb.on span{color:var(--bronze)}
+.cthumb:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+@media(max-width:760px){.slide{padding:14px 14px 12px}.car-btn{display:none}.slide-img{height:46vh}.car-thumbs{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.cthumb span{font-size:9px}}
+/* Explore maps */
+.ex-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.2rem}
+.ex-tab{font:600 13.5px 'Source Sans 3',sans-serif;padding:8px 14px;border-radius:20px;border:1px solid var(--gray-border);background:var(--white);color:var(--ink);cursor:pointer}
+.ex-tab:hover{border-color:var(--blue-mid)}
+.ex-tab.on{background:var(--blue-deep);border-color:var(--blue-deep);color:#fff}
+.ex-controls{margin-top:14px;min-height:36px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ex-controls .dchip{font:600 12px 'Source Sans 3',sans-serif;padding:5px 10px;border-radius:14px;border:1px solid var(--gray-border);background:var(--white);color:var(--gray-text);cursor:pointer}
+.ex-controls .dchip.core{border-left:4px solid var(--blue-mid)}
+.ex-controls .dchip.sys{border-left:4px solid var(--copper)}
+.ex-controls .dchip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.ex-controls .grp{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 4px 0 8px}
+.ex-controls .grp:first-child{margin-left:0}
+.ex-controls .drow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;width:100%}
+.ex-controls .drow .grp{min-width:74px;margin-left:0}
+.ex-controls .dnote{font-size:12.5px;color:var(--muted)}
+.ex-controls .dclear{font:600 12px 'Source Sans 3',sans-serif;border:none;background:none;color:var(--blue-deep);text-decoration:underline;cursor:pointer;margin-left:6px}
+.ex-controls input[type=range]{width:min(360px,70vw);accent-color:var(--blue-deep)}
+.ex-controls .yr{font-family:'Playfair Display',Georgia,serif;font-size:22px;color:var(--blue-deep);min-width:60px;font-variant-numeric:tabular-nums}
+.ex-controls .play{font:600 13px 'Source Sans 3',sans-serif;padding:6px 12px;border-radius:6px;border:1px solid var(--blue-deep);background:var(--white);color:var(--blue-deep);cursor:pointer}
+.ex-wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;margin-top:16px;align-items:start}
+.tilemap{position:relative;width:100%;max-width:880px;aspect-ratio:11.5/7.217}
+.tile{all:unset;box-sizing:border-box;position:absolute;width:calc(0.94/11.5*100%);height:calc(1.1547*0.94/7.217*100%);
+  clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);display:flex;align-items:center;justify-content:center;
+  font:700 13px 'Source Sans 3',sans-serif;cursor:pointer;transition:transform .12s,background-color .25s,color .25s,filter .12s}
+.tile:hover,.tile.sel{transform:scale(1.1);z-index:2;filter:brightness(.88)}
+.tile:focus-visible{outline:3px solid var(--amber);outline-offset:1px}
+.tile.sel{filter:brightness(.78);font-size:12.5px}
+.ex-legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:14px;font-size:12.5px;color:var(--gray-text)}
+.ex-legend i{display:inline-block;width:16px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.ex-legend b{font-variant-numeric:tabular-nums;color:var(--ink)}
+.ex-panel{background:var(--white);border:1px solid var(--gray-border);border-radius:8px;padding:1.1rem 1.2rem;min-height:300px}
+.ex-panel h3{font-family:'Playfair Display',Georgia,serif;font-size:20px;color:var(--blue-deep);margin-bottom:.2rem}
+.ex-panel .cl{font-size:13px;font-weight:600;margin-bottom:.8rem}
+.ex-panel .sum{font-family:'Playfair Display',Georgia,serif;font-size:34px;color:var(--blue-deep);line-height:1;font-variant-numeric:tabular-nums}
+.ex-panel .sumlab{font-size:13px;color:var(--muted);margin:.3rem 0 .9rem}
+.ex-panel ul{list-style:none;display:grid;gap:4px}
+.ex-panel li{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--gray-text)}
+.ex-panel li .dot{width:11px;height:11px;border-radius:50%;border:1.5px solid var(--gray-border);flex-shrink:0}
+.ex-panel li.y{color:var(--ink);font-weight:600}
+.ex-panel li.y.core .dot{background:var(--blue-mid);border-color:var(--blue-mid)}
+.ex-panel li.y.sys .dot{background:var(--copper);border-color:var(--copper)}
+.ex-panel .sub{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:.7rem 0 .3rem}
+.ex-panel .hint{font-size:12.5px;color:var(--muted);margin-top:.9rem}
+.ex-panel .names{font-size:13px;line-height:1.6;color:var(--gray-text)}
+@media(max-width:900px){.ex-wrap{grid-template-columns:1fr}.tile{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}}
+/* Considerations */
+.cons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:1.4rem}
+.con{background:var(--white);border:1px solid var(--gray-border);border-radius:6px;padding:1.1rem 1.2rem}
+.con h3{font-family:'Playfair Display',Georgia,serif;font-size:17px;color:var(--blue-deep);margin-bottom:.4rem}
+.con p{font-size:13.5px;line-height:1.55}
+.con .ml{margin-top:.6rem;padding-top:.6rem;border-top:1px dashed var(--gray-border);font-size:13px;color:var(--ink)}
+.con .ml b{color:var(--bronze);font-weight:600}
+
+/* Next generation */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 32px;margin-top:1.2rem;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:36px 1fr;gap:12px;font-size:14.5px;line-height:1.6}
+.steps li strong{display:block;font-family:'Playfair Display',Georgia,serif;font-size:17px;font-weight:600;color:var(--blue-deep);margin-bottom:.3rem}
+.steps li::before{content:counter(s);font-family:'Playfair Display',Georgia,serif;font-size:22px;color:var(--copper);line-height:1.1}
+
+/* Explore */
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:1.4rem}
+.tool{display:flex;flex-direction:column;gap:.4rem;background:var(--white);border:1px solid var(--gray-border);border-radius:8px;
+  padding:1.2rem 1.3rem;text-decoration:none;color:inherit;transition:border-color .15s,box-shadow .15s}
+.tool:hover{border-color:var(--blue-mid);box-shadow:0 4px 16px rgba(34,113,179,.1)}
+.tag{font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--blue-deep);background:var(--blue-light);
+  padding:2px 7px;border-radius:4px;width:fit-content}
+.tool h3{font-family:'Playfair Display',Georgia,serif;font-size:17px;color:var(--blue-deep);line-height:1.3}
+.tool p{font-size:13px;color:var(--muted);line-height:1.5}
+
+/* Citation */
+.cite{background:var(--white);border:1px solid var(--gray-border);border-radius:6px;padding:1rem 1.2rem;font-size:14px;line-height:1.6;color:var(--ink)}
+.cite em{font-style:italic}
+
+.endmark{max-width:1240px;margin:0 auto;padding:26px 24px 46px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;border-top:1px solid var(--gray-border)}
+.endmark img{height:40px;width:auto;display:block}
+.endmark p{font-size:12.5px;line-height:1.6;color:#7A828A;max-width:560px}
+
+@media(max-width:1000px){
+  .cons{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .figs{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .classes,.cons,.tools,.findings,.steps,.summary-grid,.ki-grid{grid-template-columns:1fr}
+  .figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bar{grid-template-columns:120px 1fr 30px;font-size:12.5px}
+  .finding{grid-template-columns:1fr;gap:.4rem}
+  .asibar{padding:10px 16px}.asibrand img{height:34px}.asinav{gap:12px}.asinav a{font-size:12px}
+  .hero{padding:3rem 16px 2.5rem} section{padding:2.4rem 16px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<style>
+.es-hero{padding:3.2rem 32px 2.6rem}
+.es-hero h1{margin-bottom:.8rem}
+.es-hero .sub{font-size:clamp(16px,1.8vw,19px);max-width:900px}
+.es-hero .byline{margin-bottom:0}
+.es-body{max-width:900px}
+.es-body p{font-size:17px;line-height:1.75;color:var(--ink);margin-bottom:1.1rem;max-width:none}
+.es-body p:first-child::first-letter{font-family:'Playfair Display',Georgia,serif;font-size:3.1em;float:left;line-height:.9;margin:.06em .1em 0 0;color:var(--blue-deep)}
+.es-back{margin-top:2rem;font-size:15px!important}
+</style>
+</head>
+<body>
+<header class="asibar">
+  <a class="asibrand" href="https://www.shankerinstitute.org/issues/literacy/rraa" target="_blank" rel="noopener">
+    <img src="asi-logo.png" alt="Albert Shanker Institute"><span>Reading Reform<br>Across America</span></a>
+  <nav class="asinav" aria-label="Site">
+    <a class="ext" href="https://www.shankerinstitute.org/issues/literacy/rraa" target="_blank" rel="noopener">RRAA Home &#8599;</a>
+    <a href="index.html">Home</a>
+    <a href="data-coding.html">Data &amp; Coding</a>
+  </nav>
+</header>
+
+<div class="hero es-hero">
+  <div class="hero-inner">
+    <div class="kicker">Albert Shanker Institute · December 2026</div>
+    <h1>Executive Summary</h1>
+    <p class="sub">The Urgency and Opportunity of Effective Beginning and Early Literacy Instruction for All: Multilingual Learners in State Literacy Law (2019–2025)</p>
+    <p class="byline">Esther Quintero, Claude Goldenberg, Susan B. Neuman, and Kayla Reist</p>
+  </div>
+</div>
+
+<section class="es-body">
+    <p>Many states have taken important steps to align literacy policies with a growing body of research on how children learn to read, which includes attention to foundational skills, language development, background knowledge, and comprehension. An important accompanying question is how fully these reforms serve specific populations. This report focuses on one of those populations, multilingual learners (MLs), who represent more than 5 million students nationwide.</p>
+  <p>We analyze how multilingual learners are considered in state literacy legislation enacted between 2019 and 2025. Drawing on a database of more than 540 state reading laws, we examine whether and how states incorporate references to multilingual learners across key domains of literacy legislation.</p>
+  <p>Passing a law or a series of laws is at best a first step in formulating policy. Yet these legislative statements matter. In some real, even if not fully understood, way they create a legal framework within which state boards and departments of education, districts, schools, and teachers must operate. Our analysis examines statutory provisions, not their implementation or effects on student outcomes.</p>
+  <p>The share of jurisdictions whose literacy laws address MLs rose substantially, from about three in ten in 2019 to eight in ten by the end of 2025. But we also found considerable variation.</p>
+  <p>In terms of breadth, only eight states address MLs across a majority of the policy domains we track. A few treat MLs in depth in provisions related to instruction. The majority, however, provide limited or no guidance on literacy instruction for MLs. Some state laws recognize the connections among literacy instruction, language development, and multilingualism. Many do not.</p>
+  <p>When literacy laws reference multilingual learners, they do so far more often in provisions that govern the system around instruction than in instruction itself. Student protections (29 jurisdictions), funding (25), and accountability (17) are the most common ML provisions, while the instructional core trails: professional development (14), teacher preparation (12), assessment (10), instruction (8), and resources and staffing (6). This imbalance is not a feature of literacy legislation in general: every one of the 41 jurisdictions that reference MLs has literacy laws addressing the instructional core for all students, yet only 26 reference MLs in any instructional core domain, and just six do so in most or all.</p>
+  <p>In brief, more states than ever before — but not all — now name multilingual learners in their literacy laws. Few, however, provide guidance on how to teach reading to students who are learning English as they learn to read and write it. Moreover, legislation does not explicitly articulate how the principles of effective reading instruction for all students apply to MLs.</p>
+  <p>This gap matters because research on how multilingual learners learn to read points to a clear premise: MLs need the same strong literacy instruction as all students, coordinated with English language development that draws on and extends their existing linguistic knowledge. For a child who starts school with little English, that means learning a new language and learning to read in it at the same time — a remarkable achievement that appropriate instruction makes possible. Few state laws reflect that premise, and none states it <em>explicitly</em>. Most name MLs in exemptions, funding, and accountability provisions while saying much less about the instruction, assessment, and teacher knowledge that research suggests matter most for their literacy development.</p>
+  <p>Because multilingual learners’ literacy development depends on both strong general literacy instruction and coordinated and coherent language-specific supports, Section 4 of the report offers policy considerations related to the broader literacy infrastructure as well as considerations related to ML-specific needs.</p>
+  <p>Building on the strong foundation many states have established, this report identifies opportunities to strengthen literacy legislation so that it is both aligned with literacy research and responsive to all students with particular attention to multilingual learners.</p>
+  <p class="es-back"><a href="index.html">&larr; Back to the report home</a></p>
+</section>
+
+<div class="endmark">
+  <a href="https://www.shankerinstitute.org/issues/literacy/rraa" target="_blank" rel="noopener"><img src="asi-logo.png" alt="Albert Shanker Institute"></a>
+  <p>Reading Reform Across America · Multilingual learners in state literacy law, 2019–2025.<br>
+  Source: ASI Legislation Database, Albert Shanker Institute.</p>
+</div>
+</body>
+</html>
