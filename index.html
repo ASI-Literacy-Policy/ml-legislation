@@ -152,6 +152,47 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
 .cthumb.on span{color:var(--bronze)}
 .cthumb:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
 @media(max-width:760px){.slide{padding:14px 14px 12px}.car-btn{display:none}.slide-img{height:46vh}.car-thumbs{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.cthumb span{font-size:9px}}
+/* Explore maps */
+.ex-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.2rem}
+.ex-tab{font:600 13.5px 'Source Sans 3',sans-serif;padding:8px 14px;border-radius:20px;border:1px solid var(--gray-border);background:var(--white);color:var(--ink);cursor:pointer}
+.ex-tab:hover{border-color:var(--blue-mid)}
+.ex-tab.on{background:var(--blue-deep);border-color:var(--blue-deep);color:#fff}
+.ex-controls{margin-top:14px;min-height:36px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ex-controls .dchip{font:600 12px 'Source Sans 3',sans-serif;padding:5px 10px;border-radius:14px;border:1px solid var(--gray-border);background:var(--white);color:var(--gray-text);cursor:pointer}
+.ex-controls .dchip.core{border-left:4px solid var(--blue-mid)}
+.ex-controls .dchip.sys{border-left:4px solid var(--copper)}
+.ex-controls .dchip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.ex-controls .grp{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 4px 0 8px}
+.ex-controls .grp:first-child{margin-left:0}
+.ex-controls input[type=range]{width:min(360px,70vw);accent-color:var(--blue-deep)}
+.ex-controls .yr{font-family:'Playfair Display',Georgia,serif;font-size:22px;color:var(--blue-deep);min-width:60px;font-variant-numeric:tabular-nums}
+.ex-controls .play{font:600 13px 'Source Sans 3',sans-serif;padding:6px 12px;border-radius:6px;border:1px solid var(--blue-deep);background:var(--white);color:var(--blue-deep);cursor:pointer}
+.ex-wrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px;margin-top:16px;align-items:start}
+.tilemap{display:grid;grid-template-columns:repeat(11,1fr);gap:5px;max-width:680px}
+.tile{all:unset;box-sizing:border-box;aspect-ratio:1;border-radius:4px;display:flex;align-items:center;justify-content:center;
+  font:700 11px 'Source Sans 3',sans-serif;cursor:pointer;transition:transform .12s,background-color .25s,color .25s;position:relative}
+.tile:hover,.tile.sel{transform:scale(1.12);z-index:2;box-shadow:0 2px 10px rgba(12,68,124,.3)}
+.tile:focus-visible{outline:3px solid var(--amber);outline-offset:1px}
+.tile.sel{outline:2px solid var(--ink);outline-offset:1px}
+.ex-legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:14px;font-size:12.5px;color:var(--gray-text)}
+.ex-legend i{display:inline-block;width:16px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.ex-legend b{font-variant-numeric:tabular-nums;color:var(--ink)}
+.ex-panel{background:var(--white);border:1px solid var(--gray-border);border-radius:8px;padding:1.1rem 1.2rem;min-height:300px}
+.ex-panel h3{font-family:'Playfair Display',Georgia,serif;font-size:20px;color:var(--blue-deep);margin-bottom:.2rem}
+.ex-panel .cl{font-size:13px;font-weight:600;margin-bottom:.8rem}
+.ex-panel .sum{font-family:'Playfair Display',Georgia,serif;font-size:34px;color:var(--blue-deep);line-height:1;font-variant-numeric:tabular-nums}
+.ex-panel .sumlab{font-size:13px;color:var(--muted);margin:.3rem 0 .9rem}
+.ex-panel ul{list-style:none;display:grid;gap:4px}
+.ex-panel li{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--gray-text)}
+.ex-panel li .dot{width:11px;height:11px;border-radius:50%;border:1.5px solid var(--gray-border);flex-shrink:0}
+.ex-panel li.y{color:var(--ink);font-weight:600}
+.ex-panel li.y.core .dot{background:var(--blue-mid);border-color:var(--blue-mid)}
+.ex-panel li.y.sys .dot{background:var(--copper);border-color:var(--copper)}
+.ex-panel .sub{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:.7rem 0 .3rem}
+.ex-panel .hint{font-size:12.5px;color:var(--muted);margin-top:.9rem}
+.ex-panel .names{font-size:13px;line-height:1.6;color:var(--gray-text)}
+@media(max-width:900px){.ex-wrap{grid-template-columns:1fr}.tile{font-size:9px}.tilemap{gap:3px}}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}}
 /* Considerations */
 .cons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:1.4rem}
 .con{background:var(--white);border:1px solid var(--gray-border);border-radius:6px;padding:1.1rem 1.2rem}
@@ -366,6 +407,25 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
   </ol>
 </section>
 
+<section id="explore">
+  <div class="skick">Explore the data</div>
+  <h2>State-by-State Maps</h2>
+  <p>Each square is a state, placed roughly where it sits on the map. Choose a view, then hover over or select a state to see which policy domains its literacy laws address for multilingual learners.</p>
+  <div class="ex-tabs" role="tablist" aria-label="Map views">
+    <button type="button" role="tab" class="ex-tab on" data-mode="class" aria-selected="true">How Broadly Laws Reference MLs</button>
+    <button type="button" role="tab" class="ex-tab" data-mode="domain" aria-selected="false">By Policy Domain</button>
+    <button type="button" role="tab" class="ex-tab" data-mode="time" aria-selected="false">Growth, 2019–2025</button>
+  </div>
+  <div class="ex-controls" id="ex-controls"></div>
+  <div class="ex-wrap">
+    <div>
+      <div class="tilemap" id="tilemap" aria-label="Map of the 50 states and DC"></div>
+      <div class="ex-legend" id="ex-legend"></div>
+    </div>
+    <aside class="ex-panel" id="ex-panel" aria-live="polite"></aside>
+  </div>
+</section>
+
 <section id="cite">
   <div class="skick">Suggested citation</div>
   <p class="cite">Quintero, E., Goldenberg, C., Neuman, S. B., &amp; Reist, K. (2026). <em>The urgency and opportunity of effective beginning and early literacy instruction for all: Multilingual learners in state literacy law (2019–2025)</em>. Albert Shanker Institute.</p>
@@ -406,6 +466,67 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
   tr.addEventListener('keydown',function(e){ if(e.key==='ArrowRight'){e.preventDefault();go(cur+1);} if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1);} });
   window.addEventListener('resize',function(){go(cur);});
   mark();
+})();
+</script>
+<script>
+(function(){
+var S=[{"a":"AL","n":"Alabama","r":6,"c":6,"k":"y","d":[1,1,1,0,0,0,0,0,0],"y":2019},{"a":"AK","n":"Alaska","r":0,"c":0,"k":"s","d":[1,0,1,1,0,0,0,0,1],"y":2022},{"a":"AZ","n":"Arizona","r":5,"c":1,"k":"s","d":[1,1,0,0,1,0,0,0,0],"y":2019},{"a":"AR","n":"Arkansas","r":5,"c":4,"k":"y","d":[1,0,0,0,0,0,0,0,0],"y":2023},{"a":"CA","n":"California","r":4,"c":0,"k":"b","d":[1,1,1,1,1,1,1,1,1],"y":2020},{"a":"CO","n":"Colorado","r":4,"c":2,"k":"s","d":[0,0,0,1,0,0,0,1,0],"y":2019},{"a":"CT","n":"Connecticut","r":3,"c":9,"k":"b","d":[1,1,1,1,0,0,1,1,0],"y":2021},{"a":"DE","n":"Delaware","r":4,"c":9,"k":"s","d":[0,1,1,0,0,0,0,0,1],"y":2021},{"a":"DC","n":"District of Columbia","r":5,"c":8,"k":"s","d":[1,1,0,0,0,1,0,0,0],"y":2020},{"a":"FL","n":"Florida","r":7,"c":8,"k":"s","d":[1,1,1,0,0,0,1,0,0],"y":2021},{"a":"GA","n":"Georgia","r":6,"c":7,"k":"s","d":[0,1,0,1,0,1,1,0,0],"y":2021},{"a":"HI","n":"Hawaii","r":7,"c":0,"k":"n","d":[0,0,0,0,0,0,0,0,0],"y":null},{"a":"ID","n":"Idaho","r":2,"c":1,"k":"y","d":[1,1,1,0,0,0,0,0,0],"y":2022},{"a":"IL","n":"Illinois","r":2,"c":5,"k":"b","d":[1,0,1,0,1,1,1,0,0],"y":2019},{"a":"IN","n":"Indiana","r":3,"c":5,"k":"s","d":[1,0,0,0,0,1,0,0,0],"y":2023},{"a":"IA","n":"Iowa","r":3,"c":4,"k":"s","d":[0,1,0,0,0,1,1,0,0],"y":2020},{"a":"KS","n":"Kansas","r":5,"c":3,"k":"s","d":[0,1,1,0,0,1,0,0,0],"y":2021},{"a":"KY","n":"Kentucky","r":4,"c":5,"k":"y","d":[0,0,1,0,0,0,0,0,0],"y":2019},{"a":"LA","n":"Louisiana","r":6,"c":4,"k":"y","d":[1,0,1,0,0,0,0,0,0],"y":2023},{"a":"ME","n":"Maine","r":0,"c":10,"k":"n","d":[0,0,0,0,0,0,0,0,0],"y":null},{"a":"MD","n":"Maryland","r":4,"c":8,"k":"y","d":[1,0,0,0,0,0,0,0,0],"y":2019},{"a":"MA","n":"Massachusetts","r":2,"c":10,"k":"y","d":[0,1,0,0,0,0,0,0,0],"y":2022},{"a":"MI","n":"Michigan","r":2,"c":7,"k":"b","d":[1,1,0,0,1,0,1,1,1],"y":2021},{"a":"MN","n":"Minnesota","r":2,"c":4,"k":"b","d":[1,1,1,1,1,1,1,1,0],"y":2019},{"a":"MS","n":"Mississippi","r":6,"c":5,"k":"n","d":[0,0,0,0,0,0,0,0,0],"y":null},{"a":"MO","n":"Missouri","r":4,"c":4,"k":"y","d":[1,1,0,0,0,0,0,0,0],"y":2022},{"a":"MT","n":"Montana","r":2,"c":2,"k":"n","d":[0,0,0,0,0,0,0,0,0],"y":null},{"a":"NE","n":"Nebraska","r":4,"c":3,"k":"y","d":[1,1,0,0,0,0,0,0,0],"y":2021},{"a":"NV","n":"Nevada","r":3,"c":1,"k":"b","d":[1,1,1,1,1,1,0,1,1],"y":2019},{"a":"NH","n":"New Hampshire","r":1,"c":10,"k":"y","d":[1,0,0,0,0,0,0,0,0],"y":2023},{"a":"NJ","n":"New Jersey","r":3,"c":8,"k":"n","d":[0,0,0,0,0,0,0,0,0],"y":null},{"a":"NM","n":"New Mexico","r":5,"c":2,"k":"s","d":[0,1,0,0,1,0,1,0,0],"y":2019},{"a":"NY","n":"New York","r":2,"c":8,"k":"s","d":[0,0,0,0,0,0,0,1,0],"y":2025},{"a":"NC","n":"North Carolina","r":5,"c":6,"k":"s","d":[1,0,0,0,0,0,0,0,1],"y":2021},{"a":"ND","n":"North Dakota","r":2,"c":3,"k":"n","d":[0,0,0,0,0,0,0,0,0],"y":null},{"a":"OH","n":"Ohio","r":3,"c":6,"k":"b","d":[1,1,1,0,0,1,0,1,0],"y":2019},{"a":"OK","n":"Oklahoma","r":6,"c":3,"k":"s","d":[1,0,1,0,0,0,1,1,0],"y":2019},{"a":"OR","n":"Oregon","r":3,"c":0,"k":"s","d":[0,1,0,1,1,0,0,0,0],"y":2019},{"a":"PA","n":"Pennsylvania","r":3,"c":7,"k":"s","d":[1,0,0,0,0,1,1,0,0],"y":2022},{"a":"RI","n":"Rhode Island","r":2,"c":9,"k":"n","d":[0,0,0,0,0,0,0,0,0],"y":null},{"a":"SC","n":"South Carolina","r":5,"c":7,"k":"y","d":[1,1,0,0,0,0,0,0,0],"y":2021},{"a":"SD","n":"South Dakota","r":3,"c":3,"k":"n","d":[0,0,0,0,0,0,0,0,0],"y":null},{"a":"TN","n":"Tennessee","r":5,"c":5,"k":"y","d":[1,0,0,0,0,0,0,0,0],"y":2021},{"a":"TX","n":"Texas","r":7,"c":3,"k":"b","d":[1,1,1,1,0,1,1,1,0],"y":2019},{"a":"UT","n":"Utah","r":4,"c":1,"k":"y","d":[0,0,1,0,0,0,0,0,0],"y":2019},{"a":"VT","n":"Vermont","r":1,"c":9,"k":"n","d":[0,0,0,0,0,0,0,0,0],"y":null},{"a":"VA","n":"Virginia","r":4,"c":7,"k":"s","d":[1,1,0,0,0,1,0,0,0],"y":2020},{"a":"WA","n":"Washington","r":2,"c":0,"k":"s","d":[0,1,0,1,0,1,0,0,0],"y":2020},{"a":"WV","n":"West Virginia","r":4,"c":6,"k":"y","d":[1,0,0,0,0,0,0,0,0],"y":2023},{"a":"WI","n":"Wisconsin","r":2,"c":6,"k":"y","d":[1,1,0,0,0,0,0,0,0],"y":2023},{"a":"WY","n":"Wyoming","r":3,"c":2,"k":"n","d":[0,0,0,0,0,0,0,0,0],"y":null}];
+var DOM=[["Student Protections","sys"],["Funding","sys"],["Accountability","sys"],["Leadership and Representation","sys"],
+ ["Instruction","core"],["Professional Development","core"],["Teacher Preparation","core"],["Assessment and Screening","core"],["Resources and Staffing","core"]];
+var CL={b:["Broader ML Integration","#0C447C","#fff"],s:["Limited, Some Core","#C98A3C","#fff"],y:["Limited, Systemic Only","#F2E1C4","#5A4520"],n:["No ML Provisions","#E4E2DD","#8A8F96"]};
+var map=document.getElementById('tilemap'),leg=document.getElementById('ex-legend'),pan=document.getElementById('ex-panel'),ctl=document.getElementById('ex-controls');
+if(!map) return;
+var mode='class',dom=0,year=2025,sel=null,timer=null,tiles={};
+S.forEach(function(s){var b=document.createElement('button');b.type='button';b.className='tile';b.textContent=s.a;
+  b.style.gridRow=(s.r+1);b.style.gridColumn=(s.c+1);b.setAttribute('aria-label',s.n);
+  b.addEventListener('mouseenter',function(){show(s)});b.addEventListener('focus',function(){show(s)});
+  b.addEventListener('click',function(){sel=(sel===s)?null:s;paint();show(sel)});
+  map.appendChild(b);tiles[s.a]=b;});
+map.addEventListener('mouseleave',function(){show(sel)});
+function colorFor(s){
+  if(mode==='class') return CL[s.k];
+  if(mode==='domain'){ if(s.d[dom]) return DOM[dom][1]==='core'?['','#2271B3','#fff']:['','#C98A3C','#fff']; return ['','#E4E2DD','#8A8F96']; }
+  if(s.y&&s.y<year) return ['','#0C447C','#fff']; if(s.y===year) return ['','#F5A623','#3A2300']; return ['','#E4E2DD','#8A8F96'];
+}
+function paint(){S.forEach(function(s){var c=colorFor(s),b=tiles[s.a];b.style.background=c[1];b.style.color=c[2];b.classList.toggle('sel',sel===s);});legend();}
+function count(fn){return S.filter(fn).length}
+function legend(){var h='';
+  if(mode==='class'){['b','s','y','n'].forEach(function(k){h+='<span><i style="background:'+CL[k][1]+'"></i>'+CL[k][0]+' <b>'+count(function(s){return s.k===k})+'</b></span>'});}
+  else if(mode==='domain'){var n=count(function(s){return s.d[dom]});h='<span><i style="background:'+(DOM[dom][1]==='core'?'#2271B3':'#C98A3C')+'"></i>'+DOM[dom][0]+' <b>'+n+'</b> states and DC</span><span><i style="background:#E4E2DD"></i>Not addressed</span>';}
+  else {var by=count(function(s){return s.y&&s.y<=year}),nw=count(function(s){return s.y===year});
+    h='<span><i style="background:#0C447C"></i>Before '+year+'</span><span><i style="background:#F5A623"></i>First ML provision in '+year+' <b>'+nw+'</b></span><span><i style="background:#E4E2DD"></i>Not yet</span><span>Total by end of '+year+': <b>'+by+'</b> of 51</span>';}
+  leg.innerHTML=h;}
+function overview(){
+  if(mode==='class') return '<h3>How Broadly Laws Reference MLs</h3><p class="sumlab">States and DC grouped by how many of the nine policy domains their literacy laws reach for multilingual learners, and whether any of those domains is in the instructional core.</p><div class="sum">'+count(function(s){return s.k!=='n'})+'</div><p class="sumlab">of 51 reference MLs in their literacy laws</p><p class="hint">Hover over or select a state for its profile.</p>';
+  if(mode==='domain'){var ns=S.filter(function(s){return s.d[dom]}).map(function(s){return s.n});
+    return '<h3>'+DOM[dom][0]+'</h3><p class="cl" style="color:'+(DOM[dom][1]==='core'?'#2271B3':'#854F0B')+'">'+(DOM[dom][1]==='core'?'Instructional core domain':'Systemic domain')+'</p><div class="sum">'+ns.length+'</div><p class="sumlab">states and DC with an ML provision in this domain</p><div class="names">'+ns.join(' · ')+'</div>';}
+  var by=S.filter(function(s){return s.y&&s.y<=year}),nw=S.filter(function(s){return s.y===year}).map(function(s){return s.n});
+  return '<h3>By the End of '+year+'</h3><div class="sum">'+by.length+'</div><p class="sumlab">of 51 had literacy laws with ML provisions ('+Math.round(by.length/51*100)+'%)</p><div class="sub">First ML provision in '+year+'</div><div class="names">'+(nw.length?nw.join(' · '):'None')+'</div>';
+}
+function show(s){
+  if(!s){pan.innerHTML=overview();return;}
+  var c=CL[s.k],h='<h3>'+s.n+'</h3><p class="cl" style="color:'+(s.k==='y'?'#854F0B':(s.k==='n'?'#6B7280':c[1]))+'">'+c[0]+'</p>';
+  if(s.k==='n'){h+='<p class="sumlab">No coded ML provisions in the literacy laws examined (2019–2025).</p>';pan.innerHTML=h;return;}
+  var nd=s.d.reduce(function(a,b){return a+b},0);
+  h+='<div class="sum">'+nd+'</div><p class="sumlab">of 9 policy domains reference MLs'+(s.y?' · first in '+s.y:'')+'</p>';
+  h+='<div class="sub">Instructional core</div><ul>';DOM.forEach(function(d,i){if(d[1]==='core')h+='<li class="'+(s.d[i]?'y ':'')+'core"><span class="dot"></span>'+d[0]+'</li>'});
+  h+='</ul><div class="sub">Systemic</div><ul>';DOM.forEach(function(d,i){if(d[1]==='sys')h+='<li class="'+(s.d[i]?'y ':'')+'sys"><span class="dot"></span>'+d[0]+'</li>'});
+  h+='</ul>';pan.innerHTML=h;}
+function controls(){var h='';
+  if(mode==='domain'){h+='<span class="grp">Core</span>';DOM.forEach(function(d,i){if(d[1]==='core')h+='<button type="button" class="dchip core'+(i===dom?' on':'')+'" data-i="'+i+'">'+d[0]+'</button>'});
+    h+='<span class="grp">Systemic</span>';DOM.forEach(function(d,i){if(d[1]==='sys')h+='<button type="button" class="dchip sys'+(i===dom?' on':'')+'" data-i="'+i+'">'+d[0]+'</button>'});}
+  if(mode==='time'){h='<button type="button" class="play" id="ex-play">&#9654; Play</button><input type="range" id="ex-year" min="2019" max="2025" step="1" value="'+year+'" aria-label="Year"><span class="yr" id="ex-yr">'+year+'</span>';}
+  ctl.innerHTML=h;
+  ctl.querySelectorAll('.dchip').forEach(function(b){b.addEventListener('click',function(){dom=+b.dataset.i;sel=null;controls();paint();show(null)})});
+  var r=document.getElementById('ex-year');
+  if(r){r.addEventListener('input',function(){stop();year=+r.value;document.getElementById('ex-yr').textContent=year;sel=null;paint();show(null)});
+    document.getElementById('ex-play').addEventListener('click',function(){if(timer){stop();return;}year=2019;tick();timer=setInterval(function(){if(year>=2025){stop();return;}year++;tick()},1100);this.innerHTML='&#10074;&#10074; Pause';});}
+}
+function tick(){var r=document.getElementById('ex-year');if(r){r.value=year;document.getElementById('ex-yr').textContent=year;}paint();show(null)}
+function stop(){if(timer){clearInterval(timer);timer=null;}var p=document.getElementById('ex-play');if(p)p.innerHTML='&#9654; Play';}
+document.querySelectorAll('.ex-tab').forEach(function(b){b.addEventListener('click',function(){stop();mode=b.dataset.mode;sel=null;if(mode==='time')year=2025;
+  document.querySelectorAll('.ex-tab').forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b)});controls();paint();show(null)})});
+controls();paint();show(null);
 })();
 </script>
 </body>
