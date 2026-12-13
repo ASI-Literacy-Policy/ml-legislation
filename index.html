@@ -169,6 +169,27 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
 .es-link a::after{content:" \203A"}
 .slide-chart{display:flex;align-items:center;justify-content:center;min-height:min(480px,54vh)}
 .slide-chart .domains{margin:0 auto;width:100%;border:none}
+.slide figcaption .dl{display:inline-block;margin-top:.35rem;font-size:13px;font-weight:600;color:var(--blue-deep)}
+.fig-credit{font-size:12.5px;color:var(--muted);margin-top:10px;text-align:center}
+@media print{
+  @page{margin:16mm}
+  body{background:#fff!important}
+  .asinav,.actions,.share,.car-btn,.car-thumbs,.ex-tabs,.ex-controls,.area-tabs,.dl,.es-link,.fig-credit,dialog{display:none!important}
+  .hero{background:#fff!important;color:var(--ink)!important;padding:0 0 12px!important}
+  .hero h1,.hero .sub,.hero .byline,.hero .kicker,.hero .stat-l,.hero .stat-n{color:var(--blue-deep)!important}
+  .hero-dots{display:none}
+  section{padding:14px 0!important;max-width:none}
+  .car-stage{border:none}
+  .car-track{display:block!important;overflow:visible!important}
+  .slide{padding:8px 0!important;break-inside:avoid;page-break-inside:avoid}
+  .slide-img,.slide-chart{height:auto!important;min-height:0!important}
+  .slide-img img{max-height:none}
+  .area-panel[hidden]{display:block!important}
+  .area-panel,.finding,.cls,.steps li,.premise,.ex-wrap,#explore{break-inside:avoid}
+  .findings,.classes,.ki-grid,.steps{gap:10px}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  a{color:inherit;text-decoration:none}
+}
 /* Explore maps */
 .ex-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.2rem}
 .ex-tab{font:600 13.5px 'Source Sans 3',sans-serif;padding:8px 14px;border-radius:3px;border:1px solid var(--gray-border);background:var(--white);color:var(--ink);cursor:pointer}
@@ -352,7 +373,7 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
       <button type="button" class="car-btn prev" aria-label="Previous">&#8249;</button>
       <div class="car-track" id="car-track" tabindex="0">
       <figure class="slide" role="group" aria-roledescription="slide" aria-label="1 of 4: Where Laws Reference Multilingual Learners">
-        <figcaption><span class="fl">Overview</span><span class="cap-title">Where Laws Reference Multilingual Learners</span></figcaption>
+        <figcaption><span class="fl">Overview</span><span class="cap-title">Where Laws Reference Multilingual Learners</span><a class="dl" href="figures/overview.png" download="ML-report-overview-where-laws-reference-MLs.png">Download PNG</a></figcaption>
         <div class="slide-chart"><div class="domains" role="figure" aria-label="States and DC referencing multilingual learners, by policy domain">
     
     <p class="note">Of the 40 states and DC that reference MLs, the number with an ML provision in each domain</p>
@@ -373,19 +394,19 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
         <button class="fig slide-img" type="button" data-src="figures/figure-1-web.png" data-label="Figure 1" data-title="Jurisdictions by How Broadly Their Literacy Legislation References Multilingual Learners, 2019–2025" aria-label="View Figure 1 full size">
           <img src="figures/figure-1-web.png" alt="Figure 1: Jurisdictions by How Broadly Their Literacy Legislation References Multilingual Learners, 2019–2025" loading="lazy">
         </button>
-        <figcaption><span class="fl">Figure 1</span><span class="cap-title">Jurisdictions by How Broadly Their Literacy Legislation References Multilingual Learners, 2019–2025</span></figcaption>
+        <figcaption><span class="fl">Figure 1</span><span class="cap-title">Jurisdictions by How Broadly Their Literacy Legislation References Multilingual Learners, 2019–2025</span><a class="dl" href="figures/figure-1.png" download="ML-report-figure-1.png">Download PNG</a></figcaption>
       </figure>
       <figure class="slide" role="group" aria-roledescription="slide" aria-label="3 of 4: Figure 2">
         <button class="fig slide-img" type="button" data-src="figures/figure-2-web.png" data-label="Figure 2" data-title="Jurisdictions by Number of Instructional Core and Systemic Domains in Which Their Literacy Laws Reference MLs, 2019–2025" aria-label="View Figure 2 full size">
           <img src="figures/figure-2-web.png" alt="Figure 2: Jurisdictions by Number of Instructional Core and Systemic Domains in Which Their Literacy Laws Reference MLs, 2019–2025" loading="lazy">
         </button>
-        <figcaption><span class="fl">Figure 2</span><span class="cap-title">Jurisdictions by Number of Instructional Core and Systemic Domains in Which Their Literacy Laws Reference MLs, 2019–2025</span></figcaption>
+        <figcaption><span class="fl">Figure 2</span><span class="cap-title">Jurisdictions by Number of Instructional Core and Systemic Domains in Which Their Literacy Laws Reference MLs, 2019–2025</span><a class="dl" href="figures/figure-2.png" download="ML-report-figure-2.png">Download PNG</a></figcaption>
       </figure>
       <figure class="slide" role="group" aria-roledescription="slide" aria-label="4 of 4: Figure 3">
         <button class="fig slide-img" type="button" data-src="figures/figure-3-web.png" data-label="Figure 3" data-title="Number of Jurisdictions Whose Literacy Legislation Addresses Each Domain, 2019–2025" aria-label="View Figure 3 full size">
           <img src="figures/figure-3-web.png" alt="Figure 3: Number of Jurisdictions Whose Literacy Legislation Addresses Each Domain, 2019–2025" loading="lazy">
         </button>
-        <figcaption><span class="fl">Figure 3</span><span class="cap-title">Number of Jurisdictions Whose Literacy Legislation Addresses Each Domain, 2019–2025</span></figcaption>
+        <figcaption><span class="fl">Figure 3</span><span class="cap-title">Number of Jurisdictions Whose Literacy Legislation Addresses Each Domain, 2019–2025</span><a class="dl" href="figures/figure-3.png" download="ML-report-figure-3.png">Download PNG</a></figcaption>
       </figure>
       </div>
       <button type="button" class="car-btn next" aria-label="Next">&#8250;</button>
@@ -396,6 +417,7 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
       <button type="button" class="cthumb" data-i="2" aria-label="Go to Figure 2"><img src="figures/figure-2-web-thumb.png" alt=""><span>Figure 2</span></button>
       <button type="button" class="cthumb" data-i="3" aria-label="Go to Figure 3"><img src="figures/figure-3-web-thumb.png" alt=""><span>Figure 3</span></button>
     </div>
+    <p class="fig-credit">To reuse or print a figure, download it and credit: Quintero, Goldenberg, Neuman &amp; Reist (2026), <em>Multilingual Learners in State Literacy Law (2019–2025)</em>, Albert Shanker Institute.</p>
   </div>
 
   <div class="classes-intro">
@@ -432,7 +454,7 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
 
 <dialog id="lightbox" aria-label="Figure viewer">
   <div class="lb-head"><div><span class="fl" id="lb-label"></span><span class="lb-title" id="lb-title"></span></div>
-    <div class="lb-actions"><a id="lb-open" href="#" target="_blank" rel="noopener">Open image &#8599;</a><button type="button" id="lb-close" aria-label="Close">&times;</button></div></div>
+    <div class="lb-actions"><a id="lb-dl" href="#" download>Download PNG</a><a id="lb-open" href="#" target="_blank" rel="noopener">Open image &#8599;</a><button type="button" id="lb-close" aria-label="Close">&times;</button></div></div>
   <div class="lb-body"><img id="lb-img" alt=""></div>
 </dialog>
 
@@ -524,7 +546,7 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
   document.querySelectorAll('.fig').forEach(function(b){
     b.addEventListener('click',function(){
       img.src=b.dataset.src; img.alt=b.dataset.label+': '+b.dataset.title;
-      lab.textContent=b.dataset.label; ti.textContent=b.dataset.title; op.href=b.dataset.src; d.showModal();
+      lab.textContent=b.dataset.label; ti.textContent=b.dataset.title; op.href=b.dataset.src;var dl=document.getElementById('lb-dl');dl.href=b.dataset.src.replace('-web.png','.png');dl.setAttribute('download','ML-report-'+b.dataset.label.toLowerCase().replace(' ','-')+'.png'); d.showModal();
     });
   });
   document.getElementById('lb-close').addEventListener('click',function(){d.close();});
