@@ -254,8 +254,10 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
 .es-body p{font-size:17px;line-height:1.75;color:var(--ink);margin-bottom:1.1rem;max-width:none}
 .es-body > p:first-of-type::first-letter{font-family:'Playfair Display',Georgia,serif;font-size:3.1em;float:left;line-height:.9;margin:.06em .1em 0 0;color:var(--blue-deep)}
 .es-back{margin-top:2rem;font-size:15px!important}
-.pq{margin:1.8rem 0 2rem;background:var(--white);border:1px solid var(--gray-border);border-left:4px solid var(--copper);padding:1.3rem 1.6rem}
-.es-body .pq p{font-family:'Playfair Display',Georgia,serif;font-size:20px;line-height:1.5;color:var(--ink);margin:0}
+.pq{max-width:720px;margin:2.6rem auto 2.8rem;padding:0 1rem;text-align:center;position:relative}
+.pq::before{content:"\201C";display:block;font-family:'Playfair Display',Georgia,serif;font-size:64px;line-height:.6;color:var(--copper);opacity:.55;margin-bottom:.4rem}
+.pq::after{content:"";display:block;width:56px;height:2px;background:var(--copper);opacity:.6;margin:1.1rem auto 0}
+.es-body .pq p{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:23px;line-height:1.45;color:var(--blue-deep);margin:0;text-wrap:balance}
 </style>
 </head>
 <body>
