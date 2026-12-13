@@ -62,6 +62,12 @@ a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 
 .asinav a[aria-current="page"]{color:#0C447C;font-weight:bold;border-bottom:2px solid #C98A3C;padding-bottom:2px}
 
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:1.4rem}
+.share-b{font:600 13px -apple-system,Helvetica,sans-serif;padding:6px 12px;border:1px solid #D8D6D0;border-radius:3px;background:#fff;color:#0C447C;text-decoration:none;cursor:pointer}
+.share-b:hover{border-color:#2271B3}
+.share-b:focus-visible{outline:3px solid #F5A623;outline-offset:2px}
+.share-msg{font-size:13px;color:#6B7280}
+@media print{.share{display:none!important}}
 </style>
 </head>
 <body>
@@ -116,8 +122,24 @@ a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 <section id="s6"><h2><span class="n">6</span>Quality checks</h2>
 <p>Every coded clause was checked against the enacted bill text to confirm that the quoted language appears in the law, names MLs, and supports the assigned domain.</p>
 </section>
+    <div class="share" data-url="https://asi-literacy-policy.github.io/ml-legislation/data-coding.html" data-title="Data & Coding: Multilingual Learners in State Literacy Law">
+    <button type="button" class="share-b share-copy">Copy link</button>
+    <a class="share-b" href="mailto:?subject=Data%20%26%20Coding%3A%20Multilingual%20Learners%20in%20State%20Literacy%20Law&amp;body=Data%20%26%20Coding%3A%20Multilingual%20Learners%20in%20State%20Literacy%20Law%0Ahttps%3A//asi-literacy-policy.github.io/ml-legislation/data-coding.html">Email</a>
+    <button type="button" class="share-b share-print">Print</button>
+    <span class="share-msg" role="status"></span>
+  </div>
     </main>
   </div>
 </div>
+<script>
+document.querySelectorAll('.share').forEach(function(s){
+  var url=s.dataset.url,msg=s.querySelector('.share-msg');
+  s.querySelector('.share-print').addEventListener('click',function(){window.print()});
+  s.querySelector('.share-copy').addEventListener('click',function(){
+    function ok(){msg.textContent='Link copied';setTimeout(function(){msg.textContent=''},2500)}
+    if(navigator.clipboard){navigator.clipboard.writeText(url).then(ok,function(){prompt('Copy this link:',url)})}else{prompt('Copy this link:',url)}
+  });
+});
+</script>
 </body>
 </html>

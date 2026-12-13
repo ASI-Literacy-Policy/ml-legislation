@@ -279,11 +279,11 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
 .es-photo figcaption{font-size:12px;color:var(--muted);margin-top:.5rem}
 .es-photo figcaption a{color:var(--muted)}
 .share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:1.4rem}
-.share-l{font-size:14px;font-weight:600;color:var(--ink);margin-right:4px}
 .share-b{font:600 13px 'Source Sans 3',sans-serif;padding:6px 12px;border:1px solid var(--gray-border);border-radius:3px;background:var(--white);color:var(--blue-deep);text-decoration:none;cursor:pointer}
 .share-b:hover{border-color:var(--blue-mid)}
 .share-b:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
 .share-msg{font-size:13px;color:var(--muted)}
+@media print{.share{display:none!important}}
 @media print{@page{margin:18mm}.asinav,.share,.es-back{display:none!important}.hero{background:#fff!important;padding:0 0 10px!important}.hero h1,.hero .sub,.hero .byline,.hero .kicker{color:#0C447C!important}.pq{break-inside:avoid}body{background:#fff}}
 </style>
 </head>
@@ -322,13 +322,9 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
   <p>Because multilingual learners’ literacy development depends on both strong general literacy instruction and coordinated and coherent language-specific supports, Section 4 of the report offers policy considerations related to the broader literacy infrastructure as well as considerations related to ML-specific needs.</p>
   <p>Building on the strong foundation many states have established, this report identifies opportunities to strengthen literacy legislation so that it is both aligned with literacy research and responsive to all students with particular attention to multilingual learners.</p>
   <div class="share" data-url="https://asi-literacy-policy.github.io/ml-legislation/executive-summary.html" data-title="Executive Summary: How State Literacy Laws Address Multilingual Learners">
-    <span class="share-l">Share</span>
-    <button type="button" class="share-b share-native" hidden>Share…</button>
     <button type="button" class="share-b share-copy">Copy link</button>
     <a class="share-b" href="mailto:?subject=Executive%20Summary%3A%20How%20State%20Literacy%20Laws%20Address%20Multilingual%20Learners&amp;body=Executive%20Summary%3A%20How%20State%20Literacy%20Laws%20Address%20Multilingual%20Learners%0Ahttps%3A//asi-literacy-policy.github.io/ml-legislation/executive-summary.html">Email</a>
-    <a class="share-b" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fasi-literacy-policy.github.io%2Fml-legislation%2Fexecutive-summary.html" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="share-b" href="https://bsky.app/intent/compose?text=Executive%20Summary%3A%20How%20State%20Literacy%20Laws%20Address%20Multilingual%20Learners%20https%3A%2F%2Fasi-literacy-policy.github.io%2Fml-legislation%2Fexecutive-summary.html" target="_blank" rel="noopener">Bluesky</a>
-    <a class="share-b" href="https://x.com/intent/post?text=Executive%20Summary%3A%20How%20State%20Literacy%20Laws%20Address%20Multilingual%20Learners&amp;url=https%3A%2F%2Fasi-literacy-policy.github.io%2Fml-legislation%2Fexecutive-summary.html" target="_blank" rel="noopener">X</a>
+    <button type="button" class="share-b share-print">Print</button>
     <span class="share-msg" role="status"></span>
   </div>
   <p class="es-back"><a href="index.html">&larr; Back to the report home</a></p>
@@ -341,8 +337,8 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
 </div>
 <script>
 document.querySelectorAll('.share').forEach(function(s){
-  var url=s.dataset.url,title=s.dataset.title,msg=s.querySelector('.share-msg'),nat=s.querySelector('.share-native');
-  if(navigator.share&&matchMedia('(pointer:coarse)').matches){nat.hidden=false;nat.addEventListener('click',function(){navigator.share({title:title,url:url}).catch(function(){})});}
+  var url=s.dataset.url,msg=s.querySelector('.share-msg');
+  s.querySelector('.share-print').addEventListener('click',function(){window.print()});
   s.querySelector('.share-copy').addEventListener('click',function(){
     function ok(){msg.textContent='Link copied';setTimeout(function(){msg.textContent=''},2500)}
     if(navigator.clipboard){navigator.clipboard.writeText(url).then(ok,function(){prompt('Copy this link:',url)})}else{prompt('Copy this link:',url)}

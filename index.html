@@ -304,11 +304,11 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:1.4rem}
-.share-l{font-size:14px;font-weight:600;color:var(--ink);margin-right:4px}
 .share-b{font:600 13px 'Source Sans 3',sans-serif;padding:6px 12px;border:1px solid var(--gray-border);border-radius:3px;background:var(--white);color:var(--blue-deep);text-decoration:none;cursor:pointer}
 .share-b:hover{border-color:var(--blue-mid)}
 .share-b:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
 .share-msg{font-size:13px;color:var(--muted)}
+@media print{.share{display:none!important}}
 </style>
 </head>
 <body>
@@ -522,13 +522,9 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
   <div class="skick">Suggested citation</div>
   <p class="cite">Quintero, E., Goldenberg, C., Neuman, S. B., &amp; Reist, K. (2026). <em>The urgency and opportunity of effective beginning and early literacy instruction for all: Multilingual learners in state literacy law (2019–2025)</em>. Albert Shanker Institute.</p>
   <div class="share" data-url="https://asi-literacy-policy.github.io/ml-legislation/" data-title="How State Literacy Laws Address Multilingual Learners">
-    <span class="share-l">Share</span>
-    <button type="button" class="share-b share-native" hidden>Share…</button>
     <button type="button" class="share-b share-copy">Copy link</button>
     <a class="share-b" href="mailto:?subject=How%20State%20Literacy%20Laws%20Address%20Multilingual%20Learners&amp;body=How%20State%20Literacy%20Laws%20Address%20Multilingual%20Learners%0Ahttps%3A//asi-literacy-policy.github.io/ml-legislation/">Email</a>
-    <a class="share-b" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fasi-literacy-policy.github.io%2Fml-legislation%2F" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="share-b" href="https://bsky.app/intent/compose?text=How%20State%20Literacy%20Laws%20Address%20Multilingual%20Learners%20https%3A%2F%2Fasi-literacy-policy.github.io%2Fml-legislation%2F" target="_blank" rel="noopener">Bluesky</a>
-    <a class="share-b" href="https://x.com/intent/post?text=How%20State%20Literacy%20Laws%20Address%20Multilingual%20Learners&amp;url=https%3A%2F%2Fasi-literacy-policy.github.io%2Fml-legislation%2F" target="_blank" rel="noopener">X</a>
+    <button type="button" class="share-b share-print">Print</button>
     <span class="share-msg" role="status"></span>
   </div>
 </section>
@@ -645,8 +641,8 @@ tabs.forEach(function(b,k){b.addEventListener('click',function(){sel(k)});b.addE
 </script>
 <script>
 document.querySelectorAll('.share').forEach(function(s){
-  var url=s.dataset.url,title=s.dataset.title,msg=s.querySelector('.share-msg'),nat=s.querySelector('.share-native');
-  if(navigator.share&&matchMedia('(pointer:coarse)').matches){nat.hidden=false;nat.addEventListener('click',function(){navigator.share({title:title,url:url}).catch(function(){})});}
+  var url=s.dataset.url,msg=s.querySelector('.share-msg');
+  s.querySelector('.share-print').addEventListener('click',function(){window.print()});
   s.querySelector('.share-copy').addEventListener('click',function(){
     function ok(){msg.textContent='Link copied';setTimeout(function(){msg.textContent=''},2500)}
     if(navigator.clipboard){navigator.clipboard.writeText(url).then(ok,function(){prompt('Copy this link:',url)})}else{prompt('Copy this link:',url)}
