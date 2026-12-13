@@ -157,16 +157,18 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
 .car-btn:hover{border-color:var(--blue-mid)}
 .car-btn:disabled{opacity:.35;cursor:default}
 .car-btn.prev{left:14px}.car-btn.next{right:14px}
-.car-thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,200px));justify-content:center;gap:12px;margin-top:12px}
+.car-thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,190px));justify-content:center;gap:12px;margin-top:12px}
 .cthumb{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px;border:2px solid transparent;border-radius:8px;background:var(--white)}
 .cthumb img{width:100%;aspect-ratio:4/3;object-fit:contain;display:block}
 .cthumb span{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .cthumb.on{border-color:var(--copper)}
 .cthumb.on span{color:var(--bronze)}
 .cthumb:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
-@media(max-width:760px){.slide{padding:14px 14px 12px}.car-btn{display:none}.slide-img{height:46vh}.car-thumbs{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.cthumb span{font-size:9px}}
+@media(max-width:760px){.slide{padding:14px 14px 12px}.car-btn{display:none}.slide-img{height:46vh}.car-thumbs{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.cthumb span{font-size:9px}}
 .es-link a{font-weight:600;color:var(--blue-deep);text-decoration:underline;text-underline-offset:3px}
 .es-link a::after{content:" \203A"}
+.slide-chart{display:flex;align-items:center;justify-content:center;min-height:min(560px,60vh)}
+.slide-chart .domains{margin:0 auto;width:100%;border:none}
 /* Explore maps */
 .ex-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.2rem}
 .ex-tab{font:600 13.5px 'Source Sans 3',sans-serif;padding:8px 14px;border-radius:20px;border:1px solid var(--gray-border);background:var(--white);color:var(--ink);cursor:pointer}
@@ -339,9 +341,14 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
     <div class="finding"><div class="n">26 · 6<small>of 41 jurisdictions</small></div>
       <p>All 40 states and DC that name MLs have laws on instruction for all students, yet only 26 reference MLs in instructional domains; just six do so in most or all.</p></div>
   </div>
-
-  <div class="domains" role="figure" aria-label="States and DC referencing multilingual learners, by policy domain">
-    <h3>Where Laws Reference Multilingual Learners</h3>
+  <div class="carousel" aria-roledescription="carousel" aria-label="Report figures">
+    <div class="car-stage">
+      <button type="button" class="car-btn prev" aria-label="Previous">&#8249;</button>
+      <div class="car-track" id="car-track" tabindex="0">
+      <figure class="slide" role="group" aria-roledescription="slide" aria-label="1 of 4: Where Laws Reference Multilingual Learners">
+        <figcaption><span class="fl">Overview</span><span class="cap-title">Where Laws Reference Multilingual Learners</span></figcaption>
+        <div class="slide-chart"><div class="domains" role="figure" aria-label="States and DC referencing multilingual learners, by policy domain">
+    
     <p class="note">Of the 40 states and DC that reference MLs, the number with an ML provision in each domain</p>
     <div class="group-label">The system around instruction</div>
     <div class="bar sys"><span>Student Protections</span><div class="track"><div class="fill" style="width:70.7%"></div></div><span class="v">29</span></div>
@@ -353,7 +360,37 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
     <div class="bar core"><span>Assessment</span><div class="track"><div class="fill" style="width:24.4%"></div></div><span class="v">10</span></div>
     <div class="bar core"><span>Instruction</span><div class="track"><div class="fill" style="width:19.5%"></div></div><span class="v">8</span></div>
     <div class="bar core"><span>Resources and Staffing</span><div class="track"><div class="fill" style="width:14.6%"></div></div><span class="v">6</span></div>
+  </div></div>
+      </figure>
+      <figure class="slide" role="group" aria-roledescription="slide" aria-label="2 of 4: Figure 1">
+        <button class="fig slide-img" type="button" data-src="figures/figure-1-web.png" data-label="Figure 1" data-title="Jurisdictions by How Broadly Their Literacy Legislation References Multilingual Learners, 2019–2025" aria-label="View Figure 1 full size">
+          <img src="figures/figure-1-web.png" alt="Figure 1: Jurisdictions by How Broadly Their Literacy Legislation References Multilingual Learners, 2019–2025" loading="lazy">
+        </button>
+        <figcaption><span class="fl">Figure 1</span><span class="cap-title">Jurisdictions by How Broadly Their Literacy Legislation References Multilingual Learners, 2019–2025</span></figcaption>
+      </figure>
+      <figure class="slide" role="group" aria-roledescription="slide" aria-label="3 of 4: Figure 2">
+        <button class="fig slide-img" type="button" data-src="figures/figure-2-web.png" data-label="Figure 2" data-title="Jurisdictions by Number of Instructional Core and Systemic Domains in Which Their Literacy Laws Reference MLs, 2019–2025" aria-label="View Figure 2 full size">
+          <img src="figures/figure-2-web.png" alt="Figure 2: Jurisdictions by Number of Instructional Core and Systemic Domains in Which Their Literacy Laws Reference MLs, 2019–2025" loading="lazy">
+        </button>
+        <figcaption><span class="fl">Figure 2</span><span class="cap-title">Jurisdictions by Number of Instructional Core and Systemic Domains in Which Their Literacy Laws Reference MLs, 2019–2025</span></figcaption>
+      </figure>
+      <figure class="slide" role="group" aria-roledescription="slide" aria-label="4 of 4: Figure 3">
+        <button class="fig slide-img" type="button" data-src="figures/figure-3-web.png" data-label="Figure 3" data-title="Number of Jurisdictions Whose Literacy Legislation Addresses Each Domain, 2019–2025" aria-label="View Figure 3 full size">
+          <img src="figures/figure-3-web.png" alt="Figure 3: Number of Jurisdictions Whose Literacy Legislation Addresses Each Domain, 2019–2025" loading="lazy">
+        </button>
+        <figcaption><span class="fl">Figure 3</span><span class="cap-title">Number of Jurisdictions Whose Literacy Legislation Addresses Each Domain, 2019–2025</span></figcaption>
+      </figure>
+      </div>
+      <button type="button" class="car-btn next" aria-label="Next">&#8250;</button>
+    </div>
+    <div class="car-thumbs">
+      <button type="button" class="cthumb" data-i="0" aria-label="Go to Overview"><img src="figures/overview-thumb.png" alt=""><span>Overview</span></button>
+      <button type="button" class="cthumb" data-i="1" aria-label="Go to Figure 1"><img src="figures/figure-1-web-thumb.png" alt=""><span>Figure 1</span></button>
+      <button type="button" class="cthumb" data-i="2" aria-label="Go to Figure 2"><img src="figures/figure-2-web-thumb.png" alt=""><span>Figure 2</span></button>
+      <button type="button" class="cthumb" data-i="3" aria-label="Go to Figure 3"><img src="figures/figure-3-web-thumb.png" alt=""><span>Figure 3</span></button>
+    </div>
   </div>
+
   <div class="classes-intro">
     <h3>How We Grouped the 40 States and DC</h3>
     <p>We coded ML provisions in nine policy domains. Five make up the <b>instructional core</b>: instruction, assessment and screening, teacher preparation, professional development, and targeted resources and staffing. Four are <b>systemic</b>, governing the systems around instruction: student protections and flexibility, funding, leadership and representation, and accountability. States and DC are grouped by how many domains their literacy laws reach and whether any of them is in the core. The grouping counts domains; it does not assess the strength of individual provisions.</p>
@@ -383,41 +420,6 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
       <div class="ex-legend" id="ex-legend"></div>
     </div>
     <aside class="ex-panel" id="ex-panel" aria-live="polite"></aside>
-  </div>
-</section>
-
-<section id="figures">
-  <div class="skick">Report figures</div>
-  <div class="carousel" aria-roledescription="carousel" aria-label="Report figures">
-    <div class="car-stage">
-      <button type="button" class="car-btn prev" aria-label="Previous">&#8249;</button>
-      <div class="car-track" id="car-track" tabindex="0">
-      <figure class="slide" role="group" aria-roledescription="slide" aria-label="1 of 3: Figure 1">
-        <button class="fig slide-img" type="button" data-src="figures/figure-1-web.png" data-label="Figure 1" data-title="Jurisdictions by How Broadly Their Literacy Legislation References Multilingual Learners, 2019–2025" aria-label="View Figure 1 full size">
-          <img src="figures/figure-1-web.png" alt="Figure 1: Jurisdictions by How Broadly Their Literacy Legislation References Multilingual Learners, 2019–2025" loading="lazy">
-        </button>
-        <figcaption><span class="fl">Figure 1</span><span class="cap-title">Jurisdictions by How Broadly Their Literacy Legislation References Multilingual Learners, 2019–2025</span></figcaption>
-      </figure>
-      <figure class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3: Figure 2">
-        <button class="fig slide-img" type="button" data-src="figures/figure-2-web.png" data-label="Figure 2" data-title="Jurisdictions by Number of Instructional Core and Systemic Domains in Which Their Literacy Laws Reference MLs, 2019–2025" aria-label="View Figure 2 full size">
-          <img src="figures/figure-2-web.png" alt="Figure 2: Jurisdictions by Number of Instructional Core and Systemic Domains in Which Their Literacy Laws Reference MLs, 2019–2025" loading="lazy">
-        </button>
-        <figcaption><span class="fl">Figure 2</span><span class="cap-title">Jurisdictions by Number of Instructional Core and Systemic Domains in Which Their Literacy Laws Reference MLs, 2019–2025</span></figcaption>
-      </figure>
-      <figure class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3: Figure 3">
-        <button class="fig slide-img" type="button" data-src="figures/figure-3-web.png" data-label="Figure 3" data-title="Number of Jurisdictions Whose Literacy Legislation Addresses Each Domain, 2019–2025" aria-label="View Figure 3 full size">
-          <img src="figures/figure-3-web.png" alt="Figure 3: Number of Jurisdictions Whose Literacy Legislation Addresses Each Domain, 2019–2025" loading="lazy">
-        </button>
-        <figcaption><span class="fl">Figure 3</span><span class="cap-title">Number of Jurisdictions Whose Literacy Legislation Addresses Each Domain, 2019–2025</span></figcaption>
-      </figure>
-      </div>
-      <button type="button" class="car-btn next" aria-label="Next">&#8250;</button>
-    </div>
-    <div class="car-thumbs">
-      <button type="button" class="cthumb" data-i="0" aria-label="Go to Figure 1"><img src="figures/figure-1-web-thumb.png" alt=""><span>Figure 1</span></button>
-      <button type="button" class="cthumb" data-i="1" aria-label="Go to Figure 2"><img src="figures/figure-2-web-thumb.png" alt=""><span>Figure 2</span></button>
-      <button type="button" class="cthumb" data-i="2" aria-label="Go to Figure 3"><img src="figures/figure-3-web-thumb.png" alt=""><span>Figure 3</span></button>
-    </div>
   </div>
 </section>
 
