@@ -609,7 +609,7 @@ function sRender(){
   if(!hits.length){out.innerHTML='';return}
   var h='<table class="srch"><thead><tr><th>State</th><th>Enacted</th><th>Bill</th></tr></thead><tbody>',ps=null,py=null;
   hits.forEach(function(b){var ns=b[0]!==ps, ny=ns||b[1]!==py;
-    h+='<tr'+(ns&&ps?' class="first"':'')+'><td class="s">'+(ns?NM[b[0]]:'')+'</td><td class="y">'+(ny?b[1]:'')+'</td><td class="b">'+(b[6]?'<a href="../'+b[6]+'" target="_blank" rel="noopener">'+b[2]+'</a>':'<b>'+b[2]+'</b>')+(b[3]?'<span class="nm">'+b[3]+'</span>':'')+(b[4]?'<span class="flag">&#9873; Flagship</span>':'')+'</td></tr>';ps=b[0];py=b[1]});
+    h+='<tr'+(ns&&ps?' class="first"':'')+'><td class="s">'+(ns?NM[b[0]]:'')+'</td><td class="y">'+(ny?b[1]:'')+'</td><td class="b">'+(b[6]?'<a href="../'+b[6]+'" target="_blank" rel="noopener">'+b[2]+'</a>':'<b>'+b[2]+'</b>')+(b[4]?'<span class="flag">&#9873; Flagship</span>':'')+'</td></tr>';ps=b[0];py=b[1]});
   out.innerHTML=h+'</tbody></table>';
 }
 var _r=render; render=function(){_r();sRender()};
