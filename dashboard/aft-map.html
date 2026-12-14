@@ -6,19 +6,20 @@
 <link rel="icon" href="asi-icon.png"><link rel="apple-touch-icon" href="asi-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Where the Principles Land — AFT Resolution Alignment</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
 <style>
 :root {
-  --blue-deep: #0C447C;
-  --blue-mid: #2271B3;
-  --blue-light: #E6F1FB;
-  --amber: #F5A623;
-  --amber-light: #FAEEDA;
+  --blue-deep: #263572;
+  --blue-mid: #1F93BF;
+  --blue-light: #E3F4FA;
+  --amber: #F2934E;
+  --amber-light: #FCE9DC;
   --gray-text: #444;
-  --gray-light: #F3F2EF;
+  --gray-light: #F4F6F9;
   --gray-border: #D8D6D0;
   --white: #FFFFFF;
-  --paper: #FAF8F4;
+  --paper: #FFFFFF;
 }
 
 *{box-sizing:border-box;margin:0;padding:0}
@@ -44,7 +45,7 @@ nav {
   z-index:100;
 }
 .nav-brand {
-  font-family:'Playfair Display', serif;
+  font-family:'Source Serif 4','Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;
   font-size:14px;
   color:rgba(255,255,255,0.85);
   letter-spacing:0.02em;
@@ -98,7 +99,7 @@ nav {
   margin-bottom:1rem;
 }
 .hero h1 {
-  font-family:'Playfair Display', serif;
+  font-family:'Source Serif 4','Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;
   font-size:clamp(28px, 4vw, 44px);
   font-weight:600;
   line-height:1.2;
@@ -123,7 +124,7 @@ nav {
   flex-direction:column;
 }
 .hero-stat-n {
-  font-family:'Playfair Display', serif;
+  font-family:'Source Serif 4','Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;
   font-size:28px;
   color:var(--amber);
   line-height:1;
@@ -153,7 +154,7 @@ section + section {
   margin-bottom:0.5rem;
 }
 section h2 {
-  font-family:'Playfair Display', serif;
+  font-family:'Source Serif 4','Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;
   font-size:22px;
   font-weight:600;
   color:var(--blue-deep);
@@ -210,11 +211,11 @@ section p {
   width:fit-content;
 }
 .tool-tag.interactive { background:var(--blue-light); color:var(--blue-deep); }
-.tool-tag.analysis { background:var(--amber-light); color:#7A4700; }
+.tool-tag.analysis { background:var(--amber-light); color:#A24E14; }
 .tool-tag.visual { background:#F0EEF9; color:#3C3489; }
 
 .tool-card h3 {
-  font-family:'Playfair Display', serif;
+  font-family:'Source Serif 4','Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;
   font-size:17.5px;
   font-weight:600;
   color:var(--blue-deep);
@@ -255,7 +256,7 @@ section p {
   color:#444;
 }
 .finding-n {
-  font-family:'Playfair Display', serif;
+  font-family:'Source Serif 4','Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;
   font-size:18px;
   font-weight:600;
   color:var(--amber);
@@ -309,18 +310,18 @@ footer a:hover { color:white; }
 }
 
 .asibar{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;
-  background:#fff;border-bottom:3px solid #0C447C;box-shadow:inset 0 -6px 0 -3px #C98A3C;
+  background:#fff;border-bottom:3px solid #263572;box-shadow:inset 0 -6px 0 -3px #EF853F;
   padding:12px 24px}
 .asibrand img{display:block;height:44px;width:auto}
 .asibrand{display:flex;align-items:center;gap:14px;text-decoration:none}
 .asibrand span{font:bold 11px -apple-system,Helvetica,sans-serif;letter-spacing:.11em;text-transform:uppercase;
-  color:#854F0B;line-height:1.35;border-left:2px solid #C98A3C;padding-left:13px}
-.asinav a.ext{color:#854F0B}
+  color:#A24E14;line-height:1.35;border-left:2px solid #EF853F;padding-left:13px}
+.asinav a.ext{color:#A24E14}
 @media(max-width:700px){.asibrand span{font-size:9.5px;padding-left:9px}}
 
 .asinav{display:flex;gap:20px;flex-wrap:wrap}
-.asinav a{color:#1F4E79;text-decoration:none;font:13px Georgia,'Times New Roman',serif}
-.asinav a:hover{color:#0C447C;text-decoration:underline}
+.asinav a{color:#263572;text-decoration:none;font:13px Georgia,'Times New Roman',serif}
+.asinav a:hover{color:#263572;text-decoration:underline}
 @media(max-width:700px){.asibar{padding:10px 16px}.asibrand img{height:34px}.asinav{gap:12px}.asinav a{font-size:12px}}
 
 @media(max-width:620px){}
@@ -328,11 +329,11 @@ footer a:hover { color:white; }
 /* the page's original nav rule was styling the branded header's nav */
 .asibar nav.asinav{background:none;padding:0;height:auto;position:static;display:flex;
   align-items:center;justify-content:flex-end;gap:20px;z-index:auto}
-.asibar nav.asinav a{color:#1F4E79;font:13px Georgia,'Times New Roman',serif;letter-spacing:0;font-weight:400}
-.asibar nav.asinav a.ext{color:#854F0B}
-.asibar nav.asinav a:hover{color:#0C447C;text-decoration:underline}
+.asibar nav.asinav a{color:#263572;font:13px Georgia,'Times New Roman',serif;letter-spacing:0;font-weight:400}
+.asibar nav.asinav a.ext{color:#A24E14}
+.asibar nav.asinav a:hover{color:#263572;text-decoration:underline}
 
-.asinav a[aria-current="page"]{color:#0C447C;font-weight:bold;border-bottom:2px solid #C98A3C;padding-bottom:2px}
+.asinav a[aria-current="page"]{color:#263572;font-weight:bold;border-bottom:2px solid #EF853F;padding-bottom:2px}
 
 /* ---- grid cartogram ---- */
 #mapsec .mapwrap{margin-top:1.5rem}
@@ -348,7 +349,7 @@ footer a:hover { color:white; }
 .usmap .cell:hover{transform:scale(1.14);z-index:4;box-shadow:0 2px 10px rgba(12,68,124,.28)}
 .maplegend{display:flex;align-items:center;gap:7px;margin-top:1rem;font-size:11.5px;color:#777;flex-wrap:wrap}
 .maplegend i{width:19px;height:13px;border-radius:2px;display:inline-block}
-#maptip{position:fixed;z-index:60;display:none;max-width:280px;background:#15314C;color:#fff;
+#maptip{position:fixed;z-index:60;display:none;max-width:280px;background:#1B2650;color:#fff;
   font:12px/1.5 'Source Sans 3',sans-serif;padding:9px 12px;border-radius:5px;box-shadow:0 4px 16px rgba(0,0,0,.28);pointer-events:none}
 #maptip b{display:block;font-size:13px;margin-bottom:2px}
 #maptip .k{color:var(--amber);font-weight:600}
@@ -364,6 +365,16 @@ footer a:hover { color:white; }
 .endmark p{margin:0;font-size:12px;line-height:1.6;color:#7A828A;max-width:560px}
 .endmark a{color:var(--blue-deep)}
 </style>
+<style>
+/* dashboard style layer */
+#mapsec{max-width:1240px!important;margin:0 auto!important;padding:2rem 32px 3rem!important}
+#mapsec>p{max-width:none}
+.endmark{max-width:1240px!important;margin:0 auto!important;padding-left:32px!important;padding-right:32px!important}
+body{font-family:'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;color:#2B3340;background:#FFFFFF}
+h1,h2.page-title,.title,.ttl{font-family:'Source Serif 4',Georgia,serif!important;font-weight:600!important;color:#263572}
+.asinav a{font:13px Georgia,'Times New Roman',serif!important}
+.asibrand span{font:bold 11px -apple-system,Helvetica,sans-serif!important}
+</style>
 </head>
 <body>
 <header class="asibar">
@@ -375,7 +386,7 @@ footer a:hover { color:white; }
     <a href="index.html" aria-current="page">Dashboard</a>
   </nav>
 </header>
-<div style="max-width:1240px;margin:0 auto;padding:14px 24px 0;font:14px 'Source Sans 3',-apple-system,Helvetica,sans-serif"><a href="index.html#aft" style="color:#1F4E79;text-decoration:none">&larr; Back to the dashboard</a></div>
+<div style="max-width:1240px;margin:0 auto;padding:14px 24px 0;font:14px 'Source Sans 3',-apple-system,Helvetica,sans-serif"><a href="index.html#aft" style="color:#263572;text-decoration:none">&larr; Back to the dashboard</a></div>
 <section id="mapsec">
   <div class="section-kicker">AFT Resolution Alignment</div>
   <h2>Where the Principles Land</h2>
@@ -399,7 +410,7 @@ const PN=["Strong early childhood foundations","Instruction aligned with literac
 const SCALE=["#F0F6FC", "#DCE5ED", "#CCD7E2", "#BDCAD7", "#AFBDCD", "#A1B2C3", "#94A6B9", "#879BB0", "#7B90A7", "#6E859E", "#627B95", "#56708C", "#4A6684", "#3F5C7B", "#335273", "#28486A", "#1C3E62", "#11355A", "#062B52"];
 let sel=0;
 const tip=document.getElementById('maptip');
-function colour(d){ if(sel) return d.f.includes(sel)?"#0C447C":(d.q.includes(sel)?"#8FB4D6":"#EDEFF1");
+function colour(d){ if(sel) return d.f.includes(sel)?"#263572":(d.q.includes(sel)?"#8FB4D6":"#EDEFF1");
   return SCALE[Math.round(d.k*2)]; }
 function draw(){
   const g=document.getElementById('usmap'); g.innerHTML='';
@@ -415,7 +426,7 @@ function draw(){
       tip.innerHTML='<b>'+d.n+'</b><span class="k">'+d.f.length+' fully'+(d.q.length?', '+d.q.length+' partly':'')+' of 9</span>'+
         (d.f.length? '<ul>'+d.f.map(p=>'<li>'+p+'. '+PN[p-1]+'</li>').join('')+'</ul>':'')+
         (d.q.length? '<div class="part">Partly \u2014 '+d.q.map(p=>'P'+p).join(', ')+'</div>':'')+
-        (!d.f.length&&!d.q.length? '<div class="none">No principle addressed</div>':'')+'<div style="margin-top:6px;color:#F5A623;font-size:11px">Click for the full profile →</div>';
+        (!d.f.length&&!d.q.length? '<div class="none">No principle addressed</div>':'')+'<div style="margin-top:6px;color:#F2934E;font-size:11px">Click for the full profile →</div>';
       tip.style.display='block';
       const w=tip.offsetWidth,h=tip.offsetHeight;
       tip.style.left=Math.min(ev.clientX+14, innerWidth-w-10)+'px';
@@ -427,7 +438,7 @@ function draw(){
   document.querySelectorAll('#mapctl button').forEach(b=>b.classList.toggle('on', +b.dataset.p===sel));
   const L=document.getElementById('maplegend');
   if(sel){
-    L.innerHTML='<i style="background:#0C447C"></i> fully \u2014 <b>'+MAP.filter(d=>d.f.includes(sel)).length+'</b>'+' &nbsp;&nbsp;<i style="background:#8FB4D6"></i> partly \u2014 <b>'+MAP.filter(d=>d.q.includes(sel)).length+'</b>'+' &nbsp;&nbsp;<i style="background:#EDEFF1"></i> not addressed';
+    L.innerHTML='<i style="background:#263572"></i> fully \u2014 <b>'+MAP.filter(d=>d.f.includes(sel)).length+'</b>'+' &nbsp;&nbsp;<i style="background:#8FB4D6"></i> partly \u2014 <b>'+MAP.filter(d=>d.q.includes(sel)).length+'</b>'+' &nbsp;&nbsp;<i style="background:#EDEFF1"></i> not addressed';
   } else {
     L.innerHTML='<span>Principles addressed</span>'+SCALE.map((c,i)=>'<i style="background:'+c+'" title="'+i+'"></i>').join('')+
       '<span>none &rarr; all nine &nbsp;(a principle counts half where only some of its measures are met)</span>';

@@ -3,27 +3,28 @@
 <link rel="icon" href="asi-icon.png"><link rel="apple-touch-icon" href="asi-icon.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AFT Resolution Alignment — State Reading Laws, 2019–2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#0C447C;--title:#1F4E79;--brown:#854F0B;--slate:#3F5A70;--gold:#C98A3C;--line:#D8DEE6;--ink:#222;--gray:#666;
-      --bg-content:#EEF4FB;--bg-educator:#FBF3E6;--bg-system:#EFF3F5;}
+:root{--navy:#263572;--title:#263572;--brown:#A24E14;--slate:#4A5560;--gold:#EF853F;--line:#D8DEE6;--ink:#222;--gray:#666;
+      --bg-content:#EEF4FB;--bg-educator:#FCF1E8;--bg-system:#EFF3F5;}
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:var(--ink);font:14px/1.45 Georgia,'Times New Roman',serif}
+body{margin:0;background:#fff;color:var(--ink);font:14px/1.45 'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif}
 .wrap{max-width:1180px;margin:0 auto;padding:22px 18px 60px}
 h1{font-size:27px;line-height:1.25;color:var(--title);margin:0 0 4px;text-wrap:balance}
 .sub{color:var(--gray);font-style:italic;margin:0 0 16px;font-size:13px}
 .toolbar{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line);padding:8px 0 10px;margin-bottom:0}
 .row1,.row2{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .row2{margin-top:7px}
-input[type=search],select{font:13px Georgia,serif;padding:5px 8px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink)}
+input[type=search],select{font:13px 'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;padding:5px 8px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink)}
 input[type=search]{min-width:230px;flex:1}
-.viewbtn{font:12px Georgia,serif;padding:5px 11px;border:1px solid var(--line);background:#fff;border-radius:4px;cursor:pointer;color:var(--gray)}
+.viewbtn{font:12px 'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;padding:5px 11px;border:1px solid var(--line);background:#fff;border-radius:4px;cursor:pointer;color:var(--gray)}
 .viewbtn.active{background:var(--navy);border-color:var(--navy);color:#fff}
-.chip{font:11.5px Georgia,serif;padding:4px 9px;border:1px solid var(--line);background:#fff;border-radius:11px;cursor:pointer;color:var(--ink)}
+.chip{font:11.5px 'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;padding:4px 9px;border:1px solid var(--line);background:#fff;border-radius:11px;cursor:pointer;color:var(--ink)}
 .chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
 .chip.on.g-educator{background:var(--brown);border-color:var(--brown)}
 .chip.on.g-system{background:var(--slate);border-color:var(--slate)}
 .count{font-size:12px;color:var(--gray);margin-left:auto}
-.tog{font:12px Georgia,serif;color:var(--gray);display:inline-flex;align-items:center;gap:5px;cursor:pointer;user-select:none}
+.tog{font:12px 'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;color:var(--gray);display:inline-flex;align-items:center;gap:5px;cursor:pointer;user-select:none}
 .tog input{accent-color:var(--navy);cursor:pointer}
 table{border-collapse:separate;border-spacing:0;width:100%;margin-top:2px}
 thead th{position:sticky;background:#fff;z-index:20}
@@ -31,13 +32,13 @@ thead tr:nth-child(1) th{top:var(--t0,0px);z-index:22}
 thead tr:nth-child(2) th{top:var(--t1,0px);z-index:21;box-shadow:0 1px 0 var(--line)}
 thead tr:nth-child(1) th.grp{background-clip:padding-box}
 thead tr:nth-child(1) th:first-child{background:#fff}
-th.grp{font:bold 9.5px/1 Georgia,serif;color:#fff;letter-spacing:.06em;text-align:center;padding:4px 0;border-radius:3px}
+th.grp{font:bold 9.5px/1 'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;color:#fff;letter-spacing:.06em;text-align:center;padding:4px 0;border-radius:3px}
 thead tr:first-child th:first-child{border-right:1px solid var(--line)}
 th.grp.content{background:var(--navy)} th.grp.educator{background:var(--brown)} th.grp.system{background:var(--slate)}
 th.dh{height:86px;vertical-align:bottom;padding:0 0 8px;width:56px}
-th.dh div{transform:rotate(-40deg);transform-origin:left bottom;white-space:nowrap;font:bold 11px Georgia,serif;width:56px}
+th.dh div{transform:rotate(-40deg);transform-origin:left bottom;white-space:nowrap;font:bold 11px 'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;width:56px}
 th.dh div span{display:block;line-height:1.12}
-th.nm{text-align:left;padding:0 22px 8px 4px;font:bold 11px Georgia,serif;color:var(--title);vertical-align:bottom;min-width:170px;border-right:1px solid var(--line)}
+th.nm{text-align:left;padding:0 22px 8px 4px;font:bold 11px 'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;color:var(--title);vertical-align:bottom;min-width:170px;border-right:1px solid var(--line)}
 tr.state>td{border-top:1px solid var(--line);padding:9px 4px;vertical-align:middle}
 tr.state{cursor:pointer}
 tr.state:hover{background:#FAFBFD}
@@ -52,10 +53,10 @@ i.dot.v2{background:currentColor}
 .content i.dot{color:var(--navy)} .educator i.dot{color:var(--gold)} .system i.dot{color:var(--slate)}
 /* shared tooltip: dots and chips */
 .tip{display:none;position:absolute;left:50%;bottom:150%;transform:translateX(-50%);
-  background:#222;color:#fff;font:11px/1.4 Georgia,serif;white-space:normal;width:max-content;max-width:240px;
+  background:#222;color:#fff;font:11px/1.4 'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;white-space:normal;width:max-content;max-width:240px;
   text-align:left;padding:5px 9px;border-radius:3px;z-index:50;box-shadow:0 2px 6px rgba(0,0,0,.25)}
 i.dot:hover .tip{display:block}
-.tip b{display:block;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#FFD9A0;margin-bottom:2px}
+.tip b{display:block;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#F9C9A6;margin-bottom:2px}
 td.d:nth-last-child(-n+3) i.dot:hover .tip{left:auto;right:0;transform:none}
 td.d:nth-child(-n+3) i.dot:hover .tip{left:0;right:auto;transform:none}
 tr.bills{display:none}
@@ -66,7 +67,7 @@ table.inner td{padding:3px 4px;font-size:12.5px;border-top:1px dotted #E6EAEF}
 td.bid{white-space:nowrap;padding-left:22px!important;color:var(--ink);position:relative}
 td.bid b{color:var(--title)} td.bid .yr{color:var(--gray);font-size:11px;margin-left:5px}
 td.tp{color:var(--gray);font-size:11.5px;max-width:330px}
-span.tag{display:inline-block;font:bold 8.5px Georgia,serif;letter-spacing:.07em;text-transform:uppercase;
+span.tag{display:inline-block;font:bold 8.5px 'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;letter-spacing:.07em;text-transform:uppercase;
   padding:1px 5px;border-radius:3px;border:1px solid var(--line);color:var(--gray);background:#fff;
   margin-right:4px;vertical-align:1px;white-space:nowrap}
 span.tag.subj{border-color:var(--navy);color:var(--navy);background:var(--bg-content)}
@@ -76,15 +77,15 @@ td.tp .desc{font-style:italic}
 .frm.f1{color:var(--navy)} .frm.f0{color:#C3CAD3}
 .star{color:var(--gold)} .legend{margin-top:26px;border-top:2px solid var(--line);padding-top:16px;display:flex;gap:26px;flex-wrap:wrap}
 .legend table{width:auto;border-collapse:collapse}
-.legend caption{text-align:left;font:bold 11px Georgia,serif;color:var(--title);letter-spacing:.05em;padding-bottom:5px}
+.legend caption{text-align:left;font:bold 11px 'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;color:var(--title);letter-spacing:.05em;padding-bottom:5px}
 .legend td{border:1px solid var(--line);padding:4px 8px;font-size:12px}
 .fielddefs{margin-top:28px}
-.fielddefs h2{font:bold 11px Georgia,serif;color:var(--title);letter-spacing:.06em;margin:0 0 7px;text-transform:uppercase}
+.fielddefs h2{font:bold 11px 'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;color:var(--title);letter-spacing:.06em;margin:0 0 7px;text-transform:uppercase}
 table.fd{width:100%;border-collapse:collapse;border:1.5px solid var(--slate)}
-table.fd th{font:bold 10.5px Georgia,serif;color:#fff;background:var(--slate);text-align:left;
+table.fd th{font:bold 10.5px 'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;color:#fff;background:var(--slate);text-align:left;
   padding:5px 8px;border:1px solid var(--slate);letter-spacing:.05em;text-transform:uppercase}
 table.fd td{border:1px solid var(--line);padding:5px 8px;font-size:12px;vertical-align:top}
-table.fd td.fdg{white-space:nowrap;font:bold 10px Georgia,serif;letter-spacing:.04em;text-align:center;width:1%}
+table.fd td.fdg{white-space:nowrap;font:bold 10px 'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;letter-spacing:.04em;text-align:center;width:1%}
 table.fd td.fdn{white-space:nowrap;font-weight:bold;color:var(--title);width:1%}
 table.fd tr.content td.fdg{background:var(--bg-content);color:var(--navy)}
 table.fd tr.educator td.fdg{background:var(--bg-educator);color:var(--brown)}
@@ -92,7 +93,7 @@ table.fd tr.system td.fdg{background:var(--bg-system);color:var(--slate)}
 table.fd td.fdt{white-space:nowrap;text-align:center;width:1%;font-size:11.5px;color:var(--gray)}
 
 .xwalk{margin:26px 0 6px}
-.xwalk h2{font:bold 13px Georgia,serif;color:var(--title);letter-spacing:.09em;text-transform:uppercase;margin:0 0 8px;padding-bottom:5px;border-bottom:2px solid var(--navy)}
+.xwalk h2{font:bold 13px 'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;color:var(--title);letter-spacing:.09em;text-transform:uppercase;margin:0 0 8px;padding-bottom:5px;border-bottom:2px solid var(--navy)}
 table.xw{width:100%;border-collapse:collapse;table-layout:fixed;border:1.5px solid var(--slate)}
 table.xw td{border:1px solid var(--line);padding:4px 6px;font-size:10.5px;line-height:1.3;vertical-align:top}
 table.xw td b{display:block;font-size:10.5px;color:var(--navy);margin-bottom:1px}
@@ -104,7 +105,7 @@ th.grp b{font-size:10.5px}
 @media(max-width:820px){table.xw,table.xw tr,table.xw td{display:block;width:auto}}
 
 .pchips{display:flex;flex-wrap:wrap;gap:3px;margin-top:4px}
-.pchips .chip{font:10px Georgia,serif;padding:2px 7px;border-radius:9px;line-height:1.35}
+.pchips .chip{font:10px 'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;padding:2px 7px;border-radius:9px;line-height:1.35}
 th.grp{white-space:nowrap;padding:3px 4px;line-height:1.2;font-size:10.5px;letter-spacing:.06em}
 
 .xwalk h2 a{color:var(--navy);text-decoration:none;border-bottom:1px solid rgba(12,68,124,.35)}
@@ -120,7 +121,7 @@ h1 sup{font-size:13px;color:var(--gray);font-weight:normal}
 .whatitis b{color:var(--title)}
 .whatitis sup{font-weight:bold;color:var(--title)}
 
-table.fd td.fdp{white-space:nowrap;text-align:center;width:1%;font:bold 11px Georgia,serif;vertical-align:middle}
+table.fd td.fdp{white-space:nowrap;text-align:center;width:1%;font:bold 11px 'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;vertical-align:middle}
 table.fd tr.content td.fdp{background:var(--bg-content);color:var(--navy)}
 table.fd tr.educator td.fdp{background:var(--bg-educator);color:var(--brown)}
 table.fd tr.system td.fdp{background:var(--bg-system);color:var(--slate)}
@@ -133,20 +134,27 @@ table.fd td.fdd{width:38%}
 @media (max-width:900px){ .gridwrap{overflow-x:auto;-webkit-overflow-scrolling:touch} }
 .asi-body{border-left:3px solid var(--line);margin:9px 0 4px;padding:3px 0 6px 14px;max-width:760px}
 .asibar{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;
-  background:#fff;border-bottom:3px solid #0C447C;box-shadow:inset 0 -6px 0 -3px #C98A3C;
+  background:#fff;border-bottom:3px solid #263572;box-shadow:inset 0 -6px 0 -3px #EF853F;
   padding:12px 24px}
 .asibrand img{display:block;height:44px;width:auto}
 .asibrand{display:flex;align-items:center;gap:14px;text-decoration:none}
 .asibrand span{font:bold 11px -apple-system,Helvetica,sans-serif;letter-spacing:.11em;text-transform:uppercase;
-  color:#854F0B;line-height:1.35;border-left:2px solid #C98A3C;padding-left:13px}
-.asinav a.ext{color:#854F0B}
+  color:#A24E14;line-height:1.35;border-left:2px solid #EF853F;padding-left:13px}
+.asinav a.ext{color:#A24E14}
 @media(max-width:700px){.asibrand span{font-size:9.5px;padding-left:9px}}
 .asinav{display:flex;gap:20px;flex-wrap:wrap}
-.asinav a{color:#1F4E79;text-decoration:none;font:13px Georgia,'Times New Roman',serif}
-.asinav a:hover{color:#0C447C;text-decoration:underline}
+.asinav a{color:#263572;text-decoration:none;font:13px Georgia,'Times New Roman',serif}
+.asinav a:hover{color:#263572;text-decoration:underline}
 @media(max-width:700px){.asibar{padding:10px 16px}.asibrand img{height:34px}.asinav{gap:12px}.asinav a{font-size:12px}}
-.asinav a[aria-current="page"]{color:#0C447C;font-weight:bold;border-bottom:2px solid #C98A3C;padding-bottom:2px}
-</style></head><body>
+.asinav a[aria-current="page"]{color:#263572;font-weight:bold;border-bottom:2px solid #EF853F;padding-bottom:2px}
+</style><style>
+/* dashboard style layer */
+body{font-family:'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;color:#2B3340;background:#FFFFFF}
+h1,h2.page-title,.title,.ttl{font-family:'Source Serif 4',Georgia,serif!important;font-weight:600!important;color:#263572}
+.asinav a{font:13px Georgia,'Times New Roman',serif!important}
+.asibrand span{font:bold 11px -apple-system,Helvetica,sans-serif!important}
+</style>
+</head><body>
 <header class="asibar">
   <a class="asibrand" href="https://www.shankerinstitute.org/issues/literacy/rraa" target="_blank" rel="noopener">
     <img src="asi-logo.png" alt="Albert Shanker Institute"><span>Reading Reform<br>Across America</span></a>
@@ -156,7 +164,7 @@ table.fd td.fdd{width:38%}
     <a href="index.html" aria-current="page">Dashboard</a>
   </nav>
 </header>
-<div style="max-width:1240px;margin:0 auto;padding:14px 24px 0;font:14px 'Source Sans 3',-apple-system,Helvetica,sans-serif"><a href="index.html#aft" style="color:#1F4E79;text-decoration:none">&larr; Back to the dashboard</a></div>
+<div style="max-width:1240px;margin:0 auto;padding:14px 24px 0;font:14px 'Source Sans 3',-apple-system,Helvetica,sans-serif"><a href="index.html#aft" style="color:#263572;text-decoration:none">&larr; Back to the dashboard</a></div>
 <div class="wrap">
 <h1>What States Are Doing in Literacy Legislation, 2019–2025<sup>†</sup></h1>
 
