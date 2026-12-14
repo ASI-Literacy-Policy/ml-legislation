@@ -393,7 +393,7 @@ table.cmp th.fh small{display:block;font-size:10.5px;font-weight:400;color:var(-
 table.cmp th.st{text-align:left;font-weight:600;color:var(--ink);white-space:nowrap}
 table.cmp tbody tr:hover{background:var(--gray-light)}
 td.nolaw{color:var(--muted);font-size:13px;font-style:italic}
-.cm{font-size:16px;line-height:1}.cm.a{color:var(--blue-deep);font-size:18px}.cm.m{color:#5BA3D9;font-size:17px}.cm.x{color:#C3C7CD}
+.cm{display:inline-flex;vertical-align:middle}.ic{display:block}.cmp-key span{display:inline-flex;align-items:center;gap:6px}.cmp-key .ic{width:18px;height:18px}table.cmp td{padding:8px 12px}
 .cmp-empty{color:var(--muted);font-size:14px}
 </style>
 </head>
@@ -512,7 +512,7 @@ td.nolaw{color:var(--muted);font-size:13px;font-style:italic}
   <h2>Compare States</h2>
   <p>Select the states you would like to compare and the fields to include. A dot means the field appears in at least one of the state’s reading laws; a check mark means at least one law addresses it in depth. Fields marked 2023–25 were coded only for laws enacted from 2023 on.</p>
   <div class="cmp-controls"><div class="pk" id="pk-states"></div><div class="pk" id="pk-fields"></div><button type="button" class="cmp-dl" id="cmp-csv">Download table (CSV)</button></div>
-  <div class="cmp-key"><span><span class="cm a">&#10004;</span> Addressed</span><span><span class="cm m">&#9679;</span> Mentioned</span><span><span class="cm x">&#10007;</span> Absent</span></div>
+  <div class="cmp-key"><span><svg class="ic" viewBox="0 0 22 22" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#263572"/><path d="M6.4 11.4l3 3 6.2-6.6" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg> Addressed</span><span><svg class="ic" viewBox="0 0 22 22" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="#5BB6E3"/></svg> Mentioned</span><span><svg class="ic" viewBox="0 0 22 22" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="9.2" fill="none" stroke="#D3D7DD" stroke-width="1.4"/><path d="M8 8l6 6M14 8l-6 6" stroke="#B9BEC6" stroke-width="1.6" stroke-linecap="round"/></svg> Absent</span></div>
   <div class="cmp-wrap" id="cmp-table"></div>
 </section>
 
@@ -598,7 +598,7 @@ function picker(root,items,sel,label,unit){
 }
 document.addEventListener('click',function(e){if(!e.target.closest('.pk')){document.querySelectorAll('.pk-p').forEach(function(p){p.hidden=true})}});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.pk-p').forEach(function(p){p.hidden=true})});
-var mark={2:'<span class="cm a" title="Addressed">&#10004;</span>',1:'<span class="cm m" title="Mentioned">&#9679;</span>',0:'<span class="cm x" title="Absent">&#10007;</span>'};
+var mark={2:'<span class="cm" title="Addressed" role="img" aria-label="Addressed"><svg class="ic" viewBox="0 0 22 22" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#263572"/><path d="M6.4 11.4l3 3 6.2-6.6" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>',1:'<span class="cm" title="Mentioned" role="img" aria-label="Mentioned"><svg class="ic" viewBox="0 0 22 22" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="#5BB6E3"/></svg></span>',0:'<span class="cm" title="Absent" role="img" aria-label="Absent"><svg class="ic" viewBox="0 0 22 22" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="9.2" fill="none" stroke="#D3D7DD" stroke-width="1.4"/><path d="M8 8l6 6M14 8l-6 6" stroke="#B9BEC6" stroke-width="1.6" stroke-linecap="round"/></svg></span>'};
 function render(){
   var out=document.getElementById('cmp-table');
   var fs=F.map(function(f,i){return i}).filter(function(i){return selF.indexOf(i)>-1});
