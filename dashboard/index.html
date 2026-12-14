@@ -374,6 +374,16 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
 .srch-count{font-size:15px;font-weight:600;color:var(--ink);margin:14px 0 4px}
 #srch-table{max-height:720px;overflow:auto;border:1px solid var(--gray-border);border-radius:3px}
 table.srch thead th{position:sticky;top:0;background:var(--white);z-index:1}
+#srch-table table.srch{font-size:13.5px}
+#srch-table table.srch th{padding:6px 10px;font-size:12px}
+#srch-table table.srch td{padding:4px 10px;line-height:1.5}
+#srch-table table.srch td.s{width:150px}
+#srch-table table.srch td.y{width:56px}
+#srch-table td.b{display:flex;flex-wrap:wrap;gap:2px 14px}
+#srch-table .bl{white-space:nowrap}
+#srch-table .flag{font-size:10.5px;padding:0 6px;margin-left:5px}
+#srch-table{max-height:640px;max-width:760px}
+
 table.srch{border-collapse:collapse;width:100%;font-size:14.5px}
 table.srch th{font-size:13px;font-weight:700;color:var(--ink);text-align:left;padding:8px 12px;border-bottom:2px solid var(--blue-deep)}
 table.srch td{padding:7px 12px;border-bottom:1px solid var(--gray-border);vertical-align:top}
@@ -607,9 +617,10 @@ function sRender(){
   var where=dc?(n?n+' state'+(n===1?'':'s')+' and DC':'DC'):(n+' state'+(n===1?'':'s'));
   cnt.textContent=(selQ.length?'Found ':'All ')+hits.length+' law'+(hits.length===1?'':'s')+(hits.length?' in '+where:'')+(selQ.length?' addressing every selected feature.':'. Select features to narrow the list.');
   if(!hits.length){out.innerHTML='';return}
-  var h='<table class="srch"><thead><tr><th>State</th><th>Enacted</th><th>Bill</th></tr></thead><tbody>',ps=null,py=null;
-  hits.forEach(function(b){var ns=b[0]!==ps, ny=ns||b[1]!==py;
-    h+='<tr'+(ns&&ps?' class="first"':'')+'><td class="s">'+(ns?NM[b[0]]:'')+'</td><td class="y">'+(ny?b[1]:'')+'</td><td class="b">'+(b[6]?'<a href="../'+b[6]+'" target="_blank" rel="noopener">'+b[2]+'</a>':'<b>'+b[2]+'</b>')+(b[4]?'<span class="flag">&#9873; Flagship</span>':'')+'</td></tr>';ps=b[0];py=b[1]});
+  var groups=[];hits.forEach(function(b){var l=groups[groups.length-1];if(l&&l.s===b[0]&&l.y===b[1])l.b.push(b);else groups.push({s:b[0],y:b[1],b:[b]})});
+  var h='<table class="srch"><thead><tr><th>State</th><th>Year</th><th>Bills</th></tr></thead><tbody>',ps=null;
+  groups.forEach(function(g){var ns=g.s!==ps;
+    h+='<tr'+(ns&&ps?' class="first"':'')+'><td class="s">'+(ns?NM[g.s]:'')+'</td><td class="y">'+g.y+'</td><td class="b">'+g.b.map(function(b){return '<span class="bl">'+(b[6]?'<a href="../'+b[6]+'" target="_blank" rel="noopener">'+b[2]+'</a>':'<b>'+b[2]+'</b>')+(b[4]?'<span class="flag" title="Flagship">&#9873; Flagship</span>':'')+'</span>'}).join('')+'</td></tr>';ps=g.s});
   out.innerHTML=h+'</tbody></table>';
 }
 var _r=render; render=function(){_r();sRender()};
