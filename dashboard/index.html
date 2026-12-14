@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="asi-icon.png">
 <title>State Reading Laws, 2019–2025 — Albert Shanker Institute</title>
-<meta name="description" content="What the 460 reading laws enacted by 49 states and DC between 2019 and 2025 address, from the ASI Literacy Policy Database.">
+<meta name="description" content="What the 460 reading laws enacted by 49 states and DC between 2019 and 2025 address, from the ASI Literacy Legislation Database.">
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -472,6 +472,31 @@ td.nolaw{color:var(--muted);font-size:13px;font-style:italic}
 .cm{display:inline-flex;vertical-align:middle}.ic{display:block}.cmp-key span{display:inline-flex;align-items:center;gap:6px}.cmp-key .ic{width:18px;height:18px}table.cmp td{padding:8px 12px}
 .cmp-empty{color:var(--muted);font-size:14px}
 .hero-note{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.55;color:rgba(255,255,255,.85);max-width:820px;margin-top:.4rem}
+
+.tools-nav{background:#fff;border-bottom:1px solid var(--gray-border);position:sticky;top:0;z-index:30;box-shadow:0 2px 10px rgba(20,30,60,.06)}
+.tn-in{max-width:1240px;margin:0 auto;padding:10px 32px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.tn{display:flex;flex-direction:column;gap:3px;padding:10px 12px;border:1px solid var(--gray-border);border-radius:3px;text-decoration:none;color:var(--gray-text);background:var(--white)}
+.tn b{font-family:'Source Serif 4',Georgia,serif;font-size:15.5px;font-weight:600;color:var(--blue-deep);line-height:1.2}
+.tn span{font-size:12.5px;line-height:1.35}
+.tn:hover{border-color:var(--blue-mid)}
+.tn.on{background:var(--blue-deep);border-color:var(--blue-deep)}
+.tn.on b,.tn.on span{color:#fff}
+.tn:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+body.tabbed section.tab{display:none}
+body.tabbed section.tab.on{display:block}
+.sp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:1.2rem}
+.sp{display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid var(--gray-border);border-radius:3px;text-decoration:none;color:var(--ink);font-size:14px;background:var(--white)}
+.sp b{font:700 12px 'Source Sans 3',sans-serif;color:#fff;background:var(--blue-deep);border-radius:3px;padding:2px 6px;min-width:30px;text-align:center}
+.sp:hover{border-color:var(--blue-mid);background:var(--blue-light)}
+.aft-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:1.2rem}
+.aft-c{display:flex;flex-direction:column;gap:6px;padding:1.1rem 1.2rem;border:1px solid var(--gray-border);border-top:4px solid var(--blue-deep);border-radius:3px;text-decoration:none;color:var(--gray-text);background:var(--white)}
+.aft-c:hover{border-color:var(--blue-mid);box-shadow:0 4px 16px rgba(34,113,179,.1)}
+.aft-k{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--bronze)}
+.aft-c b{font-family:'Source Serif 4',Georgia,serif;font-size:18px;font-weight:600;color:var(--blue-deep);line-height:1.25}
+.aft-c span:not(.aft-k){font-size:14px;line-height:1.5}
+.aft-c em{font-style:normal;font-weight:600;font-size:14px;color:var(--blue-deep);margin-top:auto;padding-top:.4rem}
+@media(max-width:900px){.tn-in{grid-template-columns:repeat(2,minmax(0,1fr));padding:10px 16px}.tools-nav{position:static}.aft-cards{grid-template-columns:1fr}}
+@media print{.tools-nav{display:none}body.tabbed section.tab{display:block!important}}
 </style>
 </head>
 <body>
@@ -488,10 +513,10 @@ td.nolaw{color:var(--muted);font-size:13px;font-style:italic}
 
 <div class="hero">
   <div class="hero-inner">
-    <div class="kicker">Albert Shanker Institute · ASI Literacy Policy Database</div>
+    <div class="kicker">Albert Shanker Institute · ASI Literacy Legislation Database</div>
     <h1>Reading Reform Across America: State Reading Laws, 2019–2025</h1>
     <p class="sub">What 460 reading laws enacted by 49 states and DC address</p>
-    <p class="hero-note">Map the laws state by state, compare states side by side, and search for the laws that address the features you care about.</p>
+    <p class="hero-note">Choose a tool below: map the laws state by state, open a state’s profile, compare states side by side, see how laws line up with the AFT reading resolution, or search for the laws that address the features you care about.</p>
   </div>
 </div>
 
@@ -502,6 +527,14 @@ td.nolaw{color:var(--muted);font-size:13px;font-style:italic}
 
 
 
+
+<nav class="tools-nav" aria-label="Dashboard tools"><div class="tn-in">
+  <a class="tn" href="#explore" data-t="explore"><b>State-by-State Maps</b><span>Laws enacted each year, and which states address each measure.</span></a>
+  <a class="tn" href="#profiles" data-t="profiles"><b>State Profiles</b><span>One page per state: its laws, what they address, and the texts.</span></a>
+  <a class="tn" href="#compare" data-t="compare"><b>Compare States</b><span>Line up states side by side on the fields you choose.</span></a>
+  <a class="tn" href="#aft" data-t="aft"><b>AFT Resolution Alignment</b><span>State laws against the nine principles of the AFT 2026 reading resolution.</span></a>
+  <a class="tn" href="#search" data-t="search"><b>Search Laws</b><span>Find the laws that address the features you care about.</span></a>
+</div></nav>
 <section id="explore">
   <h2>State-by-State Maps</h2>
   <p>Choose a view, then hover over a state for a quick look, or click it to open the state’s full profile.</p>
@@ -519,6 +552,12 @@ td.nolaw{color:var(--muted);font-size:13px;font-style:italic}
   </div>
 </section>
 
+<section id="profiles">
+  <h2>State Profiles</h2>
+  <p>Choose a state or DC for its profile: the reading laws it enacted from 2019 to 2025, what they address, and links to each law’s enacted text. You can also open a profile by clicking a state on the map.</p>
+  <div class="sp-grid"><a class="sp" href="state.html?s=AL"><b>AL</b><span>Alabama</span></a><a class="sp" href="state.html?s=AK"><b>AK</b><span>Alaska</span></a><a class="sp" href="state.html?s=AZ"><b>AZ</b><span>Arizona</span></a><a class="sp" href="state.html?s=AR"><b>AR</b><span>Arkansas</span></a><a class="sp" href="state.html?s=CA"><b>CA</b><span>California</span></a><a class="sp" href="state.html?s=CO"><b>CO</b><span>Colorado</span></a><a class="sp" href="state.html?s=CT"><b>CT</b><span>Connecticut</span></a><a class="sp" href="state.html?s=DE"><b>DE</b><span>Delaware</span></a><a class="sp" href="state.html?s=DC"><b>DC</b><span>District of Columbia</span></a><a class="sp" href="state.html?s=FL"><b>FL</b><span>Florida</span></a><a class="sp" href="state.html?s=GA"><b>GA</b><span>Georgia</span></a><a class="sp" href="state.html?s=HI"><b>HI</b><span>Hawaii</span></a><a class="sp" href="state.html?s=ID"><b>ID</b><span>Idaho</span></a><a class="sp" href="state.html?s=IL"><b>IL</b><span>Illinois</span></a><a class="sp" href="state.html?s=IN"><b>IN</b><span>Indiana</span></a><a class="sp" href="state.html?s=IA"><b>IA</b><span>Iowa</span></a><a class="sp" href="state.html?s=KS"><b>KS</b><span>Kansas</span></a><a class="sp" href="state.html?s=KY"><b>KY</b><span>Kentucky</span></a><a class="sp" href="state.html?s=LA"><b>LA</b><span>Louisiana</span></a><a class="sp" href="state.html?s=ME"><b>ME</b><span>Maine</span></a><a class="sp" href="state.html?s=MD"><b>MD</b><span>Maryland</span></a><a class="sp" href="state.html?s=MA"><b>MA</b><span>Massachusetts</span></a><a class="sp" href="state.html?s=MI"><b>MI</b><span>Michigan</span></a><a class="sp" href="state.html?s=MN"><b>MN</b><span>Minnesota</span></a><a class="sp" href="state.html?s=MS"><b>MS</b><span>Mississippi</span></a><a class="sp" href="state.html?s=MO"><b>MO</b><span>Missouri</span></a><a class="sp" href="state.html?s=MT"><b>MT</b><span>Montana</span></a><a class="sp" href="state.html?s=NE"><b>NE</b><span>Nebraska</span></a><a class="sp" href="state.html?s=NV"><b>NV</b><span>Nevada</span></a><a class="sp" href="state.html?s=NH"><b>NH</b><span>New Hampshire</span></a><a class="sp" href="state.html?s=NJ"><b>NJ</b><span>New Jersey</span></a><a class="sp" href="state.html?s=NM"><b>NM</b><span>New Mexico</span></a><a class="sp" href="state.html?s=NY"><b>NY</b><span>New York</span></a><a class="sp" href="state.html?s=NC"><b>NC</b><span>North Carolina</span></a><a class="sp" href="state.html?s=ND"><b>ND</b><span>North Dakota</span></a><a class="sp" href="state.html?s=OH"><b>OH</b><span>Ohio</span></a><a class="sp" href="state.html?s=OK"><b>OK</b><span>Oklahoma</span></a><a class="sp" href="state.html?s=OR"><b>OR</b><span>Oregon</span></a><a class="sp" href="state.html?s=PA"><b>PA</b><span>Pennsylvania</span></a><a class="sp" href="state.html?s=RI"><b>RI</b><span>Rhode Island</span></a><a class="sp" href="state.html?s=SC"><b>SC</b><span>South Carolina</span></a><a class="sp" href="state.html?s=SD"><b>SD</b><span>South Dakota</span></a><a class="sp" href="state.html?s=TN"><b>TN</b><span>Tennessee</span></a><a class="sp" href="state.html?s=TX"><b>TX</b><span>Texas</span></a><a class="sp" href="state.html?s=UT"><b>UT</b><span>Utah</span></a><a class="sp" href="state.html?s=VT"><b>VT</b><span>Vermont</span></a><a class="sp" href="state.html?s=VA"><b>VA</b><span>Virginia</span></a><a class="sp" href="state.html?s=WA"><b>WA</b><span>Washington</span></a><a class="sp" href="state.html?s=WV"><b>WV</b><span>West Virginia</span></a><a class="sp" href="state.html?s=WI"><b>WI</b><span>Wisconsin</span></a><a class="sp" href="state.html?s=WY"><b>WY</b><span>Wyoming</span></a></div>
+</section>
+
 
 <section id="compare">
   <h2>Compare States</h2>
@@ -526,6 +565,17 @@ td.nolaw{color:var(--muted);font-size:13px;font-style:italic}
   <div class="cmp-controls"><div class="pk" id="pk-states"></div><div class="pk" id="pk-fields"></div><button type="button" class="cmp-dl" id="cmp-csv">Download table (CSV)</button></div>
   <div class="cmp-key"><span><svg class="ic" viewBox="0 0 22 22" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#263572"/><path d="M6.4 11.4l3 3 6.2-6.6" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg> Addressed</span><span><svg class="ic" viewBox="0 0 22 22" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="#5BB6E3"/></svg> Mentioned</span><span><svg class="ic" viewBox="0 0 22 22" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="9.2" fill="none" stroke="#D3D7DD" stroke-width="1.4"/><path d="M8 8l6 6M14 8l-6 6" stroke="#B9BEC6" stroke-width="1.6" stroke-linecap="round"/></svg> Absent</span></div>
   <div class="cmp-wrap" id="cmp-table"></div>
+</section>
+
+
+<section id="aft">
+  <h2>AFT Resolution Alignment</h2>
+  <p>In 2026 the American Federation of Teachers adopted a resolution recommitting to early reading instruction and support. These pages arrange the ASI database’s measures under nine principles derived from that resolution, so you can see which principles each state’s reading laws speak to.</p>
+  <div class="aft-cards">
+    <a class="aft-c" href="aft-alignment.html"><span class="aft-k">Table</span><b>What States Are Doing Under the Nine Principles</b><span>Every state and DC across 14 measures grouped under the nine principles, with each state’s bills underneath.</span><em>Open the alignment table</em></a>
+    <a class="aft-c" href="aft-resolution.html"><span class="aft-k">Reference</span><b>Nine Principles in the AFT Reading Resolution</b><span>A study copy of the resolution with each passage labelled by the principle it supports.</span><em>Read the principles</em></a>
+    <a class="aft-c" href="https://www.aft.org/resolution/recommitting-early-reading-instruction-and-support" target="_blank" rel="noopener"><span class="aft-k">Source</span><b>The AFT Resolution</b><span>The official text of “Recommitting to Early Reading Instruction and Support” on aft.org.</span><em>Open on aft.org &#8599;</em></a>
+  </div>
 </section>
 
 <section id="search">
@@ -555,7 +605,7 @@ td.nolaw{color:var(--muted);font-size:13px;font-style:italic}
 
 <div class="endmark">
   <a href="https://www.shankerinstitute.org/issues/literacy/rraa" target="_blank" rel="noopener"><img src="asi-logo.png" alt="Albert Shanker Institute"></a>
-  <p>Reading Reform Across America · State reading laws, 2019–2025.<br>Source: ASI Literacy Policy Database, Albert Shanker Institute.</p>
+  <p>Reading Reform Across America · State reading laws, 2019–2025.<br>Source: ASI Literacy Legislation Database, Albert Shanker Institute.</p>
 </div>
 <script>(function(){
 var S=[{"a":"AL","n":"Alabama","r":6,"c":6,"y":[2,1,1,3,2,2,2],"v":[2,2,2,0,2,0,2,2,2,2,0,2,1,2,1,2,1,1,2,2,2,1,2,0,2,2,1]},{"a":"AK","n":"Alaska","r":0,"c":0,"y":[0,0,0,1,0,0,0],"v":[2,2,2,0,0,0,1,2,1,2,0,0,0,2,0,2,1,1,1,1,2,2,2,0,2,2,2]},{"a":"AZ","n":"Arizona","r":5,"c":1,"y":[3,0,3,2,2,1,2],"v":[2,2,2,0,0,0,2,2,2,2,0,2,0,2,2,0,1,1,1,1,2,2,1,0,2,1,1]},{"a":"AR","n":"Arkansas","r":5,"c":4,"y":[5,0,3,0,4,0,4],"v":[2,0,2,0,0,0,2,2,2,2,2,0,1,2,2,2,2,2,1,1,2,1,0,0,2,2,2]},{"a":"CA","n":"California","r":4,"c":0,"y":[0,2,4,2,2,3,6],"v":[2,2,2,2,0,0,2,2,2,2,2,2,1,2,2,2,2,1,2,2,2,2,2,2,1,2,2]},{"a":"CO","n":"Colorado","r":4,"c":2,"y":[3,2,1,3,3,1,2],"v":[2,2,0,0,0,2,2,2,2,2,0,2,1,2,2,2,2,1,1,0,2,2,2,0,0,1,2]},{"a":"CT","n":"Connecticut","r":3,"c":9,"y":[2,0,4,0,4,3,1],"v":[2,2,0,0,0,0,2,2,2,2,2,2,1,2,0,2,2,1,2,1,2,2,2,0,0,1,1]},{"a":"DE","n":"Delaware","r":4,"c":9,"y":[0,0,3,2,0,2,2],"v":[2,2,2,0,2,0,2,2,1,2,0,0,2,2,0,0,2,0,1,1,1,2,1,0,1,1,0]},{"a":"DC","n":"District of Columbia","r":5,"c":8,"y":[0,1,0,1,0,2,0],"v":[2,0,0,0,0,0,1,2,2,1,2,2,0,2,0,0,0,0,0,0,2,2,1,0,0,1,1]},{"a":"FL","n":"Florida","r":7,"c":8,"y":[1,0,4,2,9,7,7],"v":[2,2,2,2,0,0,2,2,2,2,2,2,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2]},{"a":"GA","n":"Georgia","r":6,"c":7,"y":[1,1,1,0,2,2,2],"v":[2,2,2,2,2,2,2,2,2,2,2,0,0,2,2,2,1,1,0,0,2,2,0,2,0,1,2]},{"a":"HI","n":"Hawaii","r":7,"c":0,"y":[0,0,0,0,0,0,0],"v":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},{"a":"ID","n":"Idaho","r":2,"c":1,"y":[1,2,1,2,1,1,2],"v":[2,0,0,0,0,0,2,2,2,2,2,2,0,2,2,2,0,0,0,0,2,1,0,0,0,2,0]},{"a":"IL","n":"Illinois","r":2,"c":5,"y":[1,1,2,0,1,3,3],"v":[2,2,2,2,2,2,2,2,1,1,0,0,1,1,2,1,1,1,0,0,2,2,2,0,0,1,1]},{"a":"IN","n":"Indiana","r":3,"c":5,"y":[2,1,1,0,4,4,7],"v":[2,2,2,0,0,0,2,2,2,2,2,2,1,2,2,2,0,1,2,1,1,2,1,2,2,1,1]},{"a":"IA","n":"Iowa","r":3,"c":4,"y":[1,1,0,2,1,4,0],"v":[2,2,2,0,0,0,2,2,0,1,0,0,0,2,1,1,0,0,0,0,2,2,2,2,2,1,1]},{"a":"KS","n":"Kansas","r":5,"c":3,"y":[1,0,1,1,1,3,0],"v":[2,0,2,0,0,0,2,2,1,1,0,2,1,2,2,0,1,1,1,1,2,2,2,2,0,1,2]},{"a":"KY","n":"Kentucky","r":4,"c":5,"y":[2,2,1,1,1,3,5],"v":[2,0,2,0,0,0,2,2,2,2,2,0,2,2,2,2,2,1,1,1,1,1,2,0,2,2,2]},{"a":"LA","n":"Louisiana","r":6,"c":4,"y":[0,1,4,6,7,4,0],"v":[2,0,2,0,0,0,2,2,2,2,2,2,1,2,2,2,0,2,2,2,2,1,1,0,2,2,2]},{"a":"ME","n":"Maine","r":0,"c":10,"y":[1,0,0,0,1,0,0],"v":[0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]},{"a":"MD","n":"Maryland","r":4,"c":8,"y":[1,0,1,2,1,2,0],"v":[2,2,2,0,0,0,2,2,0,2,0,0,2,2,0,0,0,1,0,0,1,1,1,0,0,2,2]},{"a":"MA","n":"Massachusetts","r":2,"c":10,"y":[0,0,0,1,0,0,1],"v":[0,0,2,0,0,0,0,1,0,1,0,0,0,2,1,0,0,2,1,1,0,1,2,0,0,1,2]},{"a":"MI","n":"Michigan","r":2,"c":7,"y":[1,1,2,1,5,4,0],"v":[2,2,2,2,2,2,2,2,2,2,0,2,1,2,2,2,2,2,2,2,2,2,2,0,0,2,2]},{"a":"MN","n":"Minnesota","r":2,"c":4,"y":[1,1,0,0,2,3,1],"v":[2,2,2,0,2,2,2,2,2,2,2,2,1,2,2,2,2,0,1,1,2,2,2,2,1,2,2]},{"a":"MS","n":"Mississippi","r":6,"c":5,"y":[1,1,3,1,1,2,0],"v":[2,0,2,0,2,2,2,2,0,1,0,0,1,1,0,0,0,0,0,0,2,0,1,0,0,1,0]},{"a":"MO","n":"Missouri","r":4,"c":4,"y":[1,1,0,2,2,1,2],"v":[2,2,2,0,2,2,2,2,2,2,0,0,1,2,0,2,2,1,2,1,2,1,1,2,2,2,2]},{"a":"MT","n":"Montana","r":2,"c":2,"y":[1,0,0,0,1,0,1],"v":[2,0,0,0,0,0,1,1,0,0,0,0,0,2,0,0,0,0,1,0,2,0,0,0,0,1,0]},{"a":"NE","n":"Nebraska","r":4,"c":3,"y":[0,0,1,0,1,2,0],"v":[2,0,2,0,0,0,0,2,2,1,0,0,1,2,0,2,0,1,2,1,2,1,2,2,1,2,0]},{"a":"NV","n":"Nevada","r":3,"c":1,"y":[3,0,1,0,2,0,5],"v":[2,0,2,0,0,0,1,2,1,1,2,2,1,2,0,2,0,1,1,1,1,2,1,0,2,2,1]},{"a":"NH","n":"New Hampshire","r":1,"c":10,"y":[0,0,0,0,1,1,0],"v":[2,2,2,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,2,1,0,0,0,1,0]},{"a":"NJ","n":"New Jersey","r":3,"c":8,"y":[0,0,0,0,0,1,0],"v":[0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,1,0]},{"a":"NM","n":"New Mexico","r":5,"c":2,"y":[3,0,0,0,2,1,2],"v":[2,2,2,0,2,2,2,2,0,2,2,2,1,2,0,0,2,1,1,1,2,2,2,0,1,1,1]},{"a":"NY","n":"New York","r":2,"c":8,"y":[0,0,0,0,0,3,1],"v":[2,2,2,0,0,0,0,1,0,1,0,2,0,0,2,0,0,0,0,0,2,2,1,0,0,1,0]},{"a":"NC","n":"North Carolina","r":5,"c":6,"y":[1,1,4,0,0,0,0],"v":[2,2,2,0,0,0,2,2,1,2,0,2,2,2,0,2,1,1,2,1,0,2,0,0,2,1,1]},{"a":"ND","n":"North Dakota","r":2,"c":3,"y":[1,0,1,0,2,0,0],"v":[2,0,0,0,0,0,2,2,0,2,0,0,1,2,2,0,0,0,0,0,2,0,0,0,0,1,0]},{"a":"OH","n":"Ohio","r":3,"c":6,"y":[1,0,3,1,1,3,1],"v":[2,0,2,0,0,0,2,2,2,2,2,2,2,2,2,2,0,2,1,1,2,2,1,2,2,1,2]},{"a":"OK","n":"Oklahoma","r":6,"c":3,"y":[3,1,2,1,2,1,3],"v":[2,2,2,0,0,0,2,2,0,1,0,2,1,2,2,2,1,2,2,1,2,2,1,2,2,2,0]},{"a":"OR","n":"Oregon","r":3,"c":0,"y":[0,0,0,0,1,0,3],"v":[2,0,2,0,0,0,0,2,1,2,2,2,0,2,0,1,0,2,2,0,0,2,2,0,0,1,1]},{"a":"PA","n":"Pennsylvania","r":3,"c":7,"y":[0,1,0,1,0,2,0],"v":[2,2,2,2,0,0,2,2,2,2,2,0,0,1,2,0,1,1,0,1,2,2,0,2,0,2,1]},{"a":"RI","n":"Rhode Island","r":2,"c":9,"y":[1,0,0,2,0,0,0],"v":[0,0,0,0,2,2,2,2,0,0,0,0,1,1,0,0,0,0,0,0,2,0,0,0,0,1,0]},{"a":"SC","n":"South Carolina","r":5,"c":7,"y":[0,0,1,0,0,1,0],"v":[2,2,2,2,0,0,1,2,2,1,0,2,2,2,2,1,0,2,2,1,1,1,0,2,2,2,2]},{"a":"SD","n":"South Dakota","r":3,"c":3,"y":[0,1,0,0,0,0,0],"v":[2,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0]},{"a":"TN","n":"Tennessee","r":5,"c":5,"y":[0,0,2,1,1,0,1],"v":[2,0,0,0,0,0,2,2,0,2,0,2,0,2,1,0,0,2,2,2,2,1,0,0,1,1,2]},{"a":"TX","n":"Texas","r":7,"c":3,"y":[4,0,3,0,3,0,2],"v":[2,0,2,0,0,0,1,2,0,1,2,2,2,2,2,1,1,2,1,1,2,2,1,2,1,1,2]},{"a":"UT","n":"Utah","r":4,"c":1,"y":[7,6,0,2,4,1,1],"v":[2,2,2,0,0,0,2,2,2,2,0,2,1,2,2,2,1,2,1,1,2,1,1,0,0,2,2]},{"a":"VT","n":"Vermont","r":1,"c":9,"y":[0,0,1,0,0,1,1],"v":[2,0,2,0,0,0,2,2,0,1,0,2,1,2,2,0,1,0,1,1,1,0,2,0,0,1,2]},{"a":"VA","n":"Virginia","r":4,"c":7,"y":[3,8,2,3,9,5,5],"v":[2,2,2,0,0,0,2,2,2,1,2,2,1,2,2,2,1,1,2,1,2,2,1,2,1,2,2]},{"a":"WA","n":"Washington","r":2,"c":0,"y":[0,1,0,1,1,2,1],"v":[0,0,0,0,0,0,1,1,0,1,0,2,0,1,1,0,0,2,1,1,1,2,2,0,0,1,2]},{"a":"WV","n":"West Virginia","r":4,"c":6,"y":[0,0,0,0,2,1,0],"v":[2,2,2,0,0,0,2,2,0,1,0,2,1,2,2,1,2,2,1,1,2,1,1,2,2,1,1]},{"a":"WI","n":"Wisconsin","r":2,"c":6,"y":[0,1,0,1,1,1,1],"v":[2,2,2,2,2,0,2,2,2,2,2,2,0,2,2,2,0,2,2,0,2,1,0,2,2,1,1]},{"a":"WY","n":"Wyoming","r":3,"c":2,"y":[1,0,0,1,0,0,1],"v":[0,0,0,0,0,0,0,2,0,1,0,0,0,2,2,2,0,1,0,0,2,0,0,0,0,1,0]}],YRS=[2019, 2020, 2021, 2022, 2023, 2024, 2025],M=[["five", "Five Pillars of Reading", "skill", 0, false, "A single law names phonemic or phonological awareness, phonics, vocabulary, fluency, and comprehension."], ["ol", "Oral Language", "skill", 0, false, "Oral language, listening and speaking, expressive or receptive language."], ["wri", "Writing", "skill", 0, false, ""], ["bk", "Background Knowledge", "skill", 0, false, "Background or content knowledge as a foundation of comprehension."], ["mor", "Morphology", "skill", 0, false, ""], ["syn", "Syntax", "skill", 0, false, ""], ["prep", "Teacher Preparation", "teach", 0, true, ""], ["pd", "Professional Development", "teach", 0, true, ""], ["coach", "Coaching", "teach", 0, true, "Addressed: the law mandates or funds literacy coaching."], ["curr", "Curriculum & Materials", "teach", 0, true, ""], ["clist", "Approved Curriculum Lists", "teach", 0, false, "Coded for laws enacted from 2023 on."], ["llk", "Leader SoR Knowledge", "teach", 0, false, "School leaders must acquire or show knowledge of literacy or the science of reading."], ["tv", "Teacher Voice", "teach", 0, true, "Addressed: teachers hold a majority on a deciding body or are consulted on a literacy instrument. Mentioned: a teacher seat on a body."], ["asm", "Assessment", "stud", 0, true, ""], ["scr", "Screening", "stud", 0, true, "Coded for laws enacted from 2023 on."], ["plan", "Reading Plan", "stud", 0, true, "Individual reading or improvement plans for students who struggle."], ["mtss", "MTSS", "stud", 0, true, "A named multi-tiered system of support or RTI. Addressed: the law mandates or funds it."], ["tut", "Tutoring", "stud", 0, true, ""], ["sum", "Summer Programs", "stud", 0, true, ""], ["aft", "After-School Programs", "stud", 0, true, ""], ["dys", "Students with Dyslexia", "grp", 0, true, ""], ["ml", "Multilingual Learners", "grp", 0, true, "Addressed: provisions in at least one instructional-core domain. Mentioned: systemic domains only, such as funding or retention exemptions."], ["crt", "Culturally Relevant Instruction", "grp", 0, true, "Culturally relevant or sustaining practices and materials."], ["cue", "Prohibits Three-Cueing", "tr", 0, false, "Coded for laws enacted from 2023 on."], ["ret", "Grade Retention", "tr", 0, true, "Retention or promotion tied to reading."], ["fp", "Family Participation", "fam", 0, true, "Addressed: parents take part, through home reading plans, family literacy programs, training, or a role in their child’s plan. Mentioned: parents receive information only."], ["com", "Community Engagement", "fam", 0, true, "Libraries, community organizations, and other partners."]],G={"skill": "Reading Skills", "teach": "Teacher Supports", "stud": "Student Supports", "grp": "Student Groups", "fam": "Families & Community", "tr": "Three-Cueing & Grade Retention"};
@@ -753,6 +803,18 @@ document.getElementById('sr-link').addEventListener('click',function(){writeURL(
   function ok(){msg.textContent='Link copied';setTimeout(function(){msg.textContent=''},2500)}
   if(navigator.clipboard){navigator.clipboard.writeText(url).then(ok,function(){prompt('Copy this link:',url)})}else{prompt('Copy this link:',url)}});
 if(new URLSearchParams(location.search).get('f')||location.hash==='#search'){setTimeout(function(){var s=document.getElementById('search');if(s)s.scrollIntoView()},300)}
+})();
+</script>
+<script>
+(function(){var ids=['explore','profiles','compare','aft','search'];document.body.classList.add('tabbed');
+ids.forEach(function(i){var s=document.getElementById(i);if(s)s.classList.add('tab')});
+function show(id,scroll){if(ids.indexOf(id)<0)id='explore';ids.forEach(function(i){var s=document.getElementById(i);if(s)s.classList.toggle('on',i===id)});
+  document.querySelectorAll('.tn').forEach(function(a){var on=a.dataset.t===id;a.classList.toggle('on',on);a.setAttribute('aria-current',on?'page':'false')});
+  if(scroll){var n=document.querySelector('.tools-nav');window.scrollTo({top:n.offsetTop,behavior:'auto'})}}
+document.querySelectorAll('.tn').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();history.replaceState(null,'',location.pathname+location.search+'#'+a.dataset.t);show(a.dataset.t,true)})});
+var h=location.hash.replace('#','');if(!h&&new URLSearchParams(location.search).get('f'))h='search';
+show(h||'explore',!!h);
+window.addEventListener('hashchange',function(){show(location.hash.replace('#',''),true)});
 })();
 </script>
 </body>
