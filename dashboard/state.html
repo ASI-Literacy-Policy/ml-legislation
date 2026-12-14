@@ -560,8 +560,11 @@ if(!bills.length){main.innerHTML='<section><p class="st-none">'+name+' has no re
 var mx=Math.max.apply(null,YRS.map(function(y){return yrs[y]||0}));
 var bars=YRS.map(function(y){var v=yrs[y]||0;return '<div class="yb1"><div class="ybv">'+(v||'')+'</div><div class="ybb'+(y>=2023?' post':'')+'" style="height:'+(v/mx*100)+'%"></div><div class="ybl">'+y+'</div></div>'}).join('');
 // profile
+// fields left out of state profiles (Esther's form, 2026-12-14)
+var HIDE={"Phonemic Awareness": 1, "Phonological Awareness": 1, "Phonics": 1, "Vocabulary": 1, "Fluency": 1, "Comprehension": 1, "Professional Development [List]": 1, "Professional Development Format": 1, "School Leadership": 1, "District Leadership": 1, "Assessment/Screening [List]": 1, "Reading Disability/Disorder": 1, "Bilingual/Multilingual": 1, "Opportunity/Achievement Gap": 1, "Family Participation": 1, "Funding": 1};
 var prof='',g=null;
 F.forEach(function(f,k){
+  if(HIDE[f[1]])return;
   if(f[0]!==g){if(g)prof+='</div></div>';g=f[0];prof+='<div class="pg-grp"><h3>'+GN[g]+'</h3><div class="pg-rows">'}
   var v=S[2][k],a=0,m=0;bills.forEach(function(b){var x=+b[5][k];if(x===2)a++;else if(x===1)m++});
   var det=f[2]==='d'?(a?a+' addressed':'')+(a&&m?', ':'')+(m?m+' mentioned':''):(a+m?(a+m)+' law'+(a+m===1?'':'s'):'');
