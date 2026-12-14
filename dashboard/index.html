@@ -474,7 +474,14 @@ td.nolaw{color:var(--muted);font-size:13px;font-style:italic}
 .hero-note{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.55;color:rgba(255,255,255,.85);max-width:820px;margin-top:.4rem}
 
 .tools-nav{background:#fff;border-bottom:1px solid var(--gray-border);position:sticky;top:0;z-index:30;box-shadow:0 2px 10px rgba(20,30,60,.06)}
-.tn-in{max-width:1240px;margin:0 auto;padding:10px 32px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.tn-in{max-width:1240px;margin:0 auto;padding:10px 32px;display:grid;grid-template-columns:1fr 1fr 1fr 1.45fr;gap:10px}
+.tn-aft{background:linear-gradient(135deg,#F4F8FD 0%,#DCE8F6 100%);border-color:#A9C2E2;position:relative}
+.tn-aft b{font-size:18px}
+.nine{display:flex;gap:4px;margin-top:6px}
+.nine i{font:700 10.5px 'Source Sans 3',sans-serif;font-style:normal;width:22px;height:20px;border-radius:3px;display:flex;align-items:center;justify-content:center;color:#fff}
+.nine i.pc{background:#263572}.nine i.pe{background:#B9771F}
+.tn-aft.on{background:var(--blue-deep)}
+.tn-aft.on .nine i.pc{background:#5E7FC0}.tn-aft.on .nine i.pe{background:#E2A65A}
 .sp-pick{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:22px;padding:14px 16px;background:var(--blue-light);border-radius:3px;font-size:14.5px;color:var(--ink);max-width:980px}
 .sp-pick b{color:var(--blue-deep)}
 .sp-pick select{font:600 14px 'Source Sans 3',sans-serif;padding:7px 10px;border:1px solid var(--gray-border);border-radius:3px;background:var(--white);color:var(--ink)}
@@ -534,8 +541,8 @@ body.tabbed section.tab.on{display:block}
 <nav class="tools-nav" aria-label="Dashboard tools"><div class="tn-in">
   <a class="tn" href="#explore" data-t="explore"><b>State-by-State Maps</b><span>Laws enacted each year and each measure, with a profile for every state.</span></a>
   <a class="tn" href="#compare" data-t="compare"><b>Compare States</b><span>Line up states side by side on the fields you choose.</span></a>
-  <a class="tn" href="#aft" data-t="aft"><b>AFT Resolution Alignment</b><span>State laws against the nine principles of the AFT 2026 reading resolution.</span></a>
   <a class="tn" href="#search" data-t="search"><b>Search Laws</b><span>Find the laws that address the features you care about.</span></a>
+  <a class="tn tn-aft" href="#aft" data-t="aft"><b>AFT Resolution Alignment</b><span>State laws against the nine principles of the AFT 2026 early reading resolution.</span><span class="nine" aria-hidden="true"><i class="pc">1</i><i class="pc">2</i><i class="pc">3</i><i class="pc">4</i><i class="pe">5</i><i class="pe">6</i><i class="pe">7</i><i class="pe">8</i><i class="pe">9</i></span></a>
 </div></nav>
 <section id="explore">
   <h2>State-by-State Maps</h2>
@@ -564,17 +571,6 @@ body.tabbed section.tab.on{display:block}
   <div class="cmp-wrap" id="cmp-table"></div>
 </section>
 
-
-<section id="aft">
-  <h2>AFT Resolution Alignment</h2>
-  <p>In 2026 the American Federation of Teachers adopted a resolution recommitting to early reading instruction and support. These pages arrange the ASI database’s measures under nine principles derived from that resolution, so you can see which principles each state’s reading laws speak to.</p>
-  <div class="aft-cards">
-    <a class="aft-c" href="aft-alignment.html"><span class="aft-k">Table</span><b>What States Are Doing Under the Nine Principles</b><span>Every state and DC across 14 measures grouped under the nine principles, with each state’s bills underneath.</span><em>Open the alignment table</em></a>
-    <a class="aft-c" href="aft-resolution.html"><span class="aft-k">Reference</span><b>Nine Principles in the AFT Reading Resolution</b><span>A study copy of the resolution with each passage labelled by the principle it supports.</span><em>Read the principles</em></a>
-    <a class="aft-c" href="https://www.aft.org/resolution/recommitting-early-reading-instruction-and-support" target="_blank" rel="noopener"><span class="aft-k">Source</span><b>The AFT Resolution</b><span>The official text of “Recommitting to Early Reading Instruction and Support” on aft.org.</span><em>Open on aft.org &#8599;</em></a>
-  </div>
-</section>
-
 <section id="search">
   <h2>Search Reading Laws</h2>
   <p>Find the specific laws that address the features you select. By default a law is listed only if it addresses every selected feature in depth; switch to “Any” or include mentions to widen the search. Results are grouped by state, newest first. Select a bill number to open its enacted text, or the arrow beside it to see how it matches.</p>
@@ -596,6 +592,17 @@ body.tabbed section.tab.on{display:block}
     <div><p class="srch-key"><span class="bl fl"><a>Flagship bills</a></span> are shown in orange: each state’s primary comprehensive reading law.</p><div class="cmp-wrap" id="srch-table"></div></div>
   </div>
 </section>
+
+<section id="aft">
+  <h2>AFT Resolution Alignment</h2>
+  <p>In 2026 the American Federation of Teachers adopted a resolution recommitting to early reading instruction and support. These pages arrange the ASI database’s measures under nine principles derived from that resolution, so you can see which principles each state’s reading laws speak to.</p>
+  <div class="aft-cards">
+    <a class="aft-c" href="aft-alignment.html"><span class="aft-k">Table</span><b>What States Are Doing Under the Nine Principles</b><span>Every state and DC across 14 measures grouped under the nine principles, with each state’s bills underneath.</span><em>Open the alignment table</em></a>
+    <a class="aft-c" href="aft-resolution.html"><span class="aft-k">Reference</span><b>Nine Principles in the AFT Reading Resolution</b><span>A study copy of the resolution with each passage labelled by the principle it supports.</span><em>Read the principles</em></a>
+    <a class="aft-c" href="https://www.aft.org/resolution/recommitting-early-reading-instruction-and-support" target="_blank" rel="noopener"><span class="aft-k">Source</span><b>The AFT Resolution</b><span>The official text of “Recommitting to Early Reading Instruction and Support” on aft.org.</span><em>Open on aft.org &#8599;</em></a>
+  </div>
+</section>
+
 
 
 
@@ -803,7 +810,7 @@ if(new URLSearchParams(location.search).get('f')||location.hash==='#search'){set
 })();
 </script>
 <script>
-(function(){var ids=['explore','compare','aft','search'];var sps=document.getElementById('sp-sel');if(sps)sps.addEventListener('change',function(){if(sps.value)location.href='state.html?s='+sps.value});document.body.classList.add('tabbed');
+(function(){var ids=['explore','compare','search','aft'];var sps=document.getElementById('sp-sel');if(sps)sps.addEventListener('change',function(){if(sps.value)location.href='state.html?s='+sps.value});document.body.classList.add('tabbed');
 ids.forEach(function(i){var s=document.getElementById(i);if(s)s.classList.add('tab')});
 function show(id,scroll){if(ids.indexOf(id)<0)id='explore';ids.forEach(function(i){var s=document.getElementById(i);if(s)s.classList.toggle('on',i===id)});
   document.querySelectorAll('.tn').forEach(function(a){var on=a.dataset.t===id;a.classList.toggle('on',on);a.setAttribute('aria-current',on?'page':'false')});
