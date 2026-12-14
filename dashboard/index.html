@@ -381,7 +381,9 @@ table.srch thead th{position:sticky;top:0;background:var(--white);z-index:1}
 #srch-table table.srch td.y{width:56px}
 #srch-table td.b{display:flex;flex-wrap:wrap;gap:2px 14px}
 #srch-table .bl{white-space:nowrap}
-#srch-table .flag{font-size:10.5px;padding:0 6px;margin-left:5px}
+#srch-table .bl.fl a,#srch-table .bl.fl b,.srch-key .bl.fl a{color:#C8611E;font-weight:700}
+#srch-table .bl.fl a:hover{color:#A24E14}
+.srch-key{font-size:13px;color:var(--gray-text);margin:2px 0 8px}
 #srch-table{max-height:640px;max-width:760px}
 
 table.srch{border-collapse:collapse;width:100%;font-size:14.5px}
@@ -488,6 +490,7 @@ td.nolaw{color:var(--muted);font-size:13px;font-style:italic}
   <p>Find the specific laws that address the features you select. A law is listed only if it addresses every selected feature; for features coded in depth, laws that only mention the feature are left out. Results are grouped by state, newest first. Select a bill number to open its enacted text.</p>
   <div class="cmp-controls"><div class="pk" id="pk-search"></div><button type="button" class="cmp-dl" id="srch-csv">Download results (CSV)</button></div>
   <p class="srch-count" id="srch-count" aria-live="polite"></p>
+  <p class="srch-key"><span class="bl fl"><a>Flagship bills</a></span> are shown in orange: each state’s primary comprehensive reading law.</p>
   <div class="cmp-wrap" id="srch-table"></div>
 </section>
 
@@ -617,7 +620,7 @@ function sRender(){
   var groups=[];hits.forEach(function(b){var l=groups[groups.length-1];if(l&&l.s===b[0]&&l.y===b[1])l.b.push(b);else groups.push({s:b[0],y:b[1],b:[b]})});
   var h='<table class="srch"><thead><tr><th>State</th><th>Year</th><th>Bills</th></tr></thead><tbody>',ps=null;
   groups.forEach(function(g){var ns=g.s!==ps;
-    h+='<tr'+(ns&&ps?' class="first"':'')+'><td class="s">'+(ns?NM[g.s]:'')+'</td><td class="y">'+g.y+'</td><td class="b">'+g.b.map(function(b){return '<span class="bl">'+(b[6]?'<a href="../'+b[6]+'" target="_blank" rel="noopener">'+b[2]+'</a>':'<b>'+b[2]+'</b>')+(b[4]?'<span class="flag" title="Flagship">&#9873; Flagship</span>':'')+'</span>'}).join('')+'</td></tr>';ps=g.s});
+    h+='<tr'+(ns&&ps?' class="first"':'')+'><td class="s">'+(ns?NM[g.s]:'')+'</td><td class="y">'+g.y+'</td><td class="b">'+g.b.map(function(b){return '<span class="bl'+(b[4]?' fl':'')+'"'+(b[4]?' title="Flagship bill"':'')+'>'+(b[6]?'<a href="../'+b[6]+'" target="_blank" rel="noopener">'+b[2]+'</a>':'<b>'+b[2]+'</b>')+'</span>'}).join('')+'</td></tr>';ps=g.s});
   out.innerHTML=h+'</tbody></table>';
 }
 var _r=render; render=function(){_r();sRender()};
