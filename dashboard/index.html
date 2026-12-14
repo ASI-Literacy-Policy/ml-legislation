@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="asi-icon.png">
+<title>State Reading Laws, 2019–2025 — Albert Shanker Institute</title>
+<meta name="description" content="What the 460 reading laws enacted by 49 states and DC between 2019 and 2025 address, from the ASI Literacy Policy Database.">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue-deep:#263572; --blue-mid:#1F93BF; --blue-light:#E3F4FA;
+  --amber:#F2934E; --amber-light:#FCE9DC; --bronze:#A24E14; --copper:#EF853F;
+  --ink:#2B3340; --gray-text:#4A4F57; --muted:#6B7280;
+  --gray-light:#F1F3F6; --gray-border:#D5DAE1; --white:#FFFFFF; --paper:#FFFFFF;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+section{scroll-margin-top:12px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;color:var(--gray-text);background:var(--paper);line-height:1.6}
+a{color:var(--blue-deep)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+/* ASI header (shared with the rest of the site) */
+.asibar{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;background:#fff;
+  border-bottom:3px solid var(--blue-deep);box-shadow:inset 0 -6px 0 -3px var(--copper);padding:12px 24px}
+.asibrand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.asibrand img{display:block;height:44px;width:auto}
+.asibrand span{font:bold 11px -apple-system,Helvetica,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:var(--bronze);
+  line-height:1.35;border-left:2px solid var(--copper);padding-left:13px}
+.asinav{display:flex;gap:20px;flex-wrap:wrap}
+.asinav a{color:#1F4E79;text-decoration:none;font:13px Georgia,'Times New Roman',serif}
+.asinav a:hover{color:var(--blue-deep);text-decoration:underline}
+.asinav a.ext{color:var(--bronze)}
+.asinav a[aria-current="page"]{color:var(--blue-deep);font-weight:bold;border-bottom:2px solid var(--copper);padding-bottom:2px}
+
+/* Hero */
+.hero{background:var(--blue-deep);color:#fff;padding:4.5rem 32px 3.5rem}
+.hero h1{max-width:900px}
+.hero-inner{max-width:1176px;margin:0 auto}
+.kicker{font-size:13.0px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--amber);margin-bottom:1rem}
+.hero h1{font-family:'Source Serif 4',Georgia,serif;font-size:clamp(28px,4.2vw,44px);font-weight:600;line-height:1.18;margin-bottom:.6rem;text-wrap:balance}
+.hero .sub{font-family:'Source Serif 4',Georgia,serif;font-size:clamp(17px,2.2vw,22px);color:rgba(255,255,255,.82);margin-bottom:1.4rem;text-wrap:balance}
+.hero .byline{font-size:14px;color:rgba(255,255,255,.7);margin-bottom:2rem}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;border-top:1px solid rgba(255,255,255,.18);padding-top:1.5rem}
+.stat-n{font-family:'Source Serif 4',Georgia,serif;font-size:30px;color:var(--amber);line-height:1;font-variant-numeric:tabular-nums}
+.stat-l{font-size:12px;color:rgba(255,255,255,.68);margin-top:6px;line-height:1.4}
+.hero-dots{display:block;width:100%;height:auto;margin-top:2.6rem;overflow:visible}
+.hero-dots g:hover circle{stroke:#fff;stroke-width:1.2}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:2rem}
+.btn{display:inline-block;font:600 14px 'Source Sans 3',sans-serif;padding:10px 18px;border-radius:3px;text-decoration:none}
+.btn.primary{background:var(--amber);color:#2A1404}
+.btn.primary[aria-disabled="true"]{background:rgba(255,255,255,.14);color:rgba(255,255,255,.7);cursor:default}
+.btn.ghost{border:1px solid rgba(255,255,255,.4);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.08)}
+
+/* Sections */
+section{max-width:1240px;margin:0 auto;padding:3rem 32px}
+section + section{border-top:1px solid var(--gray-border)}
+.skick{font-size:13.0px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--blue-mid);margin-bottom:.5rem}
+h2{font-family:'Source Serif 4',Georgia,serif;font-size:24px;font-weight:600;color:var(--blue-deep);margin-bottom:.8rem;text-wrap:balance}
+section > p,.summary-text p{font-size:15.5px;line-height:1.7;max-width:none;margin-bottom:.9rem}
+.summary-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:start}
+.key-ideas{margin-top:1.6rem}
+.ki-label{font-size:13.0px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--bronze);margin-bottom:.6rem}
+.ki-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ki-grid .premise{margin-top:0;max-width:none;display:flex;align-items:center}
+.ki-grid .premise p{font-size:18px;line-height:1.5}
+.ki-grid .premise strong{font-weight:600;color:var(--blue-deep)}
+
+/* Premise */
+.premise{max-width:900px;background:var(--white);border:1px solid var(--gray-border);border-left:4px solid var(--copper);padding:1.4rem 1.6rem;margin-top:1.2rem}
+.premise p{font-family:'Source Serif 4',Georgia,serif;font-size:19px;line-height:1.5;color:var(--ink)}
+.premise p + p{font-family:'Source Sans 3',sans-serif;font-size:14.5px;color:var(--gray-text);margin-top:.8rem;line-height:1.65}
+
+/* Findings */
+.findings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:1.4rem}
+.finding{display:grid;grid-template-columns:1fr;gap:.6rem;align-items:start;background:var(--gray-light);border-radius:3px;padding:1rem 1.2rem}
+.finding .n{font-family:'Source Serif 4',Georgia,serif;font-size:28px;line-height:1;color:var(--bronze);font-variant-numeric:tabular-nums}
+.finding .n small{display:block;font-family:'Source Sans 3',sans-serif;font-size:11px;color:var(--muted);margin-top:5px;letter-spacing:.02em}
+.finding p{font-size:14.5px;line-height:1.6}
+
+/* Domain bars */
+.domains{max-width:820px;margin:1.6rem auto 0;background:var(--white);border:1px solid var(--gray-border);border-radius:3px;padding:1.3rem 1.4rem}
+.domains h3{font-size:14px;font-weight:600;color:var(--blue-deep);margin-bottom:.2rem}
+.domains .note{font-size:12.5px;color:var(--muted);margin-bottom:1rem}
+.bar{display:grid;grid-template-columns:200px 1fr 34px;gap:10px;align-items:center;margin:6px 0;font-size:13.5px}
+.bar .track{height:14px;background:var(--gray-light);border-radius:2px;overflow:hidden}
+.bar .fill{height:100%;border-radius:2px}
+.bar.sys .fill{background:var(--copper)}
+.bar.core .fill{background:var(--blue-mid)}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;color:var(--ink)}
+.group-label{font-size:14px;font-weight:700;letter-spacing:0;text-transform:none;color:var(--ink);margin:14px 0 4px}
+.group-label:first-of-type{margin-top:0}
+
+/* Classification */
+.classes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:1.4rem}
+.cls{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--gray-border);border-top:4px solid var(--c);border-radius:3px;padding:1rem 1.1rem}
+.cls .n{font-family:'Source Serif 4',Georgia,serif;font-size:30px;color:var(--c);line-height:1}
+.cls h3{font-size:14.5px;color:var(--ink);margin:.4rem 0 .3rem}
+.cls p{font-size:13px;color:var(--muted);line-height:1.5}
+
+.classes-intro{margin-top:3rem}
+.classes-intro h3{font-family:'Source Serif 4',Georgia,serif;font-size:24px;font-weight:600;color:var(--blue-deep);margin-bottom:.8rem}
+.classes-intro p{font-size:14.5px;line-height:1.65}
+.classes-intro b{color:var(--ink);font-weight:600}
+.cls .unit{font-family:'Source Sans 3',sans-serif;font-size:12px;color:var(--muted);margin-left:8px;letter-spacing:.02em;vertical-align:middle}
+.cls .abbr{margin-top:auto!important;font-size:12.5px;line-height:1.7;font-weight:600;letter-spacing:.01em;color:var(--c);margin-top:.7rem;padding-top:.6rem;border-top:1px solid var(--gray-border)}
+.cls p{margin-bottom:.7rem;font-size:13.5px;color:var(--gray-text);line-height:1.55}
+.classes-note{font-size:13px;color:var(--muted);margin-top:.8rem}
+/* Figures */
+.figs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:1.2rem}
+.fig{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:6px;background:var(--white);border:1px solid var(--gray-border);border-radius:3px;padding:10px;transition:border-color .15s,box-shadow .15s}
+.fig:hover{border-color:var(--blue-mid);box-shadow:0 4px 16px rgba(34,113,179,.1)}
+.fig:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.fig .thumb{display:block;aspect-ratio:4/3;background:#fff;border:1px solid var(--gray-light);border-radius:4px;overflow:hidden}
+.fig img{width:100%;height:100%;object-fit:contain;display:block}
+.fl{font-size:13.0px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--bronze)}
+.ft{font-size:13px;line-height:1.4;color:var(--ink)}
+dialog#lightbox{border:none;border-radius:3px;padding:0;width:min(1200px,94vw);max-height:92vh;background:var(--white);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
+.lb-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:14px 18px;border-bottom:1px solid var(--gray-border)}
+.lb-head .fl{display:block;margin-bottom:2px}
+.lb-title{font-family:'Source Serif 4',Georgia,serif;font-size:17px;color:var(--blue-deep);line-height:1.3}
+.lb-actions{display:flex;align-items:center;gap:14px;flex-shrink:0}
+.lb-actions a{font-size:13px;color:var(--blue-deep)}
+#lb-close{font-size:26px;line-height:1;background:none;border:none;cursor:pointer;color:var(--muted);padding:0 4px}
+.lb-body{overflow:auto;max-height:calc(92vh - 70px);padding:12px}
+.lb-body img{width:100%;height:auto;display:block}
+.carousel{margin-top:1.2rem}
+.car-stage{position:relative;background:var(--white);border:1px solid var(--gray-border);border-radius:3px;overflow:hidden}
+.car-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+.car-track::-webkit-scrollbar{display:none}
+.car-track:focus-visible{outline:3px solid var(--amber);outline-offset:-3px}
+.slide{flex:0 0 100%;scroll-snap-align:center;margin:0;padding:22px 72px 18px;display:flex;flex-direction:column;gap:12px}
+.slide-img{all:unset;cursor:zoom-in;display:flex;align-items:center;justify-content:center;height:min(480px,54vh);background:#fff}
+.slide-img:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.slide-img img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.slide figcaption{text-align:center;order:-1}
+.slide .fl{display:block;margin-bottom:2px}
+.cap-title{font-family:'Source Serif 4',Georgia,serif;font-size:17px;color:var(--blue-deep);line-height:1.35}
+.car-btn{position:absolute;top:calc(50% - 30px);transform:translateY(-50%);z-index:2;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--gray-border);background:var(--white);color:var(--blue-deep);font-size:28px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.car-btn:hover{border-color:var(--blue-mid)}
+.car-btn:disabled{opacity:.35;cursor:default}
+.car-btn.prev{left:14px}.car-btn.next{right:14px}
+.car-thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,190px));justify-content:center;gap:12px;margin-top:12px}
+.cthumb{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px;border:2px solid transparent;border-radius:3px;background:var(--white)}
+.cthumb img{width:100%;aspect-ratio:4/3;object-fit:contain;display:block}
+.cthumb span{font-size:13.0px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--muted)}
+.cthumb.on{border-color:var(--copper)}
+.cthumb.on span{color:var(--bronze)}
+.cthumb:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+@media(max-width:760px){.slide{padding:14px 14px 12px}.car-btn{display:none}.slide-img{height:46vh}.car-thumbs{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.cthumb span{font-size:9px}}
+.es-link a{font-weight:600;color:var(--blue-deep);text-decoration:underline;text-underline-offset:3px}
+.es-link a::after{content:" \203A"}
+.slide-chart{display:flex;align-items:center;justify-content:center;min-height:min(480px,54vh)}
+.slide-chart .domains{margin:0 auto;width:100%;border:none}
+.slide figcaption .dl{display:inline-block;margin-top:.35rem;font-size:13px;font-weight:600;color:var(--blue-deep)}
+.fig-credit{font-size:12.5px;color:var(--muted);margin-top:10px;text-align:center}
+@media print{
+  @page{margin:16mm}
+  body{background:#fff!important}
+  .asinav,.actions,.share,.car-btn,.car-thumbs,.ex-tabs,.ex-controls,.area-tabs,.dl,.es-link,.fig-credit,dialog{display:none!important}
+  .hero{background:#fff!important;color:var(--ink)!important;padding:0 0 12px!important}
+  .hero h1,.hero .sub,.hero .byline,.hero .kicker,.hero .stat-l,.hero .stat-n{color:var(--blue-deep)!important}
+  .hero-dots{display:none}
+  section{padding:14px 0!important;max-width:none}
+  .car-stage{border:none}
+  .car-track{display:block!important;overflow:visible!important}
+  .slide{padding:8px 0!important;break-inside:avoid;page-break-inside:avoid}
+  .slide-img,.slide-chart{height:auto!important;min-height:0!important}
+  .slide-img img{max-height:none}
+  .area-panel[hidden]{display:block!important}
+  .area-panel,.finding,.cls,.steps li,.premise,.ex-wrap,#explore{break-inside:avoid}
+  .findings,.classes,.ki-grid,.steps{gap:10px}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  a{color:inherit;text-decoration:none}
+}
+/* Explore maps */
+.ex-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.2rem}
+.ex-tab{font:600 13.5px 'Source Sans 3',sans-serif;padding:8px 14px;border-radius:3px;border:1px solid var(--gray-border);background:var(--white);color:var(--ink);cursor:pointer}
+.ex-tab:hover{border-color:var(--blue-mid)}
+.ex-tab.on{background:var(--blue-deep);border-color:var(--blue-deep);color:#fff}
+.ex-controls{margin-top:14px;min-height:36px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ex-controls .dchip{font:600 12px 'Source Sans 3',sans-serif;padding:5px 10px;border-radius:3px;border:1px solid var(--gray-border);background:var(--white);color:var(--gray-text);cursor:pointer}
+.ex-controls .dchip.core{border-left:4px solid var(--blue-mid)}
+.ex-controls .dchip.sys{border-left:4px solid var(--copper)}
+.ex-controls .dchip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.ex-controls .grp{font-size:13.0px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--muted);margin:0 4px 0 8px}
+.ex-controls .grp:first-child{margin-left:0}
+.ex-controls .drow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;width:100%}
+.ex-controls .drow .grp{min-width:74px;margin-left:0}
+.ex-controls .dnote{font-size:12.5px;color:var(--muted)}
+.ex-controls .dclear{font:600 12px 'Source Sans 3',sans-serif;border:none;background:none;color:var(--blue-deep);text-decoration:underline;cursor:pointer;margin-left:6px}
+.ex-controls input[type=range]{width:min(360px,70vw);accent-color:var(--blue-deep)}
+.ex-controls .yr{font-family:'Source Serif 4',Georgia,serif;font-size:22px;color:var(--blue-deep);min-width:60px;font-variant-numeric:tabular-nums}
+.ex-controls .play{font:600 13px 'Source Sans 3',sans-serif;padding:6px 12px;border-radius:3px;border:1px solid var(--blue-deep);background:var(--white);color:var(--blue-deep);cursor:pointer}
+.ex-wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;margin-top:16px;align-items:start}
+.tilemap{position:relative;width:100%;max-width:880px;aspect-ratio:11.5/7.217}
+.tile{all:unset;box-sizing:border-box;position:absolute;width:calc(0.94/11.5*100%);height:calc(1.1547*0.94/7.217*100%);
+  clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);display:flex;align-items:center;justify-content:center;
+  font:700 13px 'Source Sans 3',sans-serif;cursor:pointer;transition:transform .12s,background-color .25s,color .25s,filter .12s}
+.tile:hover,.tile.sel{transform:scale(1.1);z-index:2;filter:brightness(.88)}
+.tile:focus-visible{outline:3px solid var(--amber);outline-offset:1px}
+.tile.sel{filter:brightness(.78);font-size:12.5px}
+.ex-legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:14px;font-size:12.5px;color:var(--gray-text)}
+.ex-legend i{display:inline-block;width:16px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.ex-legend b{font-variant-numeric:tabular-nums;color:var(--ink)}
+.ex-panel{background:var(--white);border:1px solid var(--gray-border);border-radius:3px;padding:1.1rem 1.2rem;min-height:300px}
+.ex-panel h3{font-family:'Source Serif 4',Georgia,serif;font-size:20px;color:var(--blue-deep);margin-bottom:.2rem}
+.ex-panel .cl{font-size:13px;font-weight:600;margin-bottom:.8rem}
+.ex-panel .sum{font-family:'Source Serif 4',Georgia,serif;font-size:34px;color:var(--blue-deep);line-height:1;font-variant-numeric:tabular-nums}
+.ex-panel .sumlab{font-size:13px;color:var(--muted);margin:.3rem 0 .9rem}
+.ex-panel ul{list-style:none;display:grid;gap:4px}
+.ex-panel li{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--gray-text)}
+.ex-panel li .dot{width:11px;height:11px;border-radius:50%;border:1.5px solid var(--gray-border);flex-shrink:0}
+.ex-panel li.y{color:var(--ink);font-weight:600}
+.ex-panel li.y.core .dot{background:var(--blue-mid);border-color:var(--blue-mid)}
+.ex-panel li.y.sys .dot{background:var(--copper);border-color:var(--copper)}
+.ex-panel .sub{font-size:13.0px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--muted);margin:.7rem 0 .3rem}
+.ex-panel .hint{font-size:12.5px;color:var(--muted);margin-top:.9rem}
+.ex-panel .names{font-size:13px;line-height:1.6;color:var(--gray-text)}
+@media(max-width:900px){.ex-wrap{grid-template-columns:1fr}.tile{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}}
+/* Areas */
+.area-tabs{display:flex;flex-wrap:wrap;gap:7px;margin-top:1.2rem}
+.area-tab{font:600 13.5px 'Source Sans 3',sans-serif;padding:8px 13px;white-space:nowrap;border-radius:3px;border:1px solid var(--gray-border);background:var(--white);color:var(--ink);cursor:pointer}
+.area-tab:hover{border-color:var(--blue-mid)}
+.area-tab.on{background:var(--blue-deep);border-color:var(--blue-deep);color:#fff}
+.area-tab:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.area-panel{margin-top:18px;background:var(--white);border:1px solid var(--gray-border);border-radius:3px;padding:1.5rem 1.6rem 1.3rem}
+.area-panel h3{font-family:'Source Serif 4',Georgia,serif;font-size:22px;color:var(--blue-deep);margin-bottom:1rem}
+.area-cols{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.area-col h4{font-size:13.0px;font-weight:600;letter-spacing:0;text-transform:none;margin-bottom:.6rem;padding-bottom:.45rem;border-bottom:2px solid}
+.area-col.all h4{color:var(--blue-deep);border-color:var(--blue-mid)}
+.area-col.ml h4{color:var(--bronze);border-color:var(--copper)}
+.area-col.law h4{color:var(--muted);border-color:var(--gray-border)}
+.area-col ul{list-style:none;display:grid;gap:.75rem}
+.area-col li{font-size:15px;line-height:1.5;color:var(--gray-text);padding-left:16px;position:relative}
+.area-col li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.45}
+.area-col.all li::before{background:var(--blue-mid);opacity:1}
+.area-col.ml li::before{background:var(--copper);opacity:1}
+.area-col.law li{font-size:13.5px}
+.area-col li b{font-weight:600;color:var(--ink)}
+@media(max-width:900px){.area-cols{grid-template-columns:1fr;gap:20px}}
+/* Considerations */
+.cons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:1.4rem}
+.con{background:var(--white);border:1px solid var(--gray-border);border-radius:3px;padding:1.1rem 1.2rem}
+.con h3{font-family:'Source Serif 4',Georgia,serif;font-size:17px;color:var(--blue-deep);margin-bottom:.4rem}
+.con p{font-size:13.5px;line-height:1.55}
+.con .ml{margin-top:.6rem;padding-top:.6rem;border-top:1px dashed var(--gray-border);font-size:13px;color:var(--ink)}
+.con .ml b{color:var(--bronze);font-weight:600}
+
+/* Next generation */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 32px;margin-top:1.2rem;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:36px 1fr;gap:12px;font-size:14.5px;line-height:1.6}
+.steps li strong{display:block;font-family:'Source Serif 4',Georgia,serif;font-size:17px;font-weight:600;color:var(--blue-deep);margin-bottom:.3rem}
+.steps li::before{content:counter(s);font-family:'Source Serif 4',Georgia,serif;font-size:22px;color:var(--copper);line-height:1.1}
+
+/* Explore */
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:1.4rem}
+.tool{display:flex;flex-direction:column;gap:.4rem;background:var(--white);border:1px solid var(--gray-border);border-radius:3px;
+  padding:1.2rem 1.3rem;text-decoration:none;color:inherit;transition:border-color .15s,box-shadow .15s}
+.tool:hover{border-color:var(--blue-mid);box-shadow:0 4px 16px rgba(34,113,179,.1)}
+.tag{font-size:13.0px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--blue-deep);background:var(--blue-light);
+  padding:2px 7px;border-radius:4px;width:fit-content}
+.tool h3{font-family:'Source Serif 4',Georgia,serif;font-size:17px;color:var(--blue-deep);line-height:1.3}
+.tool p{font-size:13px;color:var(--muted);line-height:1.5}
+
+/* Citation */
+.cite{background:var(--white);border:1px solid var(--gray-border);border-radius:3px;padding:1rem 1.2rem;font-size:14px;line-height:1.6;color:var(--ink)}
+.cite em{font-style:italic}
+
+.endmark{max-width:1240px;margin:0 auto;padding:26px 24px 46px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;border-top:1px solid var(--gray-border)}
+.endmark img{height:40px;width:auto;display:block}
+.endmark p{font-size:12.5px;line-height:1.6;color:#7A828A;max-width:560px}
+
+@media(max-width:1000px){
+  .cons{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .figs{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .classes,.cons,.tools,.findings,.steps,.summary-grid,.ki-grid{grid-template-columns:1fr}
+  .figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bar{grid-template-columns:120px 1fr 30px;font-size:12.5px}
+  .finding{grid-template-columns:1fr;gap:.4rem}
+  .asibar{padding:10px 16px}.asibrand img{height:34px}.asinav{gap:12px}.asinav a{font-size:12px}
+  .hero{padding:3rem 16px 2.5rem} section{padding:2.4rem 16px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:1.4rem}
+.share-b{font:600 13px 'Source Sans 3',sans-serif;padding:6px 12px;border:1px solid var(--gray-border);border-radius:3px;background:var(--white);color:var(--blue-deep);text-decoration:none;cursor:pointer}
+.share-b:hover{border-color:var(--blue-mid)}
+.share-b:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.share-msg{font-size:13px;color:var(--muted)}
+@media print{.share{display:none!important}}
+
+.hero .kicker{color:#8FD3EC}
+.cap-title{display:block}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.findings{grid-template-columns:repeat(3,minmax(0,1fr))}
+.finding .n{color:var(--blue-deep)}
+.findings .finding:nth-child(n+4) .n{color:var(--bronze)}
+.box-note{font-size:13.5px;color:var(--muted);margin-top:.8rem}
+.spots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:1.4rem}
+.spot{background:var(--white);border:1px solid var(--gray-border);border-radius:3px;padding:1rem 1.15rem;display:flex;flex-direction:column;gap:.35rem}
+.spot .st{font-family:'Source Serif 4',Georgia,serif;font-size:21px;color:var(--blue-deep);line-height:1.1}
+.spot .ar{font-size:12.5px;font-weight:600;color:var(--bronze)}
+.spot p{font-size:14px;line-height:1.55}
+.spot .bill{margin-top:auto;padding-top:.5rem;border-top:1px solid var(--gray-border);font-size:12.5px;color:var(--muted)}
+.area-col.do h4{color:var(--blue-deep);border-color:var(--blue-mid)}
+.area-col.do li::before{background:var(--blue-mid);opacity:1}
+.area-col.more h4{color:var(--bronze);border-color:var(--copper)}
+.area-col.more li::before{background:var(--copper);opacity:1}
+.area-lead{font-family:'Source Serif 4',Georgia,serif;font-size:17px;line-height:1.5;color:var(--ink);margin:-.4rem 0 1.1rem;max-width:900px}
+.model{display:inline-block;margin-top:.35rem;font-size:12px;font-weight:600;color:var(--bronze);background:var(--amber-light);padding:1px 7px;border-radius:3px}
+.lims{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 28px;margin-top:1rem;list-style:none}
+.lims li{font-size:14px;line-height:1.55}
+.lims b{color:var(--ink)}
+.defs{width:100%;border-collapse:collapse;margin-top:1.2rem;font-size:14px}
+.defs th,.defs td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--gray-border)}
+.defs th{font-size:12.5px;color:var(--muted);font-weight:600}
+.defs td:first-child{white-space:nowrap;font-weight:600;color:var(--blue-deep);width:1%}
+.defs-wrap{overflow-x:auto}
+@media(max-width:1000px){.spots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.spots,.lims{grid-template-columns:1fr}.findings{grid-template-columns:1fr}}
+@media print{.spot,.area-panel{break-inside:avoid}}
+
+.scope{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;margin-top:1.4rem;align-items:start}
+.chart{background:var(--white);border:1px solid var(--gray-border);border-radius:3px;padding:1.2rem 1.3rem}
+.chart h3{font-size:14.5px;font-weight:600;color:var(--blue-deep);margin-bottom:.2rem}
+.chart .note{font-size:12.5px;color:var(--muted);margin-bottom:1rem}
+.yb{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;align-items:end;height:220px;border-bottom:1px solid var(--gray-border);padding-top:22px}
+.yb div{position:relative;background:var(--blue-mid);border-radius:2px 2px 0 0}
+.yb div.post{background:var(--blue-deep)}
+.yb div span{position:absolute;top:-20px;left:0;right:0;text-align:center;font-size:12.5px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.yl{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:6px;font-size:12.5px;color:var(--muted);text-align:center;font-variant-numeric:tabular-nums}
+.ys{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:10px;font-size:12px;color:var(--gray-text);text-align:center;font-variant-numeric:tabular-nums}
+.ys b{display:block;color:var(--bronze);font-size:14px}
+.ylab{font-size:12px;color:var(--muted);margin-top:4px}
+.reach{display:grid;gap:10px}
+.rrow{display:grid;grid-template-columns:minmax(0,1fr) 46px;gap:6px 10px;align-items:center}
+.rrow .t{font-size:14px;color:var(--ink)}
+.rrow .t small{display:block;font-size:12.5px;color:var(--muted)}
+.rrow .v{font-family:'Source Serif 4',Georgia,serif;font-size:22px;color:var(--blue-deep);text-align:right;font-variant-numeric:tabular-nums}
+.rrow .track{grid-column:1/-1;height:8px;background:var(--gray-light);border-radius:2px;overflow:hidden}
+.rrow .fill{height:100%;background:var(--copper)}
+.method{font-size:13.5px;color:var(--muted);margin-top:1rem}
+.draft{background:var(--amber-light);color:var(--bronze);font:600 12.5px 'Source Sans 3',sans-serif;text-align:center;padding:6px 16px}
+.mchart{background:var(--white);border:1px solid var(--gray-border);border-radius:3px;padding:1.2rem 1.4rem;margin-top:1.2rem}
+.mkey{display:flex;gap:16px;font-size:12.5px;color:var(--gray-text);margin-bottom:.9rem}
+.mkey i{display:inline-block;width:14px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.mrow{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr) 92px;gap:14px;align-items:center;padding:7px 0;border-top:1px solid var(--gray-light)}
+.mrow:first-of-type{border-top:none}
+.ml{font-size:14px;color:var(--ink);line-height:1.3}
+.ml small,.mv small{display:block;font-size:12px;color:var(--muted);line-height:1.35;margin-top:2px}
+.mt{display:flex;height:14px;background:var(--gray-light);border-radius:2px;overflow:hidden}
+.ma{background:var(--blue-deep)}.mm{background:#8FD3EC}
+.mv{font-family:'Source Serif 4',Georgia,serif;font-size:20px;color:var(--blue-deep);font-variant-numeric:tabular-nums;line-height:1.1}
+.mv small{font-family:'Source Sans 3',sans-serif}
+.secnote{font-size:13px;color:var(--muted);margin-top:.7rem}
+@media(max-width:900px){.scope{grid-template-columns:1fr}}
+@media(max-width:700px){.mrow{grid-template-columns:1fr 70px}.mt{grid-column:1/-1;order:3}}
+</style>
+</head>
+<body>
+<div class="draft">Working draft · figures and wording under review</div>
+<header class="asibar">
+  <a class="asibrand" href="https://www.shankerinstitute.org/issues/literacy/rraa" target="_blank" rel="noopener">
+    <img src="asi-logo.png" alt="Albert Shanker Institute"><span>Reading Reform<br>Across America</span></a>
+  <nav class="asinav" aria-label="Site">
+    <a class="ext" href="https://www.shankerinstitute.org/issues/literacy/rraa" target="_blank" rel="noopener">RRAA Home &#8599;</a>
+    <a href="../reports/">All Reports</a>
+    <a href="index.html" aria-current="page">Dashboard</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="kicker">Albert Shanker Institute · ASI Literacy Policy Database</div>
+    <h1>Reading Reform Across America: State Reading Laws, 2019–2025</h1>
+    <p class="sub">What 460 reading laws enacted by 49 states and DC address</p>
+    <div class="stats">
+      <div><div class="stat-n">460</div><div class="stat-l">reading laws enacted, 2019–2025</div></div>
+      <div><div class="stat-n">49 + DC</div><div class="stat-l">states with at least one reading law</div></div>
+      <div><div class="stat-n">251</div><div class="stat-l">enacted since 2023, more than in the four years before</div></div>
+    </div>
+    <div class="actions">
+      <a class="btn ghost" href="#explore">Explore the Maps</a>
+    </div>
+    <svg class="hero-dots" viewBox="0 0 996.0 148.0" role="img" aria-label="Dot grid: each column is a state or DC, ordered by number of reading laws; each row a year from 2019 (top) to 2025 (bottom); dot size shows how many laws the state enacted that year. Blue dots are 2019–2022, orange 2023–2025."><g><title>Virginia: 35 laws, 2019–2025</title><circle cx="8.0" cy="8.0" r="7.4" fill="#8FD3EC"/><circle cx="8.0" cy="30.0" r="8.6" fill="#8FD3EC"/><circle cx="8.0" cy="52.0" r="6.1" fill="#8FD3EC"/><circle cx="8.0" cy="74.0" r="7.4" fill="#8FD3EC"/><circle cx="8.0" cy="96.0" r="8.6" fill="#F2934E"/><circle cx="8.0" cy="118.0" r="8.6" fill="#F2934E"/><circle cx="8.0" cy="140.0" r="8.6" fill="#F2934E"/></g><g><title>Florida: 30 laws, 2019–2025</title><circle cx="27.6" cy="8.0" r="4.7" fill="#8FD3EC"/><circle cx="27.6" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="27.6" cy="52.0" r="8.5" fill="#8FD3EC"/><circle cx="27.6" cy="74.0" r="6.1" fill="#8FD3EC"/><circle cx="27.6" cy="96.0" r="8.6" fill="#F2934E"/><circle cx="27.6" cy="118.0" r="8.6" fill="#F2934E"/><circle cx="27.6" cy="140.0" r="8.6" fill="#F2934E"/></g><g><title>Louisiana: 22 laws, 2019–2025</title><circle cx="47.2" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="47.2" cy="30.0" r="4.7" fill="#8FD3EC"/><circle cx="47.2" cy="52.0" r="8.5" fill="#8FD3EC"/><circle cx="47.2" cy="74.0" r="8.6" fill="#8FD3EC"/><circle cx="47.2" cy="96.0" r="8.6" fill="#F2934E"/><circle cx="47.2" cy="118.0" r="8.5" fill="#F2934E"/><circle cx="47.2" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g><g><title>Utah: 21 laws, 2019–2025</title><circle cx="66.8" cy="8.0" r="8.6" fill="#8FD3EC"/><circle cx="66.8" cy="30.0" r="8.6" fill="#8FD3EC"/><circle cx="66.8" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="66.8" cy="74.0" r="6.1" fill="#8FD3EC"/><circle cx="66.8" cy="96.0" r="8.5" fill="#F2934E"/><circle cx="66.8" cy="118.0" r="4.7" fill="#F2934E"/><circle cx="66.8" cy="140.0" r="4.7" fill="#F2934E"/></g><g><title>California: 19 laws, 2019–2025</title><circle cx="86.4" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="86.4" cy="30.0" r="6.1" fill="#8FD3EC"/><circle cx="86.4" cy="52.0" r="8.5" fill="#8FD3EC"/><circle cx="86.4" cy="74.0" r="6.1" fill="#8FD3EC"/><circle cx="86.4" cy="96.0" r="6.1" fill="#F2934E"/><circle cx="86.4" cy="118.0" r="7.4" fill="#F2934E"/><circle cx="86.4" cy="140.0" r="8.6" fill="#F2934E"/></g><g><title>Indiana: 19 laws, 2019–2025</title><circle cx="106.0" cy="8.0" r="6.1" fill="#8FD3EC"/><circle cx="106.0" cy="30.0" r="4.7" fill="#8FD3EC"/><circle cx="106.0" cy="52.0" r="4.7" fill="#8FD3EC"/><circle cx="106.0" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="106.0" cy="96.0" r="8.5" fill="#F2934E"/><circle cx="106.0" cy="118.0" r="8.5" fill="#F2934E"/><circle cx="106.0" cy="140.0" r="8.6" fill="#F2934E"/></g><g><title>Arkansas: 16 laws, 2019–2025</title><circle cx="125.6" cy="8.0" r="8.6" fill="#8FD3EC"/><circle cx="125.6" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="125.6" cy="52.0" r="7.4" fill="#8FD3EC"/><circle cx="125.6" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="125.6" cy="96.0" r="8.5" fill="#F2934E"/><circle cx="125.6" cy="118.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="125.6" cy="140.0" r="8.5" fill="#F2934E"/></g><g><title>Colorado: 15 laws, 2019–2025</title><circle cx="145.2" cy="8.0" r="7.4" fill="#8FD3EC"/><circle cx="145.2" cy="30.0" r="6.1" fill="#8FD3EC"/><circle cx="145.2" cy="52.0" r="4.7" fill="#8FD3EC"/><circle cx="145.2" cy="74.0" r="7.4" fill="#8FD3EC"/><circle cx="145.2" cy="96.0" r="7.4" fill="#F2934E"/><circle cx="145.2" cy="118.0" r="4.7" fill="#F2934E"/><circle cx="145.2" cy="140.0" r="6.1" fill="#F2934E"/></g><g><title>Kentucky: 15 laws, 2019–2025</title><circle cx="164.8" cy="8.0" r="6.1" fill="#8FD3EC"/><circle cx="164.8" cy="30.0" r="6.1" fill="#8FD3EC"/><circle cx="164.8" cy="52.0" r="4.7" fill="#8FD3EC"/><circle cx="164.8" cy="74.0" r="4.7" fill="#8FD3EC"/><circle cx="164.8" cy="96.0" r="4.7" fill="#F2934E"/><circle cx="164.8" cy="118.0" r="7.4" fill="#F2934E"/><circle cx="164.8" cy="140.0" r="8.6" fill="#F2934E"/></g><g><title>Connecticut: 14 laws, 2019–2025</title><circle cx="184.4" cy="8.0" r="6.1" fill="#8FD3EC"/><circle cx="184.4" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="184.4" cy="52.0" r="8.5" fill="#8FD3EC"/><circle cx="184.4" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="184.4" cy="96.0" r="8.5" fill="#F2934E"/><circle cx="184.4" cy="118.0" r="7.4" fill="#F2934E"/><circle cx="184.4" cy="140.0" r="4.7" fill="#F2934E"/></g><g><title>Michigan: 14 laws, 2019–2025</title><circle cx="204.0" cy="8.0" r="4.7" fill="#8FD3EC"/><circle cx="204.0" cy="30.0" r="4.7" fill="#8FD3EC"/><circle cx="204.0" cy="52.0" r="6.1" fill="#8FD3EC"/><circle cx="204.0" cy="74.0" r="4.7" fill="#8FD3EC"/><circle cx="204.0" cy="96.0" r="8.6" fill="#F2934E"/><circle cx="204.0" cy="118.0" r="8.5" fill="#F2934E"/><circle cx="204.0" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g><g><title>Alabama: 13 laws, 2019–2025</title><circle cx="223.6" cy="8.0" r="6.1" fill="#8FD3EC"/><circle cx="223.6" cy="30.0" r="4.7" fill="#8FD3EC"/><circle cx="223.6" cy="52.0" r="4.7" fill="#8FD3EC"/><circle cx="223.6" cy="74.0" r="7.4" fill="#8FD3EC"/><circle cx="223.6" cy="96.0" r="6.1" fill="#F2934E"/><circle cx="223.6" cy="118.0" r="6.1" fill="#F2934E"/><circle cx="223.6" cy="140.0" r="6.1" fill="#F2934E"/></g><g><title>Arizona: 13 laws, 2019–2025</title><circle cx="243.2" cy="8.0" r="7.4" fill="#8FD3EC"/><circle cx="243.2" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="243.2" cy="52.0" r="7.4" fill="#8FD3EC"/><circle cx="243.2" cy="74.0" r="6.1" fill="#8FD3EC"/><circle cx="243.2" cy="96.0" r="6.1" fill="#F2934E"/><circle cx="243.2" cy="118.0" r="4.7" fill="#F2934E"/><circle cx="243.2" cy="140.0" r="6.1" fill="#F2934E"/></g><g><title>Oklahoma: 13 laws, 2019–2025</title><circle cx="262.8" cy="8.0" r="7.4" fill="#8FD3EC"/><circle cx="262.8" cy="30.0" r="4.7" fill="#8FD3EC"/><circle cx="262.8" cy="52.0" r="6.1" fill="#8FD3EC"/><circle cx="262.8" cy="74.0" r="4.7" fill="#8FD3EC"/><circle cx="262.8" cy="96.0" r="6.1" fill="#F2934E"/><circle cx="262.8" cy="118.0" r="4.7" fill="#F2934E"/><circle cx="262.8" cy="140.0" r="7.4" fill="#F2934E"/></g><g><title>Texas: 12 laws, 2019–2025</title><circle cx="282.4" cy="8.0" r="8.5" fill="#8FD3EC"/><circle cx="282.4" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="282.4" cy="52.0" r="7.4" fill="#8FD3EC"/><circle cx="282.4" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="282.4" cy="96.0" r="7.4" fill="#F2934E"/><circle cx="282.4" cy="118.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="282.4" cy="140.0" r="6.1" fill="#F2934E"/></g><g><title>Illinois: 11 laws, 2019–2025</title><circle cx="302.0" cy="8.0" r="4.7" fill="#8FD3EC"/><circle cx="302.0" cy="30.0" r="4.7" fill="#8FD3EC"/><circle cx="302.0" cy="52.0" r="6.1" fill="#8FD3EC"/><circle cx="302.0" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="302.0" cy="96.0" r="4.7" fill="#F2934E"/><circle cx="302.0" cy="118.0" r="7.4" fill="#F2934E"/><circle cx="302.0" cy="140.0" r="7.4" fill="#F2934E"/></g><g><title>Nevada: 11 laws, 2019–2025</title><circle cx="321.6" cy="8.0" r="7.4" fill="#8FD3EC"/><circle cx="321.6" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="321.6" cy="52.0" r="4.7" fill="#8FD3EC"/><circle cx="321.6" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="321.6" cy="96.0" r="6.1" fill="#F2934E"/><circle cx="321.6" cy="118.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="321.6" cy="140.0" r="8.6" fill="#F2934E"/></g><g><title>Idaho: 10 laws, 2019–2025</title><circle cx="341.2" cy="8.0" r="4.7" fill="#8FD3EC"/><circle cx="341.2" cy="30.0" r="6.1" fill="#8FD3EC"/><circle cx="341.2" cy="52.0" r="4.7" fill="#8FD3EC"/><circle cx="341.2" cy="74.0" r="6.1" fill="#8FD3EC"/><circle cx="341.2" cy="96.0" r="4.7" fill="#F2934E"/><circle cx="341.2" cy="118.0" r="4.7" fill="#F2934E"/><circle cx="341.2" cy="140.0" r="6.1" fill="#F2934E"/></g><g><title>Ohio: 10 laws, 2019–2025</title><circle cx="360.8" cy="8.0" r="4.7" fill="#8FD3EC"/><circle cx="360.8" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="360.8" cy="52.0" r="7.4" fill="#8FD3EC"/><circle cx="360.8" cy="74.0" r="4.7" fill="#8FD3EC"/><circle cx="360.8" cy="96.0" r="4.7" fill="#F2934E"/><circle cx="360.8" cy="118.0" r="7.4" fill="#F2934E"/><circle cx="360.8" cy="140.0" r="4.7" fill="#F2934E"/></g><g><title>Delaware: 9 laws, 2019–2025</title><circle cx="380.4" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="380.4" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="380.4" cy="52.0" r="7.4" fill="#8FD3EC"/><circle cx="380.4" cy="74.0" r="6.1" fill="#8FD3EC"/><circle cx="380.4" cy="96.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="380.4" cy="118.0" r="6.1" fill="#F2934E"/><circle cx="380.4" cy="140.0" r="6.1" fill="#F2934E"/></g><g><title>Georgia: 9 laws, 2019–2025</title><circle cx="400.0" cy="8.0" r="4.7" fill="#8FD3EC"/><circle cx="400.0" cy="30.0" r="4.7" fill="#8FD3EC"/><circle cx="400.0" cy="52.0" r="4.7" fill="#8FD3EC"/><circle cx="400.0" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="400.0" cy="96.0" r="6.1" fill="#F2934E"/><circle cx="400.0" cy="118.0" r="6.1" fill="#F2934E"/><circle cx="400.0" cy="140.0" r="6.1" fill="#F2934E"/></g><g><title>Iowa: 9 laws, 2019–2025</title><circle cx="419.6" cy="8.0" r="4.7" fill="#8FD3EC"/><circle cx="419.6" cy="30.0" r="4.7" fill="#8FD3EC"/><circle cx="419.6" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="419.6" cy="74.0" r="6.1" fill="#8FD3EC"/><circle cx="419.6" cy="96.0" r="4.7" fill="#F2934E"/><circle cx="419.6" cy="118.0" r="8.5" fill="#F2934E"/><circle cx="419.6" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g><g><title>Missouri: 9 laws, 2019–2025</title><circle cx="439.2" cy="8.0" r="4.7" fill="#8FD3EC"/><circle cx="439.2" cy="30.0" r="4.7" fill="#8FD3EC"/><circle cx="439.2" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="439.2" cy="74.0" r="6.1" fill="#8FD3EC"/><circle cx="439.2" cy="96.0" r="6.1" fill="#F2934E"/><circle cx="439.2" cy="118.0" r="4.7" fill="#F2934E"/><circle cx="439.2" cy="140.0" r="6.1" fill="#F2934E"/></g><g><title>Mississippi: 9 laws, 2019–2025</title><circle cx="458.8" cy="8.0" r="4.7" fill="#8FD3EC"/><circle cx="458.8" cy="30.0" r="4.7" fill="#8FD3EC"/><circle cx="458.8" cy="52.0" r="7.4" fill="#8FD3EC"/><circle cx="458.8" cy="74.0" r="4.7" fill="#8FD3EC"/><circle cx="458.8" cy="96.0" r="4.7" fill="#F2934E"/><circle cx="458.8" cy="118.0" r="6.1" fill="#F2934E"/><circle cx="458.8" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g><g><title>Minnesota: 8 laws, 2019–2025</title><circle cx="478.4" cy="8.0" r="4.7" fill="#8FD3EC"/><circle cx="478.4" cy="30.0" r="4.7" fill="#8FD3EC"/><circle cx="478.4" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="478.4" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="478.4" cy="96.0" r="6.1" fill="#F2934E"/><circle cx="478.4" cy="118.0" r="7.4" fill="#F2934E"/><circle cx="478.4" cy="140.0" r="4.7" fill="#F2934E"/></g><g><title>New Mexico: 8 laws, 2019–2025</title><circle cx="498.0" cy="8.0" r="7.4" fill="#8FD3EC"/><circle cx="498.0" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="498.0" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="498.0" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="498.0" cy="96.0" r="6.1" fill="#F2934E"/><circle cx="498.0" cy="118.0" r="4.7" fill="#F2934E"/><circle cx="498.0" cy="140.0" r="6.1" fill="#F2934E"/></g><g><title>Kansas: 7 laws, 2019–2025</title><circle cx="517.6" cy="8.0" r="4.7" fill="#8FD3EC"/><circle cx="517.6" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="517.6" cy="52.0" r="4.7" fill="#8FD3EC"/><circle cx="517.6" cy="74.0" r="4.7" fill="#8FD3EC"/><circle cx="517.6" cy="96.0" r="4.7" fill="#F2934E"/><circle cx="517.6" cy="118.0" r="7.4" fill="#F2934E"/><circle cx="517.6" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g><g><title>Maryland: 7 laws, 2019–2025</title><circle cx="537.2" cy="8.0" r="4.7" fill="#8FD3EC"/><circle cx="537.2" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="537.2" cy="52.0" r="4.7" fill="#8FD3EC"/><circle cx="537.2" cy="74.0" r="6.1" fill="#8FD3EC"/><circle cx="537.2" cy="96.0" r="4.7" fill="#F2934E"/><circle cx="537.2" cy="118.0" r="6.1" fill="#F2934E"/><circle cx="537.2" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g><g><title>North Carolina: 6 laws, 2019–2025</title><circle cx="556.8" cy="8.0" r="4.7" fill="#8FD3EC"/><circle cx="556.8" cy="30.0" r="4.7" fill="#8FD3EC"/><circle cx="556.8" cy="52.0" r="8.5" fill="#8FD3EC"/><circle cx="556.8" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="556.8" cy="96.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="556.8" cy="118.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="556.8" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g><g><title>Washington: 6 laws, 2019–2025</title><circle cx="576.4" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="576.4" cy="30.0" r="4.7" fill="#8FD3EC"/><circle cx="576.4" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="576.4" cy="74.0" r="4.7" fill="#8FD3EC"/><circle cx="576.4" cy="96.0" r="4.7" fill="#F2934E"/><circle cx="576.4" cy="118.0" r="6.1" fill="#F2934E"/><circle cx="576.4" cy="140.0" r="4.7" fill="#F2934E"/></g><g><title>Tennessee: 5 laws, 2019–2025</title><circle cx="596.0" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="596.0" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="596.0" cy="52.0" r="6.1" fill="#8FD3EC"/><circle cx="596.0" cy="74.0" r="4.7" fill="#8FD3EC"/><circle cx="596.0" cy="96.0" r="4.7" fill="#F2934E"/><circle cx="596.0" cy="118.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="596.0" cy="140.0" r="4.7" fill="#F2934E"/></g><g><title>Wisconsin: 5 laws, 2019–2025</title><circle cx="615.6" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="615.6" cy="30.0" r="4.7" fill="#8FD3EC"/><circle cx="615.6" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="615.6" cy="74.0" r="4.7" fill="#8FD3EC"/><circle cx="615.6" cy="96.0" r="4.7" fill="#F2934E"/><circle cx="615.6" cy="118.0" r="4.7" fill="#F2934E"/><circle cx="615.6" cy="140.0" r="4.7" fill="#F2934E"/></g><g><title>District of Columbia: 4 laws, 2019–2025</title><circle cx="635.2" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="635.2" cy="30.0" r="4.7" fill="#8FD3EC"/><circle cx="635.2" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="635.2" cy="74.0" r="4.7" fill="#8FD3EC"/><circle cx="635.2" cy="96.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="635.2" cy="118.0" r="6.1" fill="#F2934E"/><circle cx="635.2" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g><g><title>North Dakota: 4 laws, 2019–2025</title><circle cx="654.8" cy="8.0" r="4.7" fill="#8FD3EC"/><circle cx="654.8" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="654.8" cy="52.0" r="4.7" fill="#8FD3EC"/><circle cx="654.8" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="654.8" cy="96.0" r="6.1" fill="#F2934E"/><circle cx="654.8" cy="118.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="654.8" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g><g><title>Nebraska: 4 laws, 2019–2025</title><circle cx="674.4" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="674.4" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="674.4" cy="52.0" r="4.7" fill="#8FD3EC"/><circle cx="674.4" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="674.4" cy="96.0" r="4.7" fill="#F2934E"/><circle cx="674.4" cy="118.0" r="6.1" fill="#F2934E"/><circle cx="674.4" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g><g><title>New York: 4 laws, 2019–2025</title><circle cx="694.0" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="694.0" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="694.0" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="694.0" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="694.0" cy="96.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="694.0" cy="118.0" r="7.4" fill="#F2934E"/><circle cx="694.0" cy="140.0" r="4.7" fill="#F2934E"/></g><g><title>Oregon: 4 laws, 2019–2025</title><circle cx="713.6" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="713.6" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="713.6" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="713.6" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="713.6" cy="96.0" r="4.7" fill="#F2934E"/><circle cx="713.6" cy="118.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="713.6" cy="140.0" r="7.4" fill="#F2934E"/></g><g><title>Pennsylvania: 4 laws, 2019–2025</title><circle cx="733.2" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="733.2" cy="30.0" r="4.7" fill="#8FD3EC"/><circle cx="733.2" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="733.2" cy="74.0" r="4.7" fill="#8FD3EC"/><circle cx="733.2" cy="96.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="733.2" cy="118.0" r="6.1" fill="#F2934E"/><circle cx="733.2" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g><g><title>Montana: 3 laws, 2019–2025</title><circle cx="752.8" cy="8.0" r="4.7" fill="#8FD3EC"/><circle cx="752.8" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="752.8" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="752.8" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="752.8" cy="96.0" r="4.7" fill="#F2934E"/><circle cx="752.8" cy="118.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="752.8" cy="140.0" r="4.7" fill="#F2934E"/></g><g><title>Rhode Island: 3 laws, 2019–2025</title><circle cx="772.4" cy="8.0" r="4.7" fill="#8FD3EC"/><circle cx="772.4" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="772.4" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="772.4" cy="74.0" r="6.1" fill="#8FD3EC"/><circle cx="772.4" cy="96.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="772.4" cy="118.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="772.4" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g><g><title>Vermont: 3 laws, 2019–2025</title><circle cx="792.0" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="792.0" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="792.0" cy="52.0" r="4.7" fill="#8FD3EC"/><circle cx="792.0" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="792.0" cy="96.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="792.0" cy="118.0" r="4.7" fill="#F2934E"/><circle cx="792.0" cy="140.0" r="4.7" fill="#F2934E"/></g><g><title>West Virginia: 3 laws, 2019–2025</title><circle cx="811.6" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="811.6" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="811.6" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="811.6" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="811.6" cy="96.0" r="6.1" fill="#F2934E"/><circle cx="811.6" cy="118.0" r="4.7" fill="#F2934E"/><circle cx="811.6" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g><g><title>Wyoming: 3 laws, 2019–2025</title><circle cx="831.2" cy="8.0" r="4.7" fill="#8FD3EC"/><circle cx="831.2" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="831.2" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="831.2" cy="74.0" r="4.7" fill="#8FD3EC"/><circle cx="831.2" cy="96.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="831.2" cy="118.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="831.2" cy="140.0" r="4.7" fill="#F2934E"/></g><g><title>Massachusetts: 2 laws, 2019–2025</title><circle cx="850.8" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="850.8" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="850.8" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="850.8" cy="74.0" r="4.7" fill="#8FD3EC"/><circle cx="850.8" cy="96.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="850.8" cy="118.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="850.8" cy="140.0" r="4.7" fill="#F2934E"/></g><g><title>Maine: 2 laws, 2019–2025</title><circle cx="870.4" cy="8.0" r="4.7" fill="#8FD3EC"/><circle cx="870.4" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="870.4" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="870.4" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="870.4" cy="96.0" r="4.7" fill="#F2934E"/><circle cx="870.4" cy="118.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="870.4" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g><g><title>New Hampshire: 2 laws, 2019–2025</title><circle cx="890.0" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="890.0" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="890.0" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="890.0" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="890.0" cy="96.0" r="4.7" fill="#F2934E"/><circle cx="890.0" cy="118.0" r="4.7" fill="#F2934E"/><circle cx="890.0" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g><g><title>South Carolina: 2 laws, 2019–2025</title><circle cx="909.6" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="909.6" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="909.6" cy="52.0" r="4.7" fill="#8FD3EC"/><circle cx="909.6" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="909.6" cy="96.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="909.6" cy="118.0" r="4.7" fill="#F2934E"/><circle cx="909.6" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g><g><title>Alaska: 1 laws, 2019–2025</title><circle cx="929.2" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="929.2" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="929.2" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="929.2" cy="74.0" r="4.7" fill="#8FD3EC"/><circle cx="929.2" cy="96.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="929.2" cy="118.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="929.2" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g><g><title>New Jersey: 1 laws, 2019–2025</title><circle cx="948.8" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="948.8" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="948.8" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="948.8" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="948.8" cy="96.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="948.8" cy="118.0" r="4.7" fill="#F2934E"/><circle cx="948.8" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g><g><title>South Dakota: 1 laws, 2019–2025</title><circle cx="968.4" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="968.4" cy="30.0" r="4.7" fill="#8FD3EC"/><circle cx="968.4" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="968.4" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="968.4" cy="96.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="968.4" cy="118.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="968.4" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g><g><title>Hawaii: 0 laws, 2019–2025</title><circle cx="988.0" cy="8.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="988.0" cy="30.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="988.0" cy="52.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="988.0" cy="74.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="988.0" cy="96.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="988.0" cy="118.0" r="1.4" fill="rgba(255,255,255,.22)"/><circle cx="988.0" cy="140.0" r="1.4" fill="rgba(255,255,255,.22)"/></g></svg>
+  </div>
+</div>
+
+<section id="scope">
+  <h2>Scope of the Legislation</h2>
+  <p>Between 2019 and 2025, 49 states and DC enacted 460 laws that address reading. The pace has not slowed: states passed 251 reading laws in the three years since 2023, compared with 209 in the four years before. Hawaii is the only state without one; its laws in the period are all administratively minor.</p>
+  <div class="scope">
+    <div class="chart">
+      <h3>Reading Laws Enacted Each Year</h3>
+      <p class="note">Number of laws, with the cumulative number of states (including DC) that had enacted at least one</p>
+      <div class="yb"><div class="" style="height:66.7%"><span>60</span></div><div class="" style="height:43.3%"><span>39</span></div><div class="" style="height:67.8%"><span>61</span></div><div class="" style="height:54.4%"><span>49</span></div><div class="post" style="height:100.0%"><span>90</span></div><div class="post" style="height:92.2%"><span>83</span></div><div class="post" style="height:86.7%"><span>78</span></div></div>
+      <div class="yl"><span>2019</span><span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span></div>
+      <div class="ys"><span><b>31</b></span><span><b>38</b></span><span><b>43</b></span><span><b>45</b></span><span><b>48</b></span><span><b>50</b></span><span><b>50</b></span></div>
+      <p class="ylab" style="text-align:center">States with at least one reading law, cumulative</p>
+    </div>
+    <div class="chart">
+      <h3>Who the Laws Reach</h3>
+      <p class="note">Number of states (including DC, of 51) with at least one law that does each</p>
+      <div class="reach"><div class="rrow"><div class="t">Reach children before kindergarten<small>Literacy provisions for pre-K</small></div><div class="v">42</div><div class="track"><div class="fill" style="width:82.4%"></div></div></div><div class="rrow"><div class="t">Reach beyond 3rd grade<small>Target at least one grade from 4 to 12</small></div><div class="v">47</div><div class="track"><div class="fill" style="width:92.2%"></div></div></div><div class="rrow"><div class="t">Mention charter schools</div><div class="v">41</div><div class="track"><div class="fill" style="width:80.4%"></div></div></div><div class="rrow"><div class="t">Mention Title I schools</div><div class="v">13</div><div class="track"><div class="fill" style="width:25.5%"></div></div></div></div>
+    </div>
+  </div>
+  <p class="method">Counts include 460 enacted laws in the ASI Literacy Policy Database. Bills the database flags as administratively minor or technical are excluded. 89 of the laws are budget bills, and 37 states have at least one flagship law, their primary comprehensive reading bill. DC is counted as a state.</p>
+</section>
+
+<section id="science">
+  <h2>Defining the Science of Reading</h2>
+  <p>Science and evidence are now the common language of state reading law: 48 states call for instruction, programs, or training grounded in research or evidence, and 33 use the phrase “science of reading.” Fewer say what it means: 21 define the science of reading or scientifically based reading research. Since 2023, 17 states have prohibited three-cueing.</p>
+  <div class="mchart"><div class="mkey"><span><i style="background:var(--blue-deep)"></i>Addressed</span><span><i style="background:#8FD3EC"></i>Mentioned</span></div><div class="mrow"><div class="ml">Evidence-based instruction<small>Programs, materials or training grounded in research or evidence.</small></div><div class="mt"><div class="ma" style="width:52.9%"></div><div class="mm" style="width:41.2%"></div></div><div class="mv">48<small>27 addressed</small></div></div><div class="mrow"><div class="ml">Uses “science of reading”<small>The phrase “science of reading” appears in the law.</small></div><div class="mt"><div class="ma" style="width:35.3%"></div><div class="mm" style="width:29.4%"></div></div><div class="mv">33<small>18 addressed</small></div></div><div class="mrow"><div class="ml">Defines the science of reading<small>Defines the science of reading or scientifically based reading research.</small></div><div class="mt"><div class="ma" style="width:41.2%"></div><div class="mm" style="width:0.0%"></div></div><div class="mv">21</div></div><div class="mrow"><div class="ml">Prohibits three-cueing<small>Coded for laws enacted from 2023 on.</small></div><div class="mt"><div class="ma" style="width:33.3%"></div><div class="mm" style="width:0.0%"></div></div><div class="mv">17</div></div></div>
+  <p class="secnote">Number of states (including DC, of 51) with at least one law at each level. For yes/no measures, any law counts as addressed.</p>
+</section>
+
+<section id="skills">
+  <h2>Reading: A Complex Skill</h2>
+  <p>Laws name the five pillars of reading more often than the other skills reading depends on, and some of those skills hardly at all. In 44 states, at least one law names all five pillars together. Writing appears in laws from 38 states and oral language in 27; background knowledge, morphology, and syntax each appear in laws from 8, 11, and 9 states.</p>
+  <div class="mchart"><div class="mkey"><span><i style="background:var(--blue-deep)"></i>Named in at least one law</span></div><div class="mrow"><div class="ml">Five pillars of reading<small>A single law names phonemic or phonological awareness, phonics, vocabulary, fluency, and comprehension.</small></div><div class="mt"><div class="ma" style="width:86.3%"></div><div class="mm" style="width:0.0%"></div></div><div class="mv">44</div></div><div class="mrow"><div class="ml">Oral language<small>Oral language, listening and speaking, expressive or receptive language.</small></div><div class="mt"><div class="ma" style="width:52.9%"></div><div class="mm" style="width:0.0%"></div></div><div class="mv">27</div></div><div class="mrow"><div class="ml">Writing</div><div class="mt"><div class="ma" style="width:74.5%"></div><div class="mm" style="width:0.0%"></div></div><div class="mv">38</div></div><div class="mrow"><div class="ml">Background knowledge<small>Background or content knowledge as a foundation of comprehension.</small></div><div class="mt"><div class="ma" style="width:15.7%"></div><div class="mm" style="width:0.0%"></div></div><div class="mv">8</div></div><div class="mrow"><div class="ml">Morphology</div><div class="mt"><div class="ma" style="width:21.6%"></div><div class="mm" style="width:0.0%"></div></div><div class="mv">11</div></div><div class="mrow"><div class="ml">Syntax</div><div class="mt"><div class="ma" style="width:17.6%"></div><div class="mm" style="width:0.0%"></div></div><div class="mv">9</div></div></div>
+  <p class="secnote">Number of states (including DC, of 51) with at least one law naming each skill.</p>
+</section>
+
+<section id="teachers">
+  <h2>Supporting Teachers</h2>
+  <p>Professional development and teacher preparation are the most common levers: 47 and 42 states address them. Curriculum appears in laws from 45 states. Supports that help teachers act on new knowledge are thinner. Laws in 23 states mandate or fund literacy coaching; 29 require school leaders to build knowledge of literacy, and 7 give teachers a substantive voice in literacy decisions.</p>
+  <div class="mchart"><div class="mkey"><span><i style="background:var(--blue-deep)"></i>Addressed</span><span><i style="background:#8FD3EC"></i>Mentioned</span></div><div class="mrow"><div class="ml">Teacher preparation</div><div class="mt"><div class="ma" style="width:66.7%"></div><div class="mm" style="width:15.7%"></div></div><div class="mv">42<small>34 addressed</small></div></div><div class="mrow"><div class="ml">Professional development</div><div class="mt"><div class="ma" style="width:82.4%"></div><div class="mm" style="width:9.8%"></div></div><div class="mv">47<small>42 addressed</small></div></div><div class="mrow"><div class="ml">Coaching<small>Addressed: the law mandates or funds literacy coaching.</small></div><div class="mt"><div class="ma" style="width:45.1%"></div><div class="mm" style="width:15.7%"></div></div><div class="mv">31<small>23 addressed</small></div></div><div class="mrow"><div class="ml">Curriculum and materials</div><div class="mt"><div class="ma" style="width:52.9%"></div><div class="mm" style="width:35.3%"></div></div><div class="mv">45<small>27 addressed</small></div></div><div class="mrow"><div class="ml">Approved curriculum lists<small>Coded for laws enacted from 2023 on.</small></div><div class="mt"><div class="ma" style="width:37.3%"></div><div class="mm" style="width:0.0%"></div></div><div class="mv">19</div></div><div class="mrow"><div class="ml">Leader SoR knowledge<small>School leaders must acquire or show knowledge of literacy or the science of reading.</small></div><div class="mt"><div class="ma" style="width:56.9%"></div><div class="mm" style="width:0.0%"></div></div><div class="mv">29</div></div><div class="mrow"><div class="ml">Teacher voice<small>Addressed: teachers hold a majority on a deciding body or are consulted on a literacy instrument. Mentioned: a teacher seat on a body.</small></div><div class="mt"><div class="ma" style="width:13.7%"></div><div class="mm" style="width:47.1%"></div></div><div class="mv">31<small>7 addressed</small></div></div></div>
+  <p class="secnote">Number of states (including DC, of 51) with at least one law at each level.</p>
+</section>
+
+<section id="students">
+  <h2>Supporting Students</h2>
+  <p>Assessment is close to universal: laws in 45 states mention or address it (40 address it), and since 2023 laws in 33 states have addressed screening. Supports that respond to what assessments find are less common. Reading plans appear in laws from 30 states, tutoring in 35 (15 addressed), and summer programs in 34 (16 addressed). Only 12 states mandate or fund a multi-tiered system of support, and 6 address after-school programs beyond a mention. Grade retention tied to reading appears in laws from 25 states.</p>
+  <div class="mchart"><div class="mkey"><span><i style="background:var(--blue-deep)"></i>Addressed</span><span><i style="background:#8FD3EC"></i>Mentioned</span></div><div class="mrow"><div class="ml">Assessment</div><div class="mt"><div class="ma" style="width:78.4%"></div><div class="mm" style="width:9.8%"></div></div><div class="mv">45<small>40 addressed</small></div></div><div class="mrow"><div class="ml">Screening<small>Coded for laws enacted from 2023 on.</small></div><div class="mt"><div class="ma" style="width:54.9%"></div><div class="mm" style="width:9.8%"></div></div><div class="mv">33<small>28 addressed</small></div></div><div class="mrow"><div class="ml">Reading plan<small>Individual reading or improvement plans for students who struggle.</small></div><div class="mt"><div class="ma" style="width:47.1%"></div><div class="mm" style="width:11.8%"></div></div><div class="mv">30<small>24 addressed</small></div></div><div class="mrow"><div class="ml">MTSS<small>A named multi-tiered system of support or RTI. Addressed: the law mandates or funds it.</small></div><div class="mt"><div class="ma" style="width:23.5%"></div><div class="mm" style="width:25.5%"></div></div><div class="mv">25<small>12 addressed</small></div></div><div class="mrow"><div class="ml">Tutoring</div><div class="mt"><div class="ma" style="width:29.4%"></div><div class="mm" style="width:39.2%"></div></div><div class="mv">35<small>15 addressed</small></div></div><div class="mrow"><div class="ml">Summer programs</div><div class="mt"><div class="ma" style="width:31.4%"></div><div class="mm" style="width:35.3%"></div></div><div class="mv">34<small>16 addressed</small></div></div><div class="mrow"><div class="ml">After-school programs</div><div class="mt"><div class="ma" style="width:11.8%"></div><div class="mm" style="width:49.0%"></div></div><div class="mv">31<small>6 addressed</small></div></div><div class="mrow"><div class="ml">Grade retention<small>Retention or promotion tied to reading.</small></div><div class="mt"><div class="ma" style="width:33.3%"></div><div class="mm" style="width:15.7%"></div></div><div class="mv">25<small>17 addressed</small></div></div></div>
+  <p class="secnote">Number of states (including DC, of 51) with at least one law at each level.</p>
+</section>
+
+<section id="groups">
+  <h2>Students with Dyslexia, Multilingual Learners, and Cultural Relevance</h2>
+  <p>Dyslexia appears in laws from 45 states and is addressed in 37. Laws in 41 states reference multilingual learners, but only 26 do so in the instructional core: instruction, assessment, teacher preparation, professional development, or targeted resources and staffing. Culturally relevant or sustaining instruction appears in laws from 35 states and is addressed in 19.</p>
+  <div class="mchart"><div class="mkey"><span><i style="background:var(--blue-deep)"></i>Addressed</span><span><i style="background:#8FD3EC"></i>Mentioned</span></div><div class="mrow"><div class="ml">Students with dyslexia</div><div class="mt"><div class="ma" style="width:72.5%"></div><div class="mm" style="width:15.7%"></div></div><div class="mv">45<small>37 addressed</small></div></div><div class="mrow"><div class="ml">Multilingual learners<small>Addressed: provisions in at least one instructional-core domain. Mentioned: systemic domains only, such as funding or retention exemptions.</small></div><div class="mt"><div class="ma" style="width:51.0%"></div><div class="mm" style="width:29.4%"></div></div><div class="mv">41<small>26 addressed</small></div></div><div class="mrow"><div class="ml">Culturally relevant instruction<small>Culturally relevant or sustaining practices and materials.</small></div><div class="mt"><div class="ma" style="width:37.3%"></div><div class="mm" style="width:31.4%"></div></div><div class="mv">35<small>19 addressed</small></div></div></div>
+  <p class="secnote">Number of states (including DC, of 51) with at least one law at each level. Multilingual learner coding follows the Albert Shanker Institute’s 2026 analysis of multilingual learners in state literacy law.</p>
+</section>
+
+<section id="families">
+  <h2>Beyond the Classroom: Families and Communities</h2>
+  <p>Nearly every state with a reading law tells families something: laws in 48 states involve parents at least by informing them. Fewer make parents partners. Laws in 19 states give parents a part to play, such as home reading plans, family literacy programs, training, or a hand in building their child’s plan. Community engagement appears in laws from 36 states and is addressed in 22.</p>
+  <div class="mchart"><div class="mkey"><span><i style="background:var(--blue-deep)"></i>Addressed</span><span><i style="background:#8FD3EC"></i>Mentioned</span></div><div class="mrow"><div class="ml">Family participation<small>Addressed: parents take part, through home reading plans, family literacy programs, training, or a role in their child’s plan. Mentioned: parents receive information only.</small></div><div class="mt"><div class="ma" style="width:37.3%"></div><div class="mm" style="width:56.9%"></div></div><div class="mv">48<small>19 addressed</small></div></div><div class="mrow"><div class="ml">Community engagement<small>Libraries, community organizations, and other partners.</small></div><div class="mt"><div class="ma" style="width:43.1%"></div><div class="mm" style="width:27.5%"></div></div><div class="mv">36<small>22 addressed</small></div></div></div>
+  <p class="secnote">Number of states (including DC, of 51) with at least one law at each level. Family participation combines the database’s parent notification and family engagement codes into one ladder.</p>
+</section>
+
+<section id="explore">
+  <h2>State-by-State Maps</h2>
+  <p>Choose a view, then hover over or select a state for its profile.</p>
+  <div class="ex-tabs" role="tablist" aria-label="Map views">
+    <button type="button" role="tab" class="ex-tab on" data-mode="laws" aria-selected="true">Laws Enacted</button>
+    <button type="button" role="tab" class="ex-tab" data-mode="meas" aria-selected="false">By Measure</button>
+  </div>
+  <div class="ex-controls" id="ex-controls"></div>
+  <div class="ex-wrap">
+    <div>
+      <div class="tilemap" id="tilemap" aria-label="Map of the 50 states and DC"></div>
+      <div class="ex-legend" id="ex-legend"></div>
+    </div>
+    <aside class="ex-panel" id="ex-panel" aria-live="polite"></aside>
+  </div>
+</section>
+
+<div class="endmark">
+  <a href="https://www.shankerinstitute.org/issues/literacy/rraa" target="_blank" rel="noopener"><img src="asi-logo.png" alt="Albert Shanker Institute"></a>
+  <p>Reading Reform Across America · State reading laws, 2019–2025.<br>Source: ASI Literacy Policy Database, Albert Shanker Institute.</p>
+</div>
+<script>(function(){
+var S=[{"a":"AL","n":"Alabama","r":6,"c":6,"y":[2,1,1,3,2,2,2],"v":[1,1,0,0,2,2,2,0,2,0,2,2,2,2,0,2,1,2,1,2,1,1,2,2,2,2,1,2,2,1]},{"a":"AK","n":"Alaska","r":0,"c":0,"y":[0,0,0,1,0,0,0],"v":[1,0,0,0,2,2,2,0,0,0,1,2,1,2,0,0,0,2,0,2,1,1,1,1,2,2,2,2,2,2]},{"a":"AZ","n":"Arizona","r":5,"c":1,"y":[3,0,3,2,2,1,2],"v":[2,1,0,0,2,2,2,0,0,0,2,2,2,2,0,2,0,2,2,0,1,1,1,1,2,2,2,1,1,1]},{"a":"AR","n":"Arkansas","r":5,"c":4,"y":[5,0,3,0,4,0,4],"v":[2,2,2,0,2,0,2,0,0,0,2,2,2,2,2,0,1,2,2,2,2,2,1,1,2,2,1,0,2,2]},{"a":"CA","n":"California","r":4,"c":0,"y":[0,2,4,2,2,3,6],"v":[2,0,0,2,2,2,2,2,0,0,2,2,2,2,2,2,1,2,2,2,2,1,2,2,1,2,2,2,2,2]},{"a":"CO","n":"Colorado","r":4,"c":2,"y":[3,2,1,3,3,1,2],"v":[2,1,0,0,2,2,0,0,0,2,2,2,2,2,0,2,1,2,2,2,2,1,1,0,0,2,2,2,1,2]},{"a":"CT","n":"Connecticut","r":3,"c":9,"y":[2,0,4,0,4,3,1],"v":[2,2,2,0,2,2,0,0,0,0,2,2,2,2,2,2,1,2,0,2,2,1,2,1,0,2,2,2,1,1]},{"a":"DE","n":"Delaware","r":4,"c":9,"y":[0,0,3,2,0,2,2],"v":[1,1,2,0,2,2,2,0,2,0,2,2,1,2,0,0,2,2,0,0,2,0,1,1,1,1,2,1,1,0]},{"a":"DC","n":"District of Columbia","r":5,"c":8,"y":[0,1,0,1,0,2,0],"v":[1,1,2,0,2,0,0,0,0,0,1,2,2,1,2,2,0,2,0,0,0,0,0,0,0,2,2,1,1,1]},{"a":"FL","n":"Florida","r":7,"c":8,"y":[1,0,4,2,9,7,7],"v":[2,2,2,2,2,2,2,2,0,0,2,2,2,2,2,2,1,2,2,2,2,2,2,2,2,2,2,2,2,2]},{"a":"GA","n":"Georgia","r":6,"c":7,"y":[1,1,1,0,2,2,2],"v":[2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,0,0,2,2,2,1,1,0,0,0,2,2,0,1,2]},{"a":"HI","n":"Hawaii","r":7,"c":0,"y":[0,0,0,0,0,0,0],"v":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},{"a":"ID","n":"Idaho","r":2,"c":1,"y":[1,2,1,2,1,1,2],"v":[2,1,0,0,2,0,0,0,0,0,2,2,2,2,2,2,0,2,2,2,0,0,0,0,0,2,1,0,2,0]},{"a":"IL","n":"Illinois","r":2,"c":5,"y":[1,1,2,0,1,3,3],"v":[2,0,0,0,2,2,2,2,2,2,2,2,1,1,0,0,1,1,2,1,1,1,0,0,0,2,2,2,1,1]},{"a":"IN","n":"Indiana","r":3,"c":5,"y":[2,1,1,0,4,4,7],"v":[2,2,2,2,2,2,2,0,0,0,2,2,2,2,2,2,1,2,2,2,0,1,2,1,2,1,2,1,1,1]},{"a":"IA","n":"Iowa","r":3,"c":4,"y":[1,1,0,2,1,4,0],"v":[1,0,0,2,2,2,2,0,0,0,2,2,0,1,0,0,0,2,1,1,0,0,0,0,2,2,2,2,1,1]},{"a":"KS","n":"Kansas","r":5,"c":3,"y":[1,0,1,1,1,3,0],"v":[1,2,2,2,2,0,2,0,0,0,2,2,1,1,0,2,1,2,2,0,1,1,1,1,0,2,2,2,1,2]},{"a":"KY","n":"Kentucky","r":4,"c":5,"y":[2,2,1,1,1,3,5],"v":[2,0,0,0,2,0,2,0,0,0,2,2,2,2,2,0,2,2,2,2,2,1,1,1,2,1,1,2,2,2]},{"a":"LA","n":"Louisiana","r":6,"c":4,"y":[0,1,4,6,7,4,0],"v":[1,1,0,0,2,0,2,0,0,0,2,2,2,2,2,2,1,2,2,2,0,2,2,2,2,2,1,1,2,2]},{"a":"ME","n":"Maine","r":0,"c":10,"y":[1,0,0,0,1,0,0],"v":[0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]},{"a":"MD","n":"Maryland","r":4,"c":8,"y":[1,0,1,2,1,2,0],"v":[1,1,0,0,2,2,2,0,0,0,2,2,0,2,0,0,2,2,0,0,0,1,0,0,0,1,1,1,2,2]},{"a":"MA","n":"Massachusetts","r":2,"c":10,"y":[0,0,0,1,0,0,1],"v":[1,0,0,0,0,0,2,0,0,0,0,1,0,1,0,0,0,2,1,0,0,2,1,1,0,0,1,2,1,2]},{"a":"MI","n":"Michigan","r":2,"c":7,"y":[1,1,2,1,5,4,0],"v":[2,2,2,0,2,2,2,2,2,2,2,2,2,2,0,2,1,2,2,2,2,2,2,2,0,2,2,2,2,2]},{"a":"MN","n":"Minnesota","r":2,"c":4,"y":[1,1,0,0,2,3,1],"v":[2,1,2,2,2,2,2,0,2,2,2,2,2,2,2,2,1,2,2,2,2,0,1,1,1,2,2,2,2,2]},{"a":"MS","n":"Mississippi","r":6,"c":5,"y":[1,1,3,1,1,2,0],"v":[1,1,0,0,2,0,2,0,2,2,2,2,0,1,0,0,1,1,0,0,0,0,0,0,0,2,0,1,1,0]},{"a":"MO","n":"Missouri","r":4,"c":4,"y":[1,1,0,2,2,1,2],"v":[1,0,0,2,2,2,2,0,2,2,2,2,2,2,0,0,1,2,0,2,2,1,2,1,2,2,1,1,2,2]},{"a":"MT","n":"Montana","r":2,"c":2,"y":[1,0,0,0,1,0,1],"v":[1,0,0,0,2,0,0,0,0,0,1,1,0,0,0,0,0,2,0,0,0,0,1,0,0,2,0,0,1,0]},{"a":"NE","n":"Nebraska","r":4,"c":3,"y":[0,0,1,0,1,2,0],"v":[2,0,0,2,2,0,2,0,0,0,0,2,2,1,0,0,1,2,0,2,0,1,2,1,1,2,1,2,2,0]},{"a":"NV","n":"Nevada","r":3,"c":1,"y":[3,0,1,0,2,0,5],"v":[2,2,2,0,2,0,2,0,0,0,1,2,1,1,2,2,1,2,0,2,0,1,1,1,2,1,2,1,2,1]},{"a":"NH","n":"New Hampshire","r":1,"c":10,"y":[0,0,0,0,1,1,0],"v":[1,0,0,0,2,2,2,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,2,1,0,1,0]},{"a":"NJ","n":"New Jersey","r":3,"c":8,"y":[0,0,0,0,0,1,0],"v":[1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,0]},{"a":"NM","n":"New Mexico","r":5,"c":2,"y":[3,0,0,0,2,1,2],"v":[2,2,2,0,2,2,2,0,2,2,2,2,0,2,2,2,1,2,0,0,2,1,1,1,1,2,2,2,1,1]},{"a":"NY","n":"New York","r":2,"c":8,"y":[0,0,0,0,0,3,1],"v":[2,1,0,0,2,2,2,0,0,0,0,1,0,1,0,2,0,0,2,0,0,0,0,0,0,2,2,1,1,0]},{"a":"NC","n":"North Carolina","r":5,"c":6,"y":[1,1,4,0,0,0,0],"v":[1,1,2,0,2,2,2,0,0,0,2,2,1,2,0,2,2,2,0,2,1,1,2,1,2,0,2,0,1,1]},{"a":"ND","n":"North Dakota","r":2,"c":3,"y":[1,0,1,0,2,0,0],"v":[1,2,0,0,2,0,0,0,0,0,2,2,0,2,0,0,1,2,2,0,0,0,0,0,0,2,0,0,1,0]},{"a":"OH","n":"Ohio","r":3,"c":6,"y":[1,0,3,1,1,3,1],"v":[2,2,2,2,2,0,2,0,0,0,2,2,2,2,2,2,2,2,2,2,0,2,1,1,2,2,2,1,1,2]},{"a":"OK","n":"Oklahoma","r":6,"c":3,"y":[3,1,2,1,2,1,3],"v":[2,2,2,2,2,2,2,0,0,0,2,2,0,1,0,2,1,2,2,2,1,2,2,1,2,2,2,1,2,0]},{"a":"OR","n":"Oregon","r":3,"c":0,"y":[0,0,0,0,1,0,3],"v":[2,2,2,0,2,0,2,0,0,0,0,2,1,2,2,2,0,2,0,1,0,2,2,0,0,0,2,2,1,1]},{"a":"PA","n":"Pennsylvania","r":3,"c":7,"y":[0,1,0,1,0,2,0],"v":[2,1,2,2,2,2,2,2,0,0,2,2,2,2,2,0,0,1,2,0,1,1,0,1,0,2,2,0,2,1]},{"a":"RI","n":"Rhode Island","r":2,"c":9,"y":[1,0,0,2,0,0,0],"v":[1,1,2,0,0,0,0,0,2,2,2,2,0,0,0,0,1,1,0,0,0,0,0,0,0,2,0,0,1,0]},{"a":"SC","n":"South Carolina","r":5,"c":7,"y":[0,0,1,0,0,1,0],"v":[2,2,2,2,2,2,2,2,0,0,1,2,2,1,0,2,2,2,2,1,0,2,2,1,2,1,1,0,2,2]},{"a":"SD","n":"South Dakota","r":3,"c":3,"y":[0,1,0,0,0,0,0],"v":[0,0,0,0,2,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0]},{"a":"TN","n":"Tennessee","r":5,"c":5,"y":[0,0,2,1,1,0,1],"v":[1,0,0,0,2,0,0,0,0,0,2,2,0,2,0,2,0,2,1,0,0,2,2,2,1,2,1,0,1,2]},{"a":"TX","n":"Texas","r":7,"c":3,"y":[4,0,3,0,3,0,2],"v":[1,1,0,2,2,0,2,0,0,0,1,2,0,1,2,2,2,2,2,1,1,2,1,1,1,2,2,1,1,2]},{"a":"UT","n":"Utah","r":4,"c":1,"y":[7,6,0,2,4,1,1],"v":[1,2,0,0,2,2,2,0,0,0,2,2,2,2,0,2,1,2,2,2,1,2,1,1,0,2,1,1,2,2]},{"a":"VT","n":"Vermont","r":1,"c":9,"y":[0,0,1,0,0,1,1],"v":[2,0,0,0,2,0,2,0,0,0,2,2,0,1,0,2,1,2,2,0,1,0,1,1,0,1,0,2,1,2]},{"a":"VA","n":"Virginia","r":4,"c":7,"y":[3,8,2,3,9,5,5],"v":[2,2,2,2,2,2,2,0,0,0,2,2,2,1,2,2,1,2,2,2,1,1,2,1,1,2,2,1,2,2]},{"a":"WA","n":"Washington","r":2,"c":0,"y":[0,1,0,1,1,2,1],"v":[1,0,0,0,0,0,0,0,0,0,1,1,0,1,0,2,0,1,1,0,0,2,1,1,0,1,2,2,1,2]},{"a":"WV","n":"West Virginia","r":4,"c":6,"y":[0,0,0,0,2,1,0],"v":[2,2,2,2,2,2,2,0,0,0,2,2,0,1,0,2,1,2,2,1,2,2,1,1,2,2,1,1,1,1]},{"a":"WI","n":"Wisconsin","r":2,"c":6,"y":[0,1,0,1,1,1,1],"v":[2,2,0,2,2,2,2,2,2,0,2,2,2,2,2,2,0,2,2,2,0,2,2,0,2,2,1,0,1,1]},{"a":"WY","n":"Wyoming","r":3,"c":2,"y":[1,0,0,1,0,0,1],"v":[2,0,0,0,0,0,0,0,0,0,0,2,0,1,0,0,0,2,2,2,0,1,0,0,0,2,0,0,1,0]}],YRS=[2019, 2020, 2021, 2022, 2023, 2024, 2025],M=[["ev", "Evidence-based instruction", "sci", 0, true, "Programs, materials or training grounded in research or evidence."], ["sor", "Uses “science of reading”", "sci", 0, true, "The phrase “science of reading” appears in the law."], ["sordef", "Defines the science of reading", "sci", 0, false, "Defines the science of reading or scientifically based reading research."], ["cue", "Prohibits three-cueing", "sci", 0, false, "Coded for laws enacted from 2023 on."], ["five", "Five pillars of reading", "skill", 0, false, "A single law names phonemic or phonological awareness, phonics, vocabulary, fluency, and comprehension."], ["ol", "Oral language", "skill", 0, false, "Oral language, listening and speaking, expressive or receptive language."], ["wri", "Writing", "skill", 0, false, ""], ["bk", "Background knowledge", "skill", 0, false, "Background or content knowledge as a foundation of comprehension."], ["mor", "Morphology", "skill", 0, false, ""], ["syn", "Syntax", "skill", 0, false, ""], ["prep", "Teacher preparation", "teach", 0, true, ""], ["pd", "Professional development", "teach", 0, true, ""], ["coach", "Coaching", "teach", 0, true, "Addressed: the law mandates or funds literacy coaching."], ["curr", "Curriculum and materials", "teach", 0, true, ""], ["clist", "Approved curriculum lists", "teach", 0, false, "Coded for laws enacted from 2023 on."], ["llk", "Leader SoR knowledge", "teach", 0, false, "School leaders must acquire or show knowledge of literacy or the science of reading."], ["tv", "Teacher voice", "teach", 0, true, "Addressed: teachers hold a majority on a deciding body or are consulted on a literacy instrument. Mentioned: a teacher seat on a body."], ["asm", "Assessment", "stud", 0, true, ""], ["scr", "Screening", "stud", 0, true, "Coded for laws enacted from 2023 on."], ["plan", "Reading plan", "stud", 0, true, "Individual reading or improvement plans for students who struggle."], ["mtss", "MTSS", "stud", 0, true, "A named multi-tiered system of support or RTI. Addressed: the law mandates or funds it."], ["tut", "Tutoring", "stud", 0, true, ""], ["sum", "Summer programs", "stud", 0, true, ""], ["aft", "After-school programs", "stud", 0, true, ""], ["ret", "Grade retention", "stud", 0, true, "Retention or promotion tied to reading."], ["dys", "Students with dyslexia", "grp", 0, true, ""], ["ml", "Multilingual learners", "grp", 0, true, "Addressed: provisions in at least one instructional-core domain. Mentioned: systemic domains only, such as funding or retention exemptions."], ["crt", "Culturally relevant instruction", "grp", 0, true, "Culturally relevant or sustaining practices and materials."], ["fp", "Family participation", "fam", 0, true, "Addressed: parents take part, through home reading plans, family literacy programs, training, or a role in their child’s plan. Mentioned: parents receive information only."], ["com", "Community engagement", "fam", 0, true, "Libraries, community organizations, and other partners."]],G={"sci": "Science of Reading", "skill": "Reading Skills", "teach": "Teacher Supports", "stud": "Student Supports", "grp": "Student Groups", "fam": "Families & Community"};
+var BINS=[[0,0,'0','#E4E2DD','#8A8F96'],[1,4,'1–4','#8FD3EC','#163447'],[5,8,'5–8','#1F93BF','#fff'],[9,14,'9–14','#F2A36A','#3A1A04'],[15,24,'15–24','#D8702C','#fff'],[25,99,'25+','#263572','#fff']];
+var LV=[['Absent','#E4E2DD','#8A8F96'],['Mentioned','#8FD3EC','#163447'],['Addressed','#263572','#fff']],NONE=['No reading law','#F6F6F4','#B0B5BB'];
+var map=document.getElementById('tilemap'),leg=document.getElementById('ex-legend'),pan=document.getElementById('ex-panel'),ctl=document.getElementById('ex-controls');
+var mode='laws',mi=0,yi=YRS.length-1,sel=null,tiles={},timer=null;
+function tot(s){var t=0;for(var i=0;i<=yi;i++)t+=s.y[i];return t}
+function bin(n){for(var i=0;i<BINS.length;i++)if(n>=BINS[i][0]&&n<=BINS[i][1])return BINS[i]}
+function nm(f){return S.filter(f).map(function(s){return s.n}).join(' · ')||'None'}
+S.forEach(function(s){var b=document.createElement('button');b.type='button';b.className='tile';b.textContent=s.a;
+  b.style.left=((s.c+(s.r%2?0.5:0)+0.03)/11.5*100)+'%';b.style.top=(s.r*0.75*1.1547/7.217*100)+'%';b.setAttribute('aria-label',s.n);
+  b.addEventListener('mouseenter',function(){show(s)});b.addEventListener('focus',function(){show(s)});
+  b.addEventListener('click',function(){sel=(sel===s)?null:s;paint();show(sel)});map.appendChild(b);tiles[s.a]=b;});
+map.addEventListener('mouseleave',function(){show(sel)});
+function col(s){if(mode==='laws'){var b=bin(tot(s));return [b[3],b[4]]}
+  if(s.v[mi]===null)return [NONE[1],NONE[2]];var l=LV[s.v[mi]];return [l[1],l[2]]}
+function paint(){S.forEach(function(s){var c=col(s),t=tiles[s.a];t.style.background=c[0];t.style.color=c[1];t.classList.toggle('sel',sel===s)});legend()}
+function legend(){var h='';
+  if(mode==='laws'){BINS.forEach(function(b){h+='<span><i style="background:'+b[3]+'"></i>'+b[2]+' laws <b>'+S.filter(function(s){var n=tot(s);return n>=b[0]&&n<=b[1]}).length+'</b></span>'})}
+  else{(M[mi][4]?[2,1,0]:[2,0]).forEach(function(k){h+='<span><i style="background:'+LV[k][1]+'"></i>'+LV[k][0]+' <b>'+S.filter(function(s){return s.v[mi]===k}).length+'</b></span>'});
+    h+='<span><i style="background:'+NONE[1]+';border:1px solid #D5DAE1"></i>'+NONE[0]+' <b>'+S.filter(function(s){return s.v[mi]===null}).length+'</b></span>'}
+  leg.innerHTML=h}
+function overview(){var Y=YRS[yi];
+  if(mode==='laws'){var all=S.reduce(function(a,s){return a+tot(s)},0),top=S.slice().sort(function(a,b){return tot(b)-tot(a)}).slice(0,5),none=S.filter(function(s){return !tot(s)});
+    return '<h3>By the End of '+Y+'</h3><div class="sum">'+all+'</div><p class="sumlab">reading laws enacted since 2019</p><div class="sub">Most laws</div><div class="names">'+top.map(function(s){return s.n+' ('+tot(s)+')'}).join(' · ')+'</div>'+(none.length?'<div class="sub">No reading law yet</div><div class="names">'+none.map(function(s){return s.n}).join(' · ')+'</div>':'')+'<p class="hint">Hover over or select a state for its laws by year.</p>'}
+  var m=M[mi],a=S.filter(function(s){return s.v[mi]===2}),me=S.filter(function(s){return s.v[mi]===1});
+  var h='<h3>'+m[1]+'</h3><p class="cl" style="color:#A24E14">'+G[m[2]]+'</p>'+(m[5]?'<p class="sumlab">'+m[5]+'</p>':'')+'<div class="sum">'+(a.length+me.length)+'</div><p class="sumlab">states (including DC) '+(m[4]?'address or mention it; '+a.length+' address it':'with at least one law')+'</p>';
+  h+='<div class="sub">'+(m[4]?'Addressed':'States')+'</div><div class="names">'+(a.map(function(s){return s.n}).join(' · ')||'None')+'</div>';
+  return h}
+function show(s){
+  if(!s){pan.innerHTML=overview();return}
+  var h='<h3>'+s.n+'</h3>';
+  if(mode==='laws'){var Y=YRS[yi];h+='<div class="sum">'+tot(s)+'</div><p class="sumlab">reading law'+(tot(s)===1?'':'s')+' enacted, 2019–'+Y+'</p><div class="sub">By year</div><ul>';
+    YRS.forEach(function(y,i){h+='<li class="'+(s.y[i]&&i<=yi?'y':'')+'" style="'+(i>yi?'opacity:.4':'')+'"><span style="display:inline-block;width:42px;font-variant-numeric:tabular-nums">'+y+'</span><span style="display:inline-block;height:9px;border-radius:2px;background:'+(i>=4?'#EF853F':'#1F93BF')+';width:'+(s.y[i]*9)+'px"></span> '+(s.y[i]||'—')+'</li>'});
+    pan.innerHTML=h+'</ul>'+(tot(s)?'':'<p class="hint">Hawaii’s laws in the period are all flagged administratively minor.</p>');return}
+  if(s.v[0]===null){pan.innerHTML=h+'<p class="sumlab">No reading law in the analysis, 2019–2025.</p>';return}
+  var g=M[mi][2];h+='<p class="cl" style="color:#A24E14">'+G[g]+'</p><ul>';
+  M.forEach(function(m,i){if(m[2]!==g)return;var v=s.v[i];
+    h+='<li class="'+(v?'y':'')+'"'+(i===mi?' style="text-decoration:underline;text-underline-offset:3px"':'')+'><span class="dot" style="'+(v===2?'background:#263572;border-color:#263572':(v===1?'background:#8FD3EC;border-color:#8FD3EC':''))+'"></span>'+m[1]+(v===1?' <span style="font-weight:400;color:#6B7280">— mentioned</span>':'')+'</li>'});
+  pan.innerHTML=h+'</ul><p class="hint">'+(S.filter(function(x){return x===s})[0].y.reduce(function(a,b){return a+b},0))+' reading laws, 2019–2025. Dark: addressed · Light: mentioned.</p>'}
+function stop(){if(timer){clearInterval(timer);timer=null}var p=document.getElementById('ex-play');if(p)p.innerHTML='&#9654; Play'}
+function controls(){
+  if(mode==='laws'){ctl.innerHTML='<button type="button" class="play" id="ex-play">&#9654; Play</button><input type="range" id="ex-year" min="0" max="'+(YRS.length-1)+'" step="1" value="'+yi+'" aria-label="Year"><span class="yr" id="ex-yr">'+YRS[yi]+'</span>';
+    var r=document.getElementById('ex-year');
+    function set(i){yi=i;r.value=i;document.getElementById('ex-yr').textContent=YRS[i];paint();show(sel)}
+    r.addEventListener('input',function(){stop();set(+r.value)});
+    document.getElementById('ex-play').addEventListener('click',function(){if(timer){stop();return}set(0);this.innerHTML='&#10074;&#10074; Pause';timer=setInterval(function(){if(yi>=YRS.length-1){stop();return}set(yi+1)},1100)});return}
+  var h='',gk=null;M.forEach(function(m,i){if(m[2]!==gk){if(gk)h+='</div>';gk=m[2];h+='<div class="drow"><span class="grp" style="min-width:140px">'+G[gk]+'</span>'}
+    h+='<button type="button" class="dchip'+(i===mi?' on':'')+'" data-i="'+i+'" aria-pressed="'+(i===mi)+'">'+m[1]+'</button>'});
+  ctl.innerHTML=h+'</div>';
+  ctl.querySelectorAll('.dchip').forEach(function(b){b.addEventListener('click',function(){mi=+b.dataset.i;controls();paint();show(sel)})})}
+document.querySelectorAll('.ex-tab').forEach(function(b){b.addEventListener('click',function(){stop();mode=b.dataset.mode;yi=YRS.length-1;sel=null;
+  document.querySelectorAll('.ex-tab').forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b)});controls();paint();show(null)})});
+controls();paint();show(null);
+})();
+</script>
+</body>
+</html>
