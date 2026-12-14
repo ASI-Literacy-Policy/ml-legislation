@@ -371,8 +371,16 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
 @media(max-width:900px){.scope{grid-template-columns:1fr}}
 @media(max-width:700px){.mrow{grid-template-columns:1fr 70px}.mt{grid-column:1/-1;order:3}}
 
+.tip{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:var(--blue-light);color:var(--blue-deep);font:700 11px 'Source Serif 4',Georgia,serif;font-style:italic;cursor:help;position:relative;vertical-align:middle;margin-left:4px;flex:0 0 auto}
+.tip:hover::after,.tip:focus::after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);width:260px;padding:9px 11px;border-radius:5px;background:#1B2650;color:#fff;font:400 13px/1.45 'Source Sans 3',sans-serif;font-style:normal;text-align:left;z-index:50;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+.tip:hover::before,.tip:focus::before{content:"";position:absolute;left:50%;bottom:calc(100% + 2px);transform:translateX(-50%);border:6px solid transparent;border-top-color:#1B2650;z-index:50}
+.tip:focus{outline:2px solid var(--amber);outline-offset:1px}
+.sr-chkw{display:inline-flex;align-items:center;gap:2px;padding-bottom:8px}
+.sr-chkw .sr-chk{padding-bottom:0}
+.sr-foot{font-size:12.5px;color:var(--muted);margin-top:6px;display:flex;align-items:center;gap:2px}
+
 .stl{color:var(--ink);text-decoration:none}.stl:hover{text-decoration:underline}
-.sr-row{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:flex-end;margin-top:1rem}
+.sr-row{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:flex-end;margin-top:.9rem}
 .sr-opt{display:flex;align-items:center;gap:8px}
 .sr-lab{font-size:13px;font-weight:600;color:var(--ink)}
 .seg{display:inline-flex;border:1px solid var(--gray-border);border-radius:3px;overflow:hidden}
@@ -605,23 +613,23 @@ body.tabbed section.tab.on{display:block}
 
 <section id="search">
   <h2>Search Reading Laws</h2>
-  <p>Find the specific laws that address the features you select. By default a law is listed only if it addresses every selected feature in depth; switch to “Any” or include mentions to widen the search. Results are grouped by state, newest first. Select a bill number to open its enacted text, or the arrow beside it to see how it matches.</p>
+  <p>Find the laws that address the features you select.</p>
   <div class="sr-row">
     <div class="pk" id="pk-search"></div>
-    <div class="sr-opt"><span class="sr-lab">Match</span><div class="seg" role="group" aria-label="Match"><button type="button" data-m="all" class="on">All selected</button><button type="button" data-m="any">Any selected</button></div></div>
-    <label class="sr-chk"><input type="checkbox" id="sr-ment"> Include laws that only mention a feature</label>
+    <div class="sr-opt"><div class="seg" role="group" aria-label="Match"><button type="button" data-m="all" class="on">All selected</button><button type="button" data-m="any">Any selected</button></div><span class="tip" tabindex="0" role="note" aria-label="More information: All selected: a law must address every feature you pick. Any selected: a law that addresses at least one is listed." data-tip="All selected: a law must address every feature you pick. Any selected: a law that addresses at least one is listed.">i</span></div>
+    <span class="sr-chkw"><label class="sr-chk"><input type="checkbox" id="sr-ment"> Include mentions</label><span class="tip" tabindex="0" role="note" aria-label="More information: By default a law counts only if it addresses a feature in depth. Tick this to also count laws that only mention it." data-tip="By default a law counts only if it addresses a feature in depth. Tick this to also count laws that only mention it.">i</span></span>
   </div>
   <div class="sr-row">
     <div class="pk" id="pk-sstates"></div>
-    <div class="sr-opt"><span class="sr-lab">Enacted</span><select id="sr-y0" aria-label="From year"></select><span class="sr-to">to</span><select id="sr-y1" aria-label="To year"></select></div>
-    <label class="sr-chk"><input type="checkbox" id="sr-flag"> Flagship laws only</label>
+    <div class="sr-opt"><span class="sr-lab">Year</span><select id="sr-y0" aria-label="From year"></select><span class="sr-to">to</span><select id="sr-y1" aria-label="To year"></select></div>
+    <span class="sr-chkw"><label class="sr-chk"><input type="checkbox" id="sr-flag"> Flagship only</label><span class="tip" tabindex="0" role="note" aria-label="More information: Flagship laws are each state’s primary comprehensive reading law. They appear in orange in the results." data-tip="Flagship laws are each state’s primary comprehensive reading law. They appear in orange in the results.">i</span></span>
   </div>
   <div class="sr-tags" id="sr-tags"></div>
   <div class="sr-bar"><p class="srch-count" id="srch-count" aria-live="polite"></p>
-    <div class="sr-btns"><button type="button" class="cmp-dl" id="sr-link">Copy link to this search</button><button type="button" class="cmp-dl" id="srch-csv">Download results (CSV)</button><span class="share-msg" id="sr-msg" role="status"></span></div></div>
+    <div class="sr-btns"><button type="button" class="cmp-dl" id="sr-link" title="Copy a link that reopens this exact search">Copy link</button><button type="button" class="cmp-dl" id="srch-csv" title="Download the results as a spreadsheet (CSV)">Download CSV</button><span class="share-msg" id="sr-msg" role="status"></span></div></div>
   <div class="sr-grid">
-    <div class="sr-map"><div class="sr-maph">Matching laws by state</div><div class="sr-tiles" id="sr-tiles"></div><div class="sr-leg" id="sr-leg"></div><p class="sr-hint">Select a state to jump to its laws.</p></div>
-    <div><p class="srch-key"><span class="bl fl"><a>Flagship bills</a></span> are shown in orange: each state’s primary comprehensive reading law.</p><div class="cmp-wrap" id="srch-table"></div></div>
+    <div class="sr-map"><div class="sr-maph">Matching laws by state <span class="tip" tabindex="0" role="note" aria-label="More information: Darker states have more matching laws. Select a state to jump to its laws in the list." data-tip="Darker states have more matching laws. Select a state to jump to its laws in the list.">i</span></div><div class="sr-tiles" id="sr-tiles"></div><div class="sr-leg" id="sr-leg"></div></div>
+    <div><div class="cmp-wrap" id="srch-table"></div><p class="sr-foot">Select a bill number to open its text. <span class="tip" tabindex="0" role="note" aria-label="More information: The ▾ arrow beside a bill shows how it scores on each selected feature: addressed, mentioned or absent." data-tip="The ▾ arrow beside a bill shows how it scores on each selected feature: addressed, mentioned or absent.">i</span></p></div>
   </div>
 </section>
 
@@ -778,8 +786,8 @@ function writeURL(){var p=new URLSearchParams(location.search);['f','m','mt','s'
   if(st.y0!==2019)p.set('y0',st.y0);if(st.y1!==2025)p.set('y1',st.y1);if(st.fl)p.set('fl','1');
   var q=p.toString();history.replaceState(null,'',location.pathname+(q?'?'+q:'')+'#search');}
 var featItems=F.map(function(f,i){return {v:i,t:f[1],g:f[0],r:f[3],c:function(){return B.filter(function(b){return base(b)&&hit1(b,i)}).length}}});
-var pkF=picker(document.getElementById('pk-search'),featItems,st.f,'Select bill features','features',update);
-var pkS=picker(document.getElementById('pk-sstates'),ST.map(function(s){return {v:s[0],t:s[1]}}),st.s,'Limit to states','states',update);
+var pkF=picker(document.getElementById('pk-search'),featItems,st.f,'Features','features',update);
+var pkS=picker(document.getElementById('pk-sstates'),ST.map(function(s){return {v:s[0],t:s[1]}}),st.s,'States','states',update);
 var y0=document.getElementById('sr-y0'),y1=document.getElementById('sr-y1');
 y0.innerHTML=y1.innerHTML=YRS.map(function(y){return '<option>'+y+'</option>'}).join('');
 y0.value=st.y0;y1.value=st.y1;
@@ -809,7 +817,7 @@ function update(){
   var per={};hits.forEach(function(b){per[b[0]]=(per[b[0]]||0)+1});
   var dc=!!per.DC,n=Object.keys(per).length-(dc?1:0),where=dc?(n?n+' state'+(n===1?'':'s')+' and DC':'DC'):(n+' state'+(n===1?'':'s'));
   var any=st.f.length||st.s.length||st.fl||st.y0>2019||st.y1<2025;
-  document.getElementById('srch-count').textContent=(any?'Found ':'All ')+hits.length+' law'+(hits.length===1?'':'s')+(hits.length?' in '+where:'')+(any?'.':'. Select features or filters to narrow the list.');
+  document.getElementById('srch-count').textContent=(any?'Found ':'All ')+hits.length+' law'+(hits.length===1?'':'s')+(hits.length?' in '+where:'')+'.';
   Object.keys(tiles).forEach(function(a){var v=per[a]||0,bn=BINS.filter(function(x){return v>=x[0]&&v<=x[1]})[0],t=tiles[a];t.style.background=bn[2];t.style.color=bn[3];t.classList.toggle('zero',!v);t.title=NM[a]+': '+v+' matching law'+(v===1?'':'s');t.setAttribute('aria-label',t.title)});
   document.getElementById('sr-leg').innerHTML=BINS.map(function(x){return '<span><i style="background:'+x[2]+'"></i>'+(x[0]===x[1]?x[0]:(x[1]>50?x[0]+'+':x[0]+'–'+x[1]))+'</span>'}).join('');
   var out=document.getElementById('srch-table');
