@@ -399,7 +399,7 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
 .sr-clear{font:600 12.5px 'Source Sans 3',sans-serif;border:none;background:none;color:var(--blue-deep);text-decoration:underline;cursor:pointer}
 .sr-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-top:10px}
 .sr-btns{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.sr-grid{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:28px;align-items:start;margin-top:8px}
+.sr-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,470px);gap:28px;align-items:start;margin-top:8px}
 .sr-map{position:sticky;top:12px}
 .sr-maph{font-size:13px;font-weight:600;color:var(--ink);margin-bottom:6px}
 .sr-tiles{position:relative;width:100%;aspect-ratio:11.5/7.217}
@@ -420,22 +420,22 @@ tr.det td{background:var(--gray-light);padding:8px 12px!important}
 .det-in .it{display:inline-flex;align-items:center;gap:5px}
 .det-in .ic{width:16px;height:16px}
 .det-in a{font-weight:600;color:var(--blue-deep)}
-@media(max-width:980px){.sr-grid{grid-template-columns:1fr}.sr-map{position:static;max-width:520px}}
+@media(max-width:980px){.sr-grid{grid-template-columns:1fr}.sr-map{position:static;max-width:640px}#srch-table{max-width:none}}
 
 .srch-count{font-size:15px;font-weight:600;color:var(--ink);margin:14px 0 4px}
 #srch-table{max-height:720px;overflow:auto;border:1px solid var(--gray-border);border-radius:3px}
 table.srch thead th{position:sticky;top:0;background:var(--white);z-index:1}
-#srch-table table.srch{font-size:13.5px}
-#srch-table table.srch th{padding:6px 10px;font-size:12px}
-#srch-table table.srch td{padding:4px 10px;line-height:1.5}
-#srch-table table.srch td.s{width:150px}
-#srch-table table.srch td.y{width:56px}
-#srch-table td.b{display:flex;flex-wrap:wrap;gap:2px 14px}
+#srch-table table.srch{font-size:13px}
+#srch-table table.srch th{padding:5px 8px;font-size:11.5px}
+#srch-table table.srch td{padding:3px 8px;line-height:1.4}
+#srch-table table.srch td.s{width:118px;white-space:normal}
+#srch-table table.srch td.y{width:42px}
+#srch-table td.b{display:flex;flex-wrap:wrap;gap:1px 12px}
 #srch-table .bl{white-space:nowrap}
 #srch-table .bl.fl a,#srch-table .bl.fl b,.srch-key .bl.fl a{color:#C8611E;font-weight:700}
 #srch-table .bl.fl a:hover{color:#A24E14}
 .srch-key{font-size:13px;color:var(--gray-text);margin:2px 0 8px}
-#srch-table{max-height:640px;max-width:760px}
+#srch-table{max-height:640px;max-width:470px}
 
 table.srch{border-collapse:collapse;width:100%;font-size:14.5px}
 table.srch th{font-size:13px;font-weight:700;color:var(--ink);text-align:left;padding:8px 12px;border-bottom:2px solid var(--blue-deep)}
@@ -629,7 +629,7 @@ body.tabbed section.tab.on{display:block}
     <div class="sr-btns"><button type="button" class="cmp-dl" id="sr-link" title="Copy a link that reopens this exact search">Copy link</button><button type="button" class="cmp-dl" id="srch-csv" title="Download the results as a spreadsheet (CSV)">Download CSV</button><span class="share-msg" id="sr-msg" role="status"></span></div></div>
   <div class="sr-grid">
     <div class="sr-map"><div class="sr-maph">Matching laws by state <span class="tip" tabindex="0" role="note" aria-label="More information: Darker states have more matching laws. Select a state to jump to its laws in the list." data-tip="Darker states have more matching laws. Select a state to jump to its laws in the list.">i</span></div><div class="sr-tiles" id="sr-tiles"></div><div class="sr-leg" id="sr-leg"></div></div>
-    <div><div class="cmp-wrap" id="srch-table"></div><p class="sr-foot">Select a bill number to open its text. <span class="tip" tabindex="0" role="note" aria-label="More information: The ▾ arrow beside a bill shows how it scores on each selected feature: addressed, mentioned or absent." data-tip="The ▾ arrow beside a bill shows how it scores on each selected feature: addressed, mentioned or absent.">i</span></p></div>
+    <div><div class="cmp-wrap" id="srch-table"></div></div>
   </div>
 </section>
 
@@ -825,15 +825,8 @@ function update(){
   var groups=[];hits.forEach(function(b){var l=groups[groups.length-1];if(l&&l.s===b[0]&&l.y===b[1])l.b.push(b);else groups.push({s:b[0],y:b[1],b:[b]})});
   var h='<table class="srch"><thead><tr><th>State</th><th>Year</th><th>Bills</th></tr></thead><tbody>',ps=null;
   groups.forEach(function(g){var ns=g.s!==ps;
-    h+='<tr data-s="'+g.s+'"'+(ns?' id="sr-row-'+g.s+'"':'')+(ns&&ps?' class="first"':'')+'><td class="s">'+(ns?'<a class="stl" href="state.html?s='+g.s+'">'+NM[g.s]+'</a>':'')+'</td><td class="y">'+g.y+'</td><td class="b">'+g.b.map(function(b){var k=B.indexOf(b);return '<span class="bl'+(b[4]?' fl':'')+'"'+(b[4]?' title="Flagship bill"':'')+'>'+(b[6]?'<a href="../'+b[6]+'" target="_blank" rel="noopener">'+b[2]+'</a>':'<b>'+b[2]+'</b>')+'<button type="button" class="why" data-k="'+k+'" aria-expanded="false" aria-label="How '+b[2]+' matches">&#9662;</button></span>'}).join('')+'</td></tr>';ps=g.s});
+    h+='<tr data-s="'+g.s+'"'+(ns?' id="sr-row-'+g.s+'"':'')+(ns&&ps?' class="first"':'')+'><td class="s">'+(ns?'<a class="stl" href="state.html?s='+g.s+'">'+NM[g.s]+'</a>':'')+'</td><td class="y">'+g.y+'</td><td class="b">'+g.b.map(function(b){var k=B.indexOf(b);return '<span class="bl'+(b[4]?' fl':'')+'"'+(b[4]?' title="Flagship bill"':'')+'>'+(b[6]?'<a href="../'+b[6]+'" target="_blank" rel="noopener">'+b[2]+'</a>':'<b>'+b[2]+'</b>')+'</span>'}).join('')+'</td></tr>';ps=g.s});
   out.innerHTML=h+'</tbody></table>';
-  out.querySelectorAll('.why').forEach(function(w){w.addEventListener('click',function(){
-    var tr=w.closest('tr'),open=w.getAttribute('aria-expanded')==='true';
-    out.querySelectorAll('.why[aria-expanded=true]').forEach(function(x){x.setAttribute('aria-expanded','false')});out.querySelectorAll('tr.det').forEach(function(x){x.remove()});
-    if(open)return;w.setAttribute('aria-expanded','true');
-    var b=B[+w.dataset.k],fs=st.f.length?st.f:F.map(function(f,i){return i}).filter(function(i){return +b[5][i]===2});
-    var inner='<b>'+b[2]+'</b>'+(st.f.length?fs.map(function(i){var v=+b[5][i];return '<span class="it">'+IC[v]+F[i][1]+' — '+LAB[v].toLowerCase()+'</span>'}).join(''):'<span>Addresses '+fs.length+' field'+(fs.length===1?'':'s')+': '+fs.map(function(i){return F[i][1]}).join(', ')+'</span>')+(b[6]?'<a href="../'+b[6]+'" target="_blank" rel="noopener">Open enacted text &#8599;</a>':'');
-    var d=document.createElement('tr');d.className='det';d.innerHTML='<td></td><td></td><td><div class="det-in">'+inner+'</div></td>';tr.after(d)})});
   finish();
   function finish(){tags();pkF.refresh();pkS.refresh();writeURL.cnt=(writeURL.cnt||0)+1;if(writeURL.cnt>1)writeURL()}
 }
