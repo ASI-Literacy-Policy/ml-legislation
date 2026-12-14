@@ -477,7 +477,15 @@ td.nolaw{color:var(--muted);font-size:13px;font-style:italic}
 .tn-in{max-width:1240px;margin:0 auto;padding:10px 32px;display:grid;grid-template-columns:1fr 1fr 1fr 1.45fr;gap:10px}
 .tn-aft{background:linear-gradient(135deg,#F4F8FD 0%,#DCE8F6 100%);border-color:#A9C2E2;position:relative}
 .tn-aft b{font-size:18px}
-.nine{display:flex;gap:4px;margin-top:6px}
+.vis{display:flex;align-items:center;gap:4px;margin-top:auto;padding-top:8px}
+.vis svg{display:block;flex:0 0 auto}
+.vis.hx{gap:1px}
+.vis.sr em{font:700 10.5px 'Source Sans 3',sans-serif;font-style:normal;color:#263572;border:1px solid #BFD3EA;border-radius:10px;padding:1px 7px;background:#fff;white-space:nowrap}
+.vis.sr em.f{color:#C8611E;border-color:#F2C29E}
+.tn.on .vis.sr em{background:#fff}
+.tn.on .vis svg circle[fill="#263572"]{fill:#8FB2E6}
+.tn.on .vis.sr svg circle,.tn.on .vis.sr svg path{stroke:#fff}
+.nine{gap:4px}
 .nine i{font:700 10.5px 'Source Sans 3',sans-serif;font-style:normal;width:22px;height:20px;border-radius:3px;display:flex;align-items:center;justify-content:center;color:#fff}
 .nine i.pc{background:#263572}.nine i.pe{background:#B9771F}
 .tn-aft.on{background:var(--blue-deep)}
@@ -539,10 +547,10 @@ body.tabbed section.tab.on{display:block}
 
 
 <nav class="tools-nav" aria-label="Dashboard tools"><div class="tn-in">
-  <a class="tn" href="#explore" data-t="explore"><b>State-by-State Maps</b><span>Laws enacted each year and each measure, with a profile for every state.</span></a>
-  <a class="tn" href="#compare" data-t="compare"><b>Compare States</b><span>Line up states side by side on the fields you choose.</span></a>
-  <a class="tn" href="#search" data-t="search"><b>Search Laws</b><span>Find the laws that address the features you care about.</span></a>
-  <a class="tn tn-aft" href="#aft" data-t="aft"><b>AFT Resolution Alignment</b><span>State laws against the nine principles of the AFT 2026 early reading resolution.</span><span class="nine" aria-hidden="true"><i class="pc">1</i><i class="pc">2</i><i class="pc">3</i><i class="pc">4</i><i class="pe">5</i><i class="pe">6</i><i class="pe">7</i><i class="pe">8</i><i class="pe">9</i></span></a>
+  <a class="tn" href="#explore" data-t="explore"><b>State-by-State Maps</b><span>Laws enacted each year and each measure, with a profile for every state.</span><span class="vis hx" aria-hidden="true"><svg viewBox="0 0 20 22" width="20" height="22"><polygon points="10,1 19,6 19,16 10,21 1,16 1,6" fill="#8FD3EC"/></svg><svg viewBox="0 0 20 22" width="20" height="22"><polygon points="10,1 19,6 19,16 10,21 1,16 1,6" fill="#1F93BF"/></svg><svg viewBox="0 0 20 22" width="20" height="22"><polygon points="10,1 19,6 19,16 10,21 1,16 1,6" fill="#F2A36A"/></svg><svg viewBox="0 0 20 22" width="20" height="22"><polygon points="10,1 19,6 19,16 10,21 1,16 1,6" fill="#263572"/></svg><svg viewBox="0 0 20 22" width="20" height="22"><polygon points="10,1 19,6 19,16 10,21 1,16 1,6" fill="#D8702C"/></svg><svg viewBox="0 0 20 22" width="20" height="22"><polygon points="10,1 19,6 19,16 10,21 1,16 1,6" fill="#8FD3EC"/></svg><svg viewBox="0 0 20 22" width="20" height="22"><polygon points="10,1 19,6 19,16 10,21 1,16 1,6" fill="#1F93BF"/></svg></span></a>
+  <a class="tn" href="#compare" data-t="compare"><b>Compare States</b><span>Line up states side by side on the fields you choose.</span><span class="vis" aria-hidden="true"><svg viewBox="0 0 22 22" width="18" height="18"><circle cx="11" cy="11" r="10" fill="#263572"/><path d="M6.4 11.4l3 3 6.2-6.6" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 22 22" width="18" height="18"><circle cx="11" cy="11" r="6.5" fill="#5BB6E3"/></svg><svg viewBox="0 0 22 22" width="18" height="18"><circle cx="11" cy="11" r="9.2" fill="none" stroke="#C9CED6" stroke-width="1.4"/><path d="M8 8l6 6M14 8l-6 6" stroke="#AEB4BD" stroke-width="1.6" stroke-linecap="round"/></svg><svg viewBox="0 0 22 22" width="18" height="18"><circle cx="11" cy="11" r="10" fill="#263572"/><path d="M6.4 11.4l3 3 6.2-6.6" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 22 22" width="18" height="18"><circle cx="11" cy="11" r="10" fill="#263572"/><path d="M6.4 11.4l3 3 6.2-6.6" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 22 22" width="18" height="18"><circle cx="11" cy="11" r="6.5" fill="#5BB6E3"/></svg><svg viewBox="0 0 22 22" width="18" height="18"><circle cx="11" cy="11" r="9.2" fill="none" stroke="#C9CED6" stroke-width="1.4"/><path d="M8 8l6 6M14 8l-6 6" stroke="#AEB4BD" stroke-width="1.6" stroke-linecap="round"/></svg></span></a>
+  <a class="tn" href="#search" data-t="search"><b>Search Laws</b><span>Find the laws that address the features you care about.</span><span class="vis sr" aria-hidden="true"><svg viewBox="0 0 22 22" width="18" height="18"><circle cx="9" cy="9" r="6" fill="none" stroke="#263572" stroke-width="2.4"/><path d="M13.5 13.5l6 6" stroke="#263572" stroke-width="2.6" stroke-linecap="round"/></svg><em>AL SB 112</em><em class="f">AK HB 114</em><em>TX HB 3</em></span></a>
+  <a class="tn tn-aft" href="#aft" data-t="aft"><b>AFT Resolution Alignment</b><span>State laws against the nine principles of the AFT 2026 early reading resolution.</span><span class="vis nine" aria-hidden="true"><i class="pc">1</i><i class="pc">2</i><i class="pc">3</i><i class="pc">4</i><i class="pe">5</i><i class="pe">6</i><i class="pe">7</i><i class="pe">8</i><i class="pe">9</i></span></a>
 </div></nav>
 <section id="explore">
   <h2>State-by-State Maps</h2>
