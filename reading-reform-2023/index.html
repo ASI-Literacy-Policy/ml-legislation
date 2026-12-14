@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Albert Shanker Institute">
+<meta property="og:title" content="How States Legislated Reading Reform, 2019–2022">
+<meta property="og:description" content="An Albert Shanker Institute survey of 223 reading bills enacted in 45 states and DC between 2019 and 2022, across more than 40 dimensions of reading policy.">
+<meta property="og:url" content="https://asi-literacy-policy.github.io/ml-legislation/reading-reform-2023/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="asi-icon.png"><link rel="apple-touch-icon" href="asi-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reading Reform Across America (2023) — Albert Shanker Institute</title>
+<meta name="description" content="A survey of 223 state reading bills enacted between 2019 and 2022: how states define reading, support teachers and students, and engage families and communities.">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue-deep:#263572; --blue-mid:#1F93BF; --blue-light:#E3F4FA;
+  --amber:#F2934E; --amber-light:#FCE9DC; --bronze:#A24E14; --copper:#EF853F;
+  --ink:#2B3340; --gray-text:#4A4F57; --muted:#6B7280;
+  --gray-light:#F1F3F6; --gray-border:#D5DAE1; --white:#FFFFFF; --paper:#FFFFFF;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+section{scroll-margin-top:12px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;color:var(--gray-text);background:var(--paper);line-height:1.6}
+a{color:var(--blue-deep)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+/* ASI header (shared with the rest of the site) */
+.asibar{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;background:#fff;
+  border-bottom:3px solid var(--blue-deep);box-shadow:inset 0 -6px 0 -3px var(--copper);padding:12px 24px}
+.asibrand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.asibrand img{display:block;height:44px;width:auto}
+.asibrand span{font:bold 11px -apple-system,Helvetica,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:var(--bronze);
+  line-height:1.35;border-left:2px solid var(--copper);padding-left:13px}
+.asinav{display:flex;gap:20px;flex-wrap:wrap}
+.asinav a{color:#1F4E79;text-decoration:none;font:13px Georgia,'Times New Roman',serif}
+.asinav a:hover{color:var(--blue-deep);text-decoration:underline}
+.asinav a.ext{color:var(--bronze)}
+.asinav a[aria-current="page"]{color:var(--blue-deep);font-weight:bold;border-bottom:2px solid var(--copper);padding-bottom:2px}
+
+/* Hero */
+.hero{background:var(--blue-deep);color:#fff;padding:4.5rem 32px 3.5rem}
+.hero h1{max-width:900px}
+.hero-inner{max-width:1176px;margin:0 auto}
+.kicker{font-size:13.0px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--amber);margin-bottom:1rem}
+.hero h1{font-family:'Source Serif 4',Georgia,serif;font-size:clamp(28px,4.2vw,44px);font-weight:600;line-height:1.18;margin-bottom:.6rem;text-wrap:balance}
+.hero .sub{font-family:'Source Serif 4',Georgia,serif;font-size:clamp(17px,2.2vw,22px);color:rgba(255,255,255,.82);margin-bottom:1.4rem;text-wrap:balance}
+.hero .byline{font-size:14px;color:rgba(255,255,255,.7);margin-bottom:2rem}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;border-top:1px solid rgba(255,255,255,.18);padding-top:1.5rem}
+.stat-n{font-family:'Source Serif 4',Georgia,serif;font-size:30px;color:var(--amber);line-height:1;font-variant-numeric:tabular-nums}
+.stat-l{font-size:12px;color:rgba(255,255,255,.68);margin-top:6px;line-height:1.4}
+.hero-dots{display:block;width:100%;height:auto;margin-top:2.6rem;overflow:visible}
+.hero-dots g:hover circle{stroke:#fff;stroke-width:1.2}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:2rem}
+.btn{display:inline-block;font:600 14px 'Source Sans 3',sans-serif;padding:10px 18px;border-radius:3px;text-decoration:none}
+.btn.primary{background:var(--amber);color:#2A1404}
+.btn.primary[aria-disabled="true"]{background:rgba(255,255,255,.14);color:rgba(255,255,255,.7);cursor:default}
+.btn.ghost{border:1px solid rgba(255,255,255,.4);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.08)}
+
+/* Sections */
+section{max-width:1240px;margin:0 auto;padding:3rem 32px}
+section + section{border-top:1px solid var(--gray-border)}
+.skick{font-size:13.0px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--blue-mid);margin-bottom:.5rem}
+h2{font-family:'Source Serif 4',Georgia,serif;font-size:24px;font-weight:600;color:var(--blue-deep);margin-bottom:.8rem;text-wrap:balance}
+section > p,.summary-text p{font-size:15.5px;line-height:1.7;max-width:none;margin-bottom:.9rem}
+.summary-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:start}
+.key-ideas{margin-top:1.6rem}
+.ki-label{font-size:13.0px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--bronze);margin-bottom:.6rem}
+.ki-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ki-grid .premise{margin-top:0;max-width:none;display:flex;align-items:center}
+.ki-grid .premise p{font-size:18px;line-height:1.5}
+.ki-grid .premise strong{font-weight:600;color:var(--blue-deep)}
+
+/* Premise */
+.premise{max-width:900px;background:var(--white);border:1px solid var(--gray-border);border-left:4px solid var(--copper);padding:1.4rem 1.6rem;margin-top:1.2rem}
+.premise p{font-family:'Source Serif 4',Georgia,serif;font-size:19px;line-height:1.5;color:var(--ink)}
+.premise p + p{font-family:'Source Sans 3',sans-serif;font-size:14.5px;color:var(--gray-text);margin-top:.8rem;line-height:1.65}
+
+/* Findings */
+.findings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:1.4rem}
+.finding{display:grid;grid-template-columns:1fr;gap:.6rem;align-items:start;background:var(--gray-light);border-radius:3px;padding:1rem 1.2rem}
+.finding .n{font-family:'Source Serif 4',Georgia,serif;font-size:28px;line-height:1;color:var(--bronze);font-variant-numeric:tabular-nums}
+.finding .n small{display:block;font-family:'Source Sans 3',sans-serif;font-size:11px;color:var(--muted);margin-top:5px;letter-spacing:.02em}
+.finding p{font-size:14.5px;line-height:1.6}
+
+/* Domain bars */
+.domains{max-width:820px;margin:1.6rem auto 0;background:var(--white);border:1px solid var(--gray-border);border-radius:3px;padding:1.3rem 1.4rem}
+.domains h3{font-size:14px;font-weight:600;color:var(--blue-deep);margin-bottom:.2rem}
+.domains .note{font-size:12.5px;color:var(--muted);margin-bottom:1rem}
+.bar{display:grid;grid-template-columns:200px 1fr 34px;gap:10px;align-items:center;margin:6px 0;font-size:13.5px}
+.bar .track{height:14px;background:var(--gray-light);border-radius:2px;overflow:hidden}
+.bar .fill{height:100%;border-radius:2px}
+.bar.sys .fill{background:var(--copper)}
+.bar.core .fill{background:var(--blue-mid)}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;color:var(--ink)}
+.group-label{font-size:14px;font-weight:700;letter-spacing:0;text-transform:none;color:var(--ink);margin:14px 0 4px}
+.group-label:first-of-type{margin-top:0}
+
+/* Classification */
+.classes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:1.4rem}
+.cls{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--gray-border);border-top:4px solid var(--c);border-radius:3px;padding:1rem 1.1rem}
+.cls .n{font-family:'Source Serif 4',Georgia,serif;font-size:30px;color:var(--c);line-height:1}
+.cls h3{font-size:14.5px;color:var(--ink);margin:.4rem 0 .3rem}
+.cls p{font-size:13px;color:var(--muted);line-height:1.5}
+
+.classes-intro{margin-top:3rem}
+.classes-intro h3{font-family:'Source Serif 4',Georgia,serif;font-size:24px;font-weight:600;color:var(--blue-deep);margin-bottom:.8rem}
+.classes-intro p{font-size:14.5px;line-height:1.65}
+.classes-intro b{color:var(--ink);font-weight:600}
+.cls .unit{font-family:'Source Sans 3',sans-serif;font-size:12px;color:var(--muted);margin-left:8px;letter-spacing:.02em;vertical-align:middle}
+.cls .abbr{margin-top:auto!important;font-size:12.5px;line-height:1.7;font-weight:600;letter-spacing:.01em;color:var(--c);margin-top:.7rem;padding-top:.6rem;border-top:1px solid var(--gray-border)}
+.cls p{margin-bottom:.7rem;font-size:13.5px;color:var(--gray-text);line-height:1.55}
+.classes-note{font-size:13px;color:var(--muted);margin-top:.8rem}
+/* Figures */
+.figs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:1.2rem}
+.fig{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:6px;background:var(--white);border:1px solid var(--gray-border);border-radius:3px;padding:10px;transition:border-color .15s,box-shadow .15s}
+.fig:hover{border-color:var(--blue-mid);box-shadow:0 4px 16px rgba(34,113,179,.1)}
+.fig:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.fig .thumb{display:block;aspect-ratio:4/3;background:#fff;border:1px solid var(--gray-light);border-radius:4px;overflow:hidden}
+.fig img{width:100%;height:100%;object-fit:contain;display:block}
+.fl{font-size:13.0px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--bronze)}
+.ft{font-size:13px;line-height:1.4;color:var(--ink)}
+dialog#lightbox{border:none;border-radius:3px;padding:0;width:min(1200px,94vw);max-height:92vh;background:var(--white);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
+.lb-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:14px 18px;border-bottom:1px solid var(--gray-border)}
+.lb-head .fl{display:block;margin-bottom:2px}
+.lb-title{font-family:'Source Serif 4',Georgia,serif;font-size:17px;color:var(--blue-deep);line-height:1.3}
+.lb-actions{display:flex;align-items:center;gap:14px;flex-shrink:0}
+.lb-actions a{font-size:13px;color:var(--blue-deep)}
+#lb-close{font-size:26px;line-height:1;background:none;border:none;cursor:pointer;color:var(--muted);padding:0 4px}
+.lb-body{overflow:auto;max-height:calc(92vh - 70px);padding:12px}
+.lb-body img{width:100%;height:auto;display:block}
+.carousel{margin-top:1.2rem}
+.car-stage{position:relative;background:var(--white);border:1px solid var(--gray-border);border-radius:3px;overflow:hidden}
+.car-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+.car-track::-webkit-scrollbar{display:none}
+.car-track:focus-visible{outline:3px solid var(--amber);outline-offset:-3px}
+.slide{flex:0 0 100%;scroll-snap-align:center;margin:0;padding:22px 72px 18px;display:flex;flex-direction:column;gap:12px}
+.slide-img{all:unset;cursor:zoom-in;display:flex;align-items:center;justify-content:center;height:min(480px,54vh);background:#fff}
+.slide-img:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.slide-img img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.slide figcaption{text-align:center;order:-1}
+.slide .fl{display:block;margin-bottom:2px}
+.cap-title{font-family:'Source Serif 4',Georgia,serif;font-size:17px;color:var(--blue-deep);line-height:1.35}
+.car-btn{position:absolute;top:calc(50% - 30px);transform:translateY(-50%);z-index:2;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--gray-border);background:var(--white);color:var(--blue-deep);font-size:28px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.car-btn:hover{border-color:var(--blue-mid)}
+.car-btn:disabled{opacity:.35;cursor:default}
+.car-btn.prev{left:14px}.car-btn.next{right:14px}
+.car-thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,190px));justify-content:center;gap:12px;margin-top:12px}
+.cthumb{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px;border:2px solid transparent;border-radius:3px;background:var(--white)}
+.cthumb img{width:100%;aspect-ratio:4/3;object-fit:contain;display:block}
+.cthumb span{font-size:13.0px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--muted)}
+.cthumb.on{border-color:var(--copper)}
+.cthumb.on span{color:var(--bronze)}
+.cthumb:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+@media(max-width:760px){.slide{padding:14px 14px 12px}.car-btn{display:none}.slide-img{height:46vh}.car-thumbs{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.cthumb span{font-size:9px}}
+.es-link a{font-weight:600;color:var(--blue-deep);text-decoration:underline;text-underline-offset:3px}
+.es-link a::after{content:" \203A"}
+.slide-chart{display:flex;align-items:center;justify-content:center;min-height:min(480px,54vh)}
+.slide-chart .domains{margin:0 auto;width:100%;border:none}
+.slide figcaption .dl{display:inline-block;margin-top:.35rem;font-size:13px;font-weight:600;color:var(--blue-deep)}
+.fig-credit{font-size:12.5px;color:var(--muted);margin-top:10px;text-align:center}
+@media print{
+  @page{margin:16mm}
+  body{background:#fff!important}
+  .asinav,.actions,.share,.car-btn,.car-thumbs,.ex-tabs,.ex-controls,.area-tabs,.dl,.es-link,.fig-credit,dialog{display:none!important}
+  .hero{background:#fff!important;color:var(--ink)!important;padding:0 0 12px!important}
+  .hero h1,.hero .sub,.hero .byline,.hero .kicker,.hero .stat-l,.hero .stat-n{color:var(--blue-deep)!important}
+  .hero-dots{display:none}
+  section{padding:14px 0!important;max-width:none}
+  .car-stage{border:none}
+  .car-track{display:block!important;overflow:visible!important}
+  .slide{padding:8px 0!important;break-inside:avoid;page-break-inside:avoid}
+  .slide-img,.slide-chart{height:auto!important;min-height:0!important}
+  .slide-img img{max-height:none}
+  .area-panel[hidden]{display:block!important}
+  .area-panel,.finding,.cls,.steps li,.premise,.ex-wrap,#explore{break-inside:avoid}
+  .findings,.classes,.ki-grid,.steps{gap:10px}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  a{color:inherit;text-decoration:none}
+}
+/* Explore maps */
+.ex-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.2rem}
+.ex-tab{font:600 13.5px 'Source Sans 3',sans-serif;padding:8px 14px;border-radius:3px;border:1px solid var(--gray-border);background:var(--white);color:var(--ink);cursor:pointer}
+.ex-tab:hover{border-color:var(--blue-mid)}
+.ex-tab.on{background:var(--blue-deep);border-color:var(--blue-deep);color:#fff}
+.ex-controls{margin-top:14px;min-height:36px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ex-controls .dchip{font:600 12px 'Source Sans 3',sans-serif;padding:5px 10px;border-radius:3px;border:1px solid var(--gray-border);background:var(--white);color:var(--gray-text);cursor:pointer}
+.ex-controls .dchip.core{border-left:4px solid var(--blue-mid)}
+.ex-controls .dchip.sys{border-left:4px solid var(--copper)}
+.ex-controls .dchip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.ex-controls .grp{font-size:13.0px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--muted);margin:0 4px 0 8px}
+.ex-controls .grp:first-child{margin-left:0}
+.ex-controls .drow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;width:100%}
+.ex-controls .drow .grp{min-width:74px;margin-left:0}
+.ex-controls .dnote{font-size:12.5px;color:var(--muted)}
+.ex-controls .dclear{font:600 12px 'Source Sans 3',sans-serif;border:none;background:none;color:var(--blue-deep);text-decoration:underline;cursor:pointer;margin-left:6px}
+.ex-controls input[type=range]{width:min(360px,70vw);accent-color:var(--blue-deep)}
+.ex-controls .yr{font-family:'Source Serif 4',Georgia,serif;font-size:22px;color:var(--blue-deep);min-width:60px;font-variant-numeric:tabular-nums}
+.ex-controls .play{font:600 13px 'Source Sans 3',sans-serif;padding:6px 12px;border-radius:3px;border:1px solid var(--blue-deep);background:var(--white);color:var(--blue-deep);cursor:pointer}
+.ex-wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;margin-top:16px;align-items:start}
+.tilemap{position:relative;width:100%;max-width:880px;aspect-ratio:11.5/7.217}
+.tile{all:unset;box-sizing:border-box;position:absolute;width:calc(0.94/11.5*100%);height:calc(1.1547*0.94/7.217*100%);
+  clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);display:flex;align-items:center;justify-content:center;
+  font:700 13px 'Source Sans 3',sans-serif;cursor:pointer;transition:transform .12s,background-color .25s,color .25s,filter .12s}
+.tile:hover,.tile.sel{transform:scale(1.1);z-index:2;filter:brightness(.88)}
+.tile:focus-visible{outline:3px solid var(--amber);outline-offset:1px}
+.tile.sel{filter:brightness(.78);font-size:12.5px}
+.ex-legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:14px;font-size:12.5px;color:var(--gray-text)}
+.ex-legend i{display:inline-block;width:16px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.ex-legend b{font-variant-numeric:tabular-nums;color:var(--ink)}
+.ex-panel{background:var(--white);border:1px solid var(--gray-border);border-radius:3px;padding:1.1rem 1.2rem;min-height:300px}
+.ex-panel h3{font-family:'Source Serif 4',Georgia,serif;font-size:20px;color:var(--blue-deep);margin-bottom:.2rem}
+.ex-panel .cl{font-size:13px;font-weight:600;margin-bottom:.8rem}
+.ex-panel .sum{font-family:'Source Serif 4',Georgia,serif;font-size:34px;color:var(--blue-deep);line-height:1;font-variant-numeric:tabular-nums}
+.ex-panel .sumlab{font-size:13px;color:var(--muted);margin:.3rem 0 .9rem}
+.ex-panel ul{list-style:none;display:grid;gap:4px}
+.ex-panel li{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--gray-text)}
+.ex-panel li .dot{width:11px;height:11px;border-radius:50%;border:1.5px solid var(--gray-border);flex-shrink:0}
+.ex-panel li.y{color:var(--ink);font-weight:600}
+.ex-panel li.y.core .dot{background:var(--blue-mid);border-color:var(--blue-mid)}
+.ex-panel li.y.sys .dot{background:var(--copper);border-color:var(--copper)}
+.ex-panel .sub{font-size:13.0px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--muted);margin:.7rem 0 .3rem}
+.ex-panel .hint{font-size:12.5px;color:var(--muted);margin-top:.9rem}
+.ex-panel .names{font-size:13px;line-height:1.6;color:var(--gray-text)}
+@media(max-width:900px){.ex-wrap{grid-template-columns:1fr}.tile{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}}
+/* Areas */
+.area-tabs{display:flex;flex-wrap:wrap;gap:7px;margin-top:1.2rem}
+.area-tab{font:600 13.5px 'Source Sans 3',sans-serif;padding:8px 13px;white-space:nowrap;border-radius:3px;border:1px solid var(--gray-border);background:var(--white);color:var(--ink);cursor:pointer}
+.area-tab:hover{border-color:var(--blue-mid)}
+.area-tab.on{background:var(--blue-deep);border-color:var(--blue-deep);color:#fff}
+.area-tab:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.area-panel{margin-top:18px;background:var(--white);border:1px solid var(--gray-border);border-radius:3px;padding:1.5rem 1.6rem 1.3rem}
+.area-panel h3{font-family:'Source Serif 4',Georgia,serif;font-size:22px;color:var(--blue-deep);margin-bottom:1rem}
+.area-cols{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.area-col h4{font-size:13.0px;font-weight:600;letter-spacing:0;text-transform:none;margin-bottom:.6rem;padding-bottom:.45rem;border-bottom:2px solid}
+.area-col.all h4{color:var(--blue-deep);border-color:var(--blue-mid)}
+.area-col.ml h4{color:var(--bronze);border-color:var(--copper)}
+.area-col.law h4{color:var(--muted);border-color:var(--gray-border)}
+.area-col ul{list-style:none;display:grid;gap:.75rem}
+.area-col li{font-size:15px;line-height:1.5;color:var(--gray-text);padding-left:16px;position:relative}
+.area-col li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.45}
+.area-col.all li::before{background:var(--blue-mid);opacity:1}
+.area-col.ml li::before{background:var(--copper);opacity:1}
+.area-col.law li{font-size:13.5px}
+.area-col li b{font-weight:600;color:var(--ink)}
+@media(max-width:900px){.area-cols{grid-template-columns:1fr;gap:20px}}
+/* Considerations */
+.cons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:1.4rem}
+.con{background:var(--white);border:1px solid var(--gray-border);border-radius:3px;padding:1.1rem 1.2rem}
+.con h3{font-family:'Source Serif 4',Georgia,serif;font-size:17px;color:var(--blue-deep);margin-bottom:.4rem}
+.con p{font-size:13.5px;line-height:1.55}
+.con .ml{margin-top:.6rem;padding-top:.6rem;border-top:1px dashed var(--gray-border);font-size:13px;color:var(--ink)}
+.con .ml b{color:var(--bronze);font-weight:600}
+
+/* Next generation */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 32px;margin-top:1.2rem;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:36px 1fr;gap:12px;font-size:14.5px;line-height:1.6}
+.steps li strong{display:block;font-family:'Source Serif 4',Georgia,serif;font-size:17px;font-weight:600;color:var(--blue-deep);margin-bottom:.3rem}
+.steps li::before{content:counter(s);font-family:'Source Serif 4',Georgia,serif;font-size:22px;color:var(--copper);line-height:1.1}
+
+/* Explore */
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:1.4rem}
+.tool{display:flex;flex-direction:column;gap:.4rem;background:var(--white);border:1px solid var(--gray-border);border-radius:3px;
+  padding:1.2rem 1.3rem;text-decoration:none;color:inherit;transition:border-color .15s,box-shadow .15s}
+.tool:hover{border-color:var(--blue-mid);box-shadow:0 4px 16px rgba(34,113,179,.1)}
+.tag{font-size:13.0px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--blue-deep);background:var(--blue-light);
+  padding:2px 7px;border-radius:4px;width:fit-content}
+.tool h3{font-family:'Source Serif 4',Georgia,serif;font-size:17px;color:var(--blue-deep);line-height:1.3}
+.tool p{font-size:13px;color:var(--muted);line-height:1.5}
+
+/* Citation */
+.cite{background:var(--white);border:1px solid var(--gray-border);border-radius:3px;padding:1rem 1.2rem;font-size:14px;line-height:1.6;color:var(--ink)}
+.cite em{font-style:italic}
+
+.endmark{max-width:1240px;margin:0 auto;padding:26px 24px 46px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;border-top:1px solid var(--gray-border)}
+.endmark img{height:40px;width:auto;display:block}
+.endmark p{font-size:12.5px;line-height:1.6;color:#7A828A;max-width:560px}
+
+@media(max-width:1000px){
+  .cons{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .figs{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .classes,.cons,.tools,.findings,.steps,.summary-grid,.ki-grid{grid-template-columns:1fr}
+  .figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bar{grid-template-columns:120px 1fr 30px;font-size:12.5px}
+  .finding{grid-template-columns:1fr;gap:.4rem}
+  .asibar{padding:10px 16px}.asibrand img{height:34px}.asinav{gap:12px}.asinav a{font-size:12px}
+  .hero{padding:3rem 16px 2.5rem} section{padding:2.4rem 16px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:1.4rem}
+.share-b{font:600 13px 'Source Sans 3',sans-serif;padding:6px 12px;border:1px solid var(--gray-border);border-radius:3px;background:var(--white);color:var(--blue-deep);text-decoration:none;cursor:pointer}
+.share-b:hover{border-color:var(--blue-mid)}
+.share-b:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.share-msg{font-size:13px;color:var(--muted)}
+@media print{.share{display:none!important}}
+
+.hero .kicker{color:#8FD3EC}
+.cap-title{display:block}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.findings{grid-template-columns:repeat(3,minmax(0,1fr))}
+.finding .n{color:var(--blue-deep)}
+.findings .finding:nth-child(n+4) .n{color:var(--bronze)}
+.box-note{font-size:13.5px;color:var(--muted);margin-top:.8rem}
+.spots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:1.4rem}
+.spot{background:var(--white);border:1px solid var(--gray-border);border-radius:3px;padding:1rem 1.15rem;display:flex;flex-direction:column;gap:.35rem}
+.spot .st{font-family:'Source Serif 4',Georgia,serif;font-size:21px;color:var(--blue-deep);line-height:1.1}
+.spot .ar{font-size:12.5px;font-weight:600;color:var(--bronze)}
+.spot p{font-size:14px;line-height:1.55}
+.spot .bill{margin-top:auto;padding-top:.5rem;border-top:1px solid var(--gray-border);font-size:12.5px;color:var(--muted)}
+.area-col.do h4{color:var(--blue-deep);border-color:var(--blue-mid)}
+.area-col.do li::before{background:var(--blue-mid);opacity:1}
+.area-col.more h4{color:var(--bronze);border-color:var(--copper)}
+.area-col.more li::before{background:var(--copper);opacity:1}
+.area-lead{font-family:'Source Serif 4',Georgia,serif;font-size:17px;line-height:1.5;color:var(--ink);margin:-.4rem 0 1.1rem;max-width:900px}
+.model{display:inline-block;margin-top:.35rem;font-size:12px;font-weight:600;color:var(--bronze);background:var(--amber-light);padding:1px 7px;border-radius:3px}
+.lims{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 28px;margin-top:1rem;list-style:none}
+.lims li{font-size:14px;line-height:1.55}
+.lims b{color:var(--ink)}
+.defs{width:100%;border-collapse:collapse;margin-top:1.2rem;font-size:14px}
+.defs th,.defs td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--gray-border)}
+.defs th{font-size:12.5px;color:var(--muted);font-weight:600}
+.defs td:first-child{white-space:nowrap;font-weight:600;color:var(--blue-deep);width:1%}
+.defs-wrap{overflow-x:auto}
+@media(max-width:1000px){.spots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.spots,.lims{grid-template-columns:1fr}.findings{grid-template-columns:1fr}}
+@media print{.spot,.area-panel{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<header class="asibar">
+  <a class="asibrand" href="https://www.shankerinstitute.org/issues/literacy/rraa" target="_blank" rel="noopener">
+    <img src="asi-logo.png" alt="Albert Shanker Institute"><span>Reading Reform<br>Across America</span></a>
+  <nav class="asinav" aria-label="Site">
+    <a class="ext" href="https://www.shankerinstitute.org/issues/literacy/rraa" target="_blank" rel="noopener">RRAA Home &#8599;</a>
+    <a href="../reports/">All Reports</a>
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="#definitions">Definitions</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="kicker">Albert Shanker Institute · July 2023</div>
+    <h1>Reading Reform Across America: A Survey of State Legislation</h1>
+    <p class="sub">State Reading Laws Enacted 2019–2022</p>
+    <p class="byline">Susan B. Neuman, Esther Quintero, and Kayla Reist</p>
+    <div class="stats">
+      <div><div class="stat-n">223</div><div class="stat-l">reading bills enacted, 2019–2022</div></div>
+      <div><div class="stat-n">45 + DC</div><div class="stat-l">states that enacted at least one reading law</div></div>
+      <div><div class="stat-n">40+</div><div class="stat-l">dimensions of reading policy coded</div></div>
+    </div>
+    <div class="actions">
+      <a class="btn primary" href="https://www.shankerinstitute.org/sites/default/files/2023-07/ReadingReform%20ShankerInstitute%20FullReport%20072723.pdf" target="_blank" rel="noopener">Full Report (PDF)</a>
+      <a class="btn ghost" href="#explore">Explore the Maps</a>
+    </div>
+  </div>
+</div>
+
+<section id="summary">
+  <h2>How Are States Responding to the Call for Better Reading Instruction?</h2>
+  <div class="summary-grid">
+    <div class="summary-text">
+      <p>Media coverage, podcasts, and documentaries have amplified calls to change how reading is taught, and the COVID-19 pandemic heightened the urgency. Reading difficulties cut across socioeconomic lines, but they disproportionately affect students living in poverty and students from Black, brown, and Indigenous communities.</p>
+      <p>This report describes how states responded. We analyzed 223 reading-related bills enacted in 45 states and the District of Columbia between 2019 and 2022, coding more than 40 dimensions such as teacher preparation, professional development, curriculum, assessment, student supports, and family engagement. Our goal is a basic yet systematic description of state efforts. Legislative efforts have been criticized widely, but states vary considerably, which makes blanket characterizations unhelpful.</p>
+    </div>
+    <div class="ki-grid" style="grid-template-columns:1fr">
+      <div class="premise"><p>There are <strong>no quick fixes.</strong> Improvement will require time, consistent investment, and a <strong>holistic approach</strong> to reform.</p></div>
+      <div class="premise"><p>A strong reading infrastructure rests on three interdependent pillars: <strong>curriculum, professional development, and leadership.</strong></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="findings">
+  <h2>Key Findings</h2>
+  <div class="findings">
+    <div class="finding"><div class="n">42 · 18 · 6<small>states</small></div>
+      <p>Forty-two states enacted bills calling for programs, materials, and training grounded in evidence. The phrase “science of reading” appears in laws from 18 states, but only six define it.</p></div>
+    <div class="finding"><div class="n">34 vs. 6<small>states</small></div>
+      <p>Most states (34) adopt the National Reading Panel’s five pillars. Oral language and writing appear far less often, and background knowledge is mentioned in laws from only six states.</p></div>
+    <div class="finding"><div class="n">42 · 31<small>states</small></div>
+      <p>These laws reach more schools and students than past federal efforts: 42 states target students beyond 3rd grade, 31 include pre-K, and only 12 aim exclusively at Title I schools.</p></div>
+    <div class="finding"><div class="n">32 · 25 vs. 11<small>states</small></div>
+      <p>Laws focus on teachers’ knowledge: 32 states address professional development in depth and 25 teacher preparation. Only 11 address both curriculum and leadership in depth.</p></div>
+    <div class="finding"><div class="n">35 vs. 15<small>states</small></div>
+      <p>Thirty-five states discuss assessment and screening extensively, but only 15 offer detailed provisions for two or more types of student support. Just eight describe tutoring extensively.</p></div>
+    <div class="finding"><div class="n">38 · 21<small>states</small></div>
+      <p>Family engagement is an important feature: 38 states discuss it, 21 of them extensively. Community initiatives get less attention, with 14 states addressing them in depth.</p></div>
+  </div>
+  <p class="box-note">Following the report, the District of Columbia is counted as a state.</p>
+
+  <div class="carousel" aria-roledescription="carousel" aria-label="Report figures">
+    <div class="car-stage">
+      <button type="button" class="car-btn prev" aria-label="Previous">&#8249;</button>
+      <div class="car-track" id="car-track" tabindex="0">
+      <figure class="slide" role="group" aria-roledescription="slide" aria-label="1 of 5: Figure 1">
+        <button class="fig slide-img" type="button" data-src="figures/figure-1.png" data-label="Figure 1" data-title="The Reading Improvement System" aria-label="View Figure 1 full size">
+          <img src="figures/figure-1.png" alt="Figure 1: The Reading Improvement System" loading="lazy">
+        </button>
+        <figcaption><span class="fl">Figure 1</span><span class="cap-title">The Reading Improvement System</span><a class="dl" href="figures/figure-1.png" download="Reading-Reform-2023-figure-1.png">Download PNG</a></figcaption>
+      </figure>
+      <figure class="slide" role="group" aria-roledescription="slide" aria-label="2 of 5: Figure 2">
+        <button class="fig slide-img" type="button" data-src="figures/figure-2.png" data-label="Figure 2" data-title="Number of State Reading Laws Enacted Between 2019 and 2022" aria-label="View Figure 2 full size">
+          <img src="figures/figure-2.png" alt="Figure 2: Number of State Reading Laws Enacted Between 2019 and 2022" loading="lazy">
+        </button>
+        <figcaption><span class="fl">Figure 2</span><span class="cap-title">Number of State Reading Laws Enacted Between 2019 and 2022</span><a class="dl" href="figures/figure-2.png" download="Reading-Reform-2023-figure-2.png">Download PNG</a></figcaption>
+      </figure>
+      <figure class="slide" role="group" aria-roledescription="slide" aria-label="3 of 5: Figure 3">
+        <button class="fig slide-img" type="button" data-src="figures/figure-3.png" data-label="Figure 3" data-title="Number of Times the Five Pillars, Writing, and Oral Language Appear in Bills Mentioning vs. Not Mentioning Dyslexia (2019–2022)" aria-label="View Figure 3 full size">
+          <img src="figures/figure-3.png" alt="Figure 3: Number of Times the Five Pillars, Writing, and Oral Language Appear in Bills Mentioning vs. Not Mentioning Dyslexia (2019–2022)" loading="lazy">
+        </button>
+        <figcaption><span class="fl">Figure 3</span><span class="cap-title">Number of Times the Five Pillars, Writing, and Oral Language Appear in Bills Mentioning vs. Not Mentioning Dyslexia (2019–2022)</span><a class="dl" href="figures/figure-3.png" download="Reading-Reform-2023-figure-3.png">Download PNG</a></figcaption>
+      </figure>
+      <figure class="slide" role="group" aria-roledescription="slide" aria-label="4 of 5: Figure 4">
+        <button class="fig slide-img" type="button" data-src="figures/figure-4.png" data-label="Figure 4" data-title="Percent of States with Legislation Extensively Discussing Infrastructural Supports (2019–2022)" aria-label="View Figure 4 full size">
+          <img src="figures/figure-4.png" alt="Figure 4: Percent of States with Legislation Extensively Discussing Infrastructural Supports (2019–2022)" loading="lazy">
+        </button>
+        <figcaption><span class="fl">Figure 4</span><span class="cap-title">Percent of States with Legislation Extensively Discussing Infrastructural Supports (2019–2022)</span><a class="dl" href="figures/figure-4.png" download="Reading-Reform-2023-figure-4.png">Download PNG</a></figcaption>
+      </figure>
+      <figure class="slide" role="group" aria-roledescription="slide" aria-label="5 of 5: Figure 5">
+        <button class="fig slide-img" type="button" data-src="figures/figure-5.png" data-label="Figure 5" data-title="Number of States that Enacted Reading Legislation Discussing Family and Community Engagement (2019–2022)" aria-label="View Figure 5 full size">
+          <img src="figures/figure-5.png" alt="Figure 5: Number of States that Enacted Reading Legislation Discussing Family and Community Engagement (2019–2022)" loading="lazy">
+        </button>
+        <figcaption><span class="fl">Figure 5</span><span class="cap-title">Number of States that Enacted Reading Legislation Discussing Family and Community Engagement (2019–2022)</span><a class="dl" href="figures/figure-5.png" download="Reading-Reform-2023-figure-5.png">Download PNG</a></figcaption>
+      </figure>
+      </div>
+      <button type="button" class="car-btn next" aria-label="Next">&#8250;</button>
+    </div>
+    <div class="car-thumbs" style="grid-template-columns:repeat(5,minmax(0,170px))">
+      <button type="button" class="cthumb" data-i="0" aria-label="Go to Figure 1"><img src="figures/figure-1-thumb.png" alt=""><span>Figure 1</span></button><button type="button" class="cthumb" data-i="1" aria-label="Go to Figure 2"><img src="figures/figure-2-thumb.png" alt=""><span>Figure 2</span></button><button type="button" class="cthumb" data-i="2" aria-label="Go to Figure 3"><img src="figures/figure-3-thumb.png" alt=""><span>Figure 3</span></button><button type="button" class="cthumb" data-i="3" aria-label="Go to Figure 4"><img src="figures/figure-4-thumb.png" alt=""><span>Figure 4</span></button><button type="button" class="cthumb" data-i="4" aria-label="Go to Figure 5"><img src="figures/figure-5-thumb.png" alt=""><span>Figure 5</span></button>
+    </div>
+    <p class="fig-credit">To reuse or print a figure, download it and credit: Neuman, Quintero &amp; Reist (2023), <em>Reading Reform Across America: A Survey of State Legislation</em>, Albert Shanker Institute.</p>
+  </div>
+</section>
+
+<section id="explore">
+  <h2>State-by-State Maps</h2>
+  <p>Choose a view, then hover over or select a state to see what its reading laws enacted between 2019 and 2022 address.</p>
+  <div class="ex-tabs" role="tablist" aria-label="Map views">
+    <button type="button" role="tab" class="ex-tab on" data-mode="laws" aria-selected="true">Laws Enacted</button>
+    <button type="button" role="tab" class="ex-tab" data-mode="sci" aria-selected="false">Science &amp; Evidence</button>
+    <button type="button" role="tab" class="ex-tab" data-mode="area" aria-selected="false">By Policy Area</button>
+  </div>
+  <div class="ex-controls" id="ex-controls"></div>
+  <div class="ex-wrap">
+    <div>
+      <div class="tilemap" id="tilemap" aria-label="Map of the 50 states and DC"></div>
+      <div class="ex-legend" id="ex-legend"></div>
+    </div>
+    <aside class="ex-panel" id="ex-panel" aria-live="polite"></aside>
+  </div>
+</section>
+
+<dialog id="lightbox" aria-label="Figure viewer">
+  <div class="lb-head"><div><span class="fl" id="lb-label"></span><span class="lb-title" id="lb-title"></span></div>
+    <div class="lb-actions"><a id="lb-dl" href="#" download>Download PNG</a><a id="lb-open" href="#" target="_blank" rel="noopener">Open image &#8599;</a><button type="button" id="lb-close" aria-label="Close">&times;</button></div></div>
+  <div class="lb-body"><img id="lb-img" alt=""></div>
+</dialog>
+
+<section id="spotlights">
+  <h2>State Spotlights</h2>
+  <p>The report highlights nine states whose legislation stands out in at least one area. About a dozen states (Alabama, Alaska, California, Colorado, Connecticut, Florida, Kentucky, Louisiana, Michigan, Tennessee, and Utah) enacted laws with extensive provisions in ten or more of the areas tracked.</p>
+  <div class="spots"><div class="spot"><div class="st">Arizona</div><div class="ar">Defining reading broadly</div><p>Defines essential reading components to include written and oral expression, and names background knowledge and motivation to read. Curricula, teacher training, and assessments must address all six components.</p><div class="bill">Box 1 · SB 1572</div></div><div class="spot"><div class="st">Kentucky</div><div class="ar">Writing instruction</div><p>Devotes a law entirely to writing as a component of literacy, with annual writing assessments, school writing programs, and state guidance on reading–writing connections.</p><div class="bill">Box 2 · SB 129 · SB 9</div></div><div class="spot"><div class="st">Delaware</div><div class="ar">Aligned curriculum and PD</div><p>Asks districts to choose evidence-based curricula with a sequential, systematic scope and sequence, and to provide professional development aligned with the adopted curriculum.</p><div class="bill">Box 3</div></div><div class="spot"><div class="st">Texas</div><div class="ar">PD across grade levels</div><p>Literacy academies tailored to each grade band, from K–3 foundations to multisyllabic word reading and comprehension in grades 6–8, plus reading strategies for content-area teachers.</p><div class="bill">Box 4</div></div><div class="spot"><div class="st">Utah</div><div class="ar">Capacity-building leadership</div><p>Requires principals, district leaders, and literacy specialists to complete professional learning on the science of reading and to partner with literacy coaches to support teachers.</p><div class="bill">Box 5</div></div><div class="spot"><div class="st">Michigan</div><div class="ar">A suite of student supports</div><p>Creates tutoring, summer programs, before- and after-school programs, MTSS, and parent involvement programs for students who need more support in reading.</p><div class="bill">Box 6</div></div><div class="spot"><div class="st">California</div><div class="ar">Bilingual and multilingual students</div><p>Builds bilingual and biliteracy capacity with literacy coaches, bilingual reading specialists, home-visiting promotoras, family literacy plans, and diverse classroom libraries.</p><div class="bill">Box 7 · AB 130 · AB 320 · AB 181</div></div><div class="spot"><div class="st">Alaska</div><div class="ar">A voice for parents</div><p>Gives parents of K–3 students information on literacy and reading interventions, a role in creating their child’s improvement plan, and a statewide parents-as-teachers program.</p><div class="bill">Box 8 · HB 114</div></div><div class="spot"><div class="st">Colorado</div><div class="ar">Community engagement</div><p>Funds Dolly Parton’s Imagination Library with community partners, so children receive a book every month from birth to age 5, with a state librarian coordinating access in rural areas.</p><div class="bill">Box 9</div></div></div>
+</section>
+
+<section id="recommendations">
+  <h2>Recommendations for States</h2>
+  <p>States are pivoting toward the science of reading, and much of this legislation deserves credit: it provides a road map while leaving implementation largely to districts. But laws lean heavily on raising teachers’ knowledge and give far less attention to curriculum, leadership, and the coherence that lets teachers act on that knowledge. Without it, teachers will be in the hot seat, made to feel solely responsible for the whole improvement process.</p>
+  <div class="areas">
+    <div class="area-tabs" role="tablist" aria-label="Recommendation areas"><button type="button" role="tab" class="area-tab on" id="atab0" aria-controls="apanel0" aria-selected="true">Defining Reading</button><button type="button" role="tab" class="area-tab" id="atab1" aria-controls="apanel1" aria-selected="false">Science-Based Policy</button><button type="button" role="tab" class="area-tab" id="atab2" aria-controls="apanel2" aria-selected="false">Teacher Supports</button><button type="button" role="tab" class="area-tab" id="atab3" aria-controls="apanel3" aria-selected="false">Student Supports</button><button type="button" role="tab" class="area-tab" id="atab4" aria-controls="apanel4" aria-selected="false">Beyond the Classroom</button></div>
+    <div class="area-panel" id="apanel0" role="tabpanel" aria-labelledby="atab0">
+      <h3>Defining Reading</h3>
+      <p class="area-lead">Effective literacy policy requires agreement on the knowledge, skills, and dispositions needed to learn to read and become a confident reader.</p>
+      <div class="area-cols">
+        <div class="area-col do"><h4>What most states are getting right</h4><ul><li>Grounding reading policy in the <b>five pillars</b> identified by the National Reading Panel: phonemic awareness, phonics, vocabulary, fluency, and comprehension. These pillars should be <b>a starting point</b>.</li></ul></div>
+        <div class="area-col more"><h4>What else states may consider</h4><ul><li><b>Oral language and writing</b> take a back seat in the legislation but are as essential as the other five. Lawmakers should give them the same degree of attention.<br><span class="model">Model state: Kentucky</span></li><li><b>Background knowledge</b> receives very limited attention in the law. Legislators can recognize its importance and give it a prominent role in reading instruction.<br><span class="model">Resource: Knowledge Matters Campaign</span></li><li>More states could adopt <b>a holistic view of reading</b>, including socio-affective aspects such as motivation, engagement, and preferences.<br><span class="model">Model state: Arizona</span></li></ul></div>
+      </div>
+    </div>
+    <div class="area-panel" id="apanel1" role="tabpanel" aria-labelledby="atab1" hidden>
+      <h3>Science-Based Policy</h3>
+      <p class="area-lead">Adhering to scientific findings is essential, but science is dynamic and carries varying degrees of certainty. Legislators can approach reading science with educated skepticism, distinguishing established from emerging evidence.</p>
+      <div class="area-cols">
+        <div class="area-col do"><h4>What most states are getting right</h4><ul><li><b>Prioritizing science and research evidence</b> in reading legislation, and letting the best evidence guide decisions about curricula and programs.</li></ul></div>
+        <div class="area-col more"><h4>What else states may consider</h4><ul><li>Legislators can become <b>knowledgeable about reading science</b> and understand common misconceptions.<br><span class="model">Resource: American Educator</span></li><li>Beyond reading science, <b>education science more broadly</b> can guide reading policy: prioritizing evidence-based interventions such as tutoring and phasing out policies with mixed evidence, such as grade retention.<br><span class="model">Model state: Michigan</span></li></ul></div>
+      </div>
+    </div>
+    <div class="area-panel" id="apanel2" role="tabpanel" aria-labelledby="atab2" hidden>
+      <h3>Teacher Supports</h3>
+      <p class="area-lead">Supporting teachers involves more than investing in their development. Teachers need instructional materials that support their practice and school leaders who create the conditions for change.</p>
+      <div class="area-cols">
+        <div class="area-col do"><h4>What most states are getting right</h4><ul><li><b>Allowing flexibility in implementation</b> but pairing it with support, such as professional development or curriculum lists, so districts can select high-quality programs and materials more efficiently.</li><li><b>Supporting current teachers</b> with professional development grounded in reading science.</li><li><b>Building an effective workforce</b> by prioritizing teacher education rooted in evidence-based reading instruction.</li></ul></div>
+        <div class="area-col more"><h4>What else states may consider</h4><ul><li>A high-quality curriculum gives teachers a clear framework and <b>coherence across grades and schools</b>. Legislators can promote the selection and periodic review of evidence-based materials, and should not remove resources, even flawed ones, without first providing effective alternatives.<br><span class="model">Model state: Delaware</span></li><li>Without school leaders, teachers may struggle to implement reforms. Policies can <b>educate and empower administrators</b> in the science of reading, so professional learning is sustainable, compensated, and paired with chances to apply it.<br><span class="model">Model state: Utah</span></li></ul></div>
+      </div>
+    </div>
+    <div class="area-panel" id="apanel3" role="tabpanel" aria-labelledby="atab3" hidden>
+      <h3>Student Supports</h3>
+      <p class="area-lead">Identifying the needs of a range of student populations is just the start; states must also provide support for all students.</p>
+      <div class="area-cols">
+        <div class="area-col do"><h4>What most states are getting right</h4><ul><li>Keeping a <b>broad scope</b> that reaches all students, from preschool to beyond 3rd grade, and all school types, including charter and non-Title I schools.</li><li>Keeping a strong focus on <b>progress monitoring</b> through valid and reliable assessments.</li><li>Maintaining support and resources for <b>students with dyslexia</b>.</li></ul></div>
+        <div class="area-col more"><h4>What else states may consider</h4><ul><li>Supporting <b>inclusive, explicit, and systematic</b> reading instruction that values students’ diverse backgrounds, languages, and knowledge.<br><span class="model">Resource: Reading Rockets</span></li><li>Addressing literacy needs comprehensively with <b>a suite of interventions</b> rather than isolated initiatives.<br><span class="model">Model state: Michigan</span></li><li>Striving for <b>equitable support</b> for all students, including students experiencing poverty, English learners, and students with dyslexia, with language that deliberately targets the needs of Black, brown, and Indigenous students.<br><span class="model">Model state: California</span></li></ul></div>
+      </div>
+    </div>
+    <div class="area-panel" id="apanel4" role="tabpanel" aria-labelledby="atab4" hidden>
+      <h3>Beyond the Classroom</h3>
+      <p class="area-lead">Reading outcomes depend on schools and families working together and drawing on community assets and supports.</p>
+      <div class="area-cols">
+        <div class="area-col do"><h4>What most states are getting right</h4><ul><li>Continuing to prioritize legislation that supports <b>authentic school–home–community collaboration</b> to improve children’s reading.</li></ul></div>
+        <div class="area-col more"><h4>What else states may consider</h4><ul><li>States that inform parents about reading performance can look to states building <b>genuine school–family partnerships</b> around literacy.<br><span class="model">Model state: Alaska</span></li><li>Many more states could leverage <b>libraries and other community assets</b> to promote students’ reading development.<br><span class="model">Model state: Colorado</span></li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="next">
+  <h2>Final Recommendations</h2>
+  <ol class="steps">
+    <li><span><strong>Address the whole system.</strong>A strong foundation for reading improvement requires a comprehensive array of supports for both teachers and students. States can make sure their laws address all of these aspects.</span></li>
+    <li><span><strong>Prioritize alignment and coherence.</strong>System alignment and coherence is arguably the most vital objective moving forward: curriculum, professional development, teacher preparation, and leadership pulling in the same direction.</span></li>
+    <li><span><strong>Give parents and teachers a voice.</strong>Literacy committees, surveys, or interviews can bring parents and teachers into policy decisions. They support everyday learning and bring these reforms to life.</span></li>
+    <li><span><strong>Favor collaboration over rigidity.</strong>Excessive prescriptiveness, such as outright bans on practices, hinders collaboration and can prove impractical. The emphasis should be on adaptability, respect, and positive work with educators and families.</span></li>
+  </ol>
+</section>
+
+<section id="definitions">
+  <h2>How Laws Define the “Science of Reading”</h2>
+  <p>Only six states, including DC, define the science of reading in statute. Some definitions describe the relationship between cognitive science and outcomes; others list specific skills, usually the five pillars, sometimes with oral language and spelling. Writing rarely appears. Two states also say what is not the science of reading: Arkansas prohibits the “three-cueing system,” and Louisiana bans its use as a primary strategy for reading instruction.</p>
+  <div class="defs-wrap"><table class="defs">
+    <thead><tr><th>Bill</th><th>Definition</th></tr></thead>
+    <tbody>
+      <tr><td>AR SB 153 (2019)</td><td>“Science of reading” means the study of the relationship between cognitive science and educational outcomes.</td></tr>
+      <tr><td>DC Act 23-548 (2020)</td><td>“Science-based reading program” means a reading curriculum based on the science of reading, that includes explicit and systematic instruction in phonemic awareness, phonics, fluency, vocabulary and comprehension strategies.</td></tr>
+      <tr><td>DE SB 133 (2021)</td><td>Advances in understanding how children learn to read has produced a body of research by linguists, psychologists, and cognitive scientists known as the “science of reading” which reflects a conclusion that effective beginning reading instruction has 6 essential components of reading literacy: phonemic awareness, phonics, reading fluency, vocabulary, text comprehension, and oral language.</td></tr>
+      <tr><td>NC SB 387 (2021)</td><td>“Science of Reading” means evidence-based reading instruction practices that address the acquisition of language, phonological and phonemic awareness, phonics and spelling, fluency, vocabulary, oral language, and comprehension that can be differentiated to meet the needs of individual students.</td></tr>
+      <tr><td>RI HB 7164 (2022)</td><td>The term “scientific reading instruction” means instruction that is instructional centered, empirically based, and further based on the study of the relationship between cognitive science and educational outcomes.</td></tr>
+      <tr><td>VA HB 1865 (2021)</td><td>“Science of reading” means the study of the relationship between cognitive science and educational outcomes.</td></tr>
+      <tr><td>VA HB 319 (2022)</td><td>“Science-based reading research” means research that (i) applies rigorous, systematic, and objective observational or experimental procedures to obtain knowledge relevant to reading development, reading instruction, and reading and writing difficulties and (ii) explains how proficient reading and writing develop, why some children have difficulties developing key literacy skills, and how schools can best assess and instruct early literacy, including the use of evidence-based literacy instruction practices to promote reading and writing achievement.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="about">
+  <h2>About the Study</h2>
+  <p>Using Quorum, a legislative tracking service, we retrieved several hundred bills with terms such as reading, literacy, science of reading, curriculum, and dyslexia, removed unrelated bills such as financial literacy, and cross-checked the list against the National Conference of State Legislatures. Of the 223 bills, 120 are general education bills, 81 reading-specific, and 45 budget bills (some fall in two categories). Coding distinguishes bills that merely mention a topic from those that discuss it extensively. Three trained coders reached an average Cohen’s kappa of 0.75. Five states (Hawaii, New Hampshire, New Jersey, New York, and West Virginia) enacted no reading legislation in the period.</p>
+  <ul class="lims">
+    <li><b>A snapshot.</b> The analysis covers laws enacted from 2019 through December 2022; earlier and later laws are excluded.</li>
+    <li><b>Frequency-based coding.</b> This first round relies on counts and on the presence and depth of topics; later topical briefs examine content in more detail.</li>
+    <li><b>Statute only.</b> Funding provisions, supplementary guidance, and how educators experience these policies are not examined.</li>
+  </ul>
+</section>
+
+<section id="related">
+  <h2>Related Report</h2>
+  <div class="tools" style="grid-template-columns:minmax(0,1fr)">
+    <a class="tool" href="../">
+      <span class="tag">Albert Shanker Institute · 2026</span>
+      <h3>The Urgency and Opportunity of Effective Beginning and Early Literacy Instruction for All</h3>
+      <p>Our 2026 follow-up on multilingual learners in state literacy law, 2019–2025: how broadly more than 540 state reading laws address multilingual learners, and what the next generation of literacy laws could do.</p>
+    </a>
+  </div>
+</section>
+
+<section id="cite">
+  <div class="skick">Suggested citation</div>
+  <p class="cite">Neuman, S. B., Quintero, E., &amp; Reist, K. (2023). <em>Reading reform across America: A survey of state legislation</em>. Albert Shanker Institute.</p>
+  <div class="share" data-url="https://asi-literacy-policy.github.io/ml-legislation/reading-reform-2023/"><button type="button" class="share-b share-copy">Copy link</button><a class="share-b" href="mailto:?subject=Reading%20Reform%20Across%20America&amp;body=Reading%20Reform%20Across%20America%3A%20A%20Survey%20of%20State%20Legislation%0Ahttps%3A//asi-literacy-policy.github.io/ml-legislation/reading-reform-2023/">Email</a><button type="button" class="share-b share-print">Print</button><span class="share-msg" role="status"></span></div>
+</section>
+
+<div class="endmark">
+  <a href="https://www.shankerinstitute.org/issues/literacy/rraa" target="_blank" rel="noopener"><img src="asi-logo.png" alt="Albert Shanker Institute"></a>
+  <p>Reading Reform Across America · State reading legislation, 2019–2022.<br>
+  Source: Authors’ analysis, Albert Shanker Institute. Copyright © 2023 Albert Shanker Institute.</p>
+</div>
+<script>
+(function(){
+  var d=document.getElementById('lightbox'); if(!d||!d.showModal) return;
+  var img=document.getElementById('lb-img'), lab=document.getElementById('lb-label'), ti=document.getElementById('lb-title'), op=document.getElementById('lb-open');
+  document.querySelectorAll('.fig').forEach(function(b){
+    b.addEventListener('click',function(){
+      img.src=b.dataset.src; img.alt=b.dataset.label+': '+b.dataset.title;
+      lab.textContent=b.dataset.label; ti.textContent=b.dataset.title; op.href=b.dataset.src;var dl=document.getElementById('lb-dl');dl.href=b.dataset.src;dl.setAttribute('download','Reading-Reform-2023-'+b.dataset.label.toLowerCase().replace(' ','-')+'.png'); d.showModal();
+    });
+  });
+  document.getElementById('lb-close').addEventListener('click',function(){d.close();});
+  d.addEventListener('click',function(e){ if(e.target===d) d.close(); });
+})();
+</script>
+<script>
+(function(){
+  var tr=document.getElementById('car-track'); if(!tr) return;
+  var slides=tr.querySelectorAll('.slide'), th=document.querySelectorAll('.cthumb'),
+      prev=document.querySelector('.car-btn.prev'), next=document.querySelector('.car-btn.next'), cur=0;
+  function go(i){ i=Math.max(0,Math.min(slides.length-1,i)); tr.scrollTo({left:i*tr.clientWidth}); }
+  function mark(){ cur=Math.round(tr.scrollLeft/tr.clientWidth);
+    th.forEach(function(b,i){b.classList.toggle('on',i===cur); b.setAttribute('aria-current',i===cur?'true':'false');});
+    prev.disabled=cur===0; next.disabled=cur===slides.length-1; }
+  prev.addEventListener('click',function(){go(cur-1);}); next.addEventListener('click',function(){go(cur+1);});
+  th.forEach(function(b){b.addEventListener('click',function(){go(+b.dataset.i);});});
+  tr.addEventListener('scroll',function(){clearTimeout(tr._t); tr._t=setTimeout(mark,60);});
+  tr.addEventListener('keydown',function(e){ if(e.key==='ArrowRight'){e.preventDefault();go(cur+1);} if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1);} });
+  window.addEventListener('resize',function(){go(cur);});
+  mark();
+})();
+</script>
+<script>
+(function(){
+var S=[{"a":"AL","n":"Alabama","r":6,"c":6,"b":7,"ev":5,"sor":3,"v":[2,2,2,2,2,2,1,2,1,1,2,1,2,1,2,1]},{"a":"AK","n":"Alaska","r":0,"c":0,"b":1,"ev":1,"sor":0,"v":[1,2,2,1,2,2,1,1,1,1,2,2,2,1,2,2]},{"a":"AZ","n":"Arizona","r":5,"c":1,"b":8,"ev":6,"sor":3,"v":[2,2,2,1,2,0,1,1,1,1,2,2,1,1,1,0]},{"a":"AR","n":"Arkansas","r":5,"c":4,"b":10,"ev":5,"sor":6,"v":[2,2,2,0,2,0,0,1,1,2,2,0,0,1,1,0]},{"a":"CA","n":"California","r":4,"c":0,"b":9,"ev":7,"sor":0,"v":[2,2,2,2,2,0,2,2,2,1,2,2,2,0,2,2]},{"a":"CO","n":"Colorado","r":4,"c":2,"b":9,"ev":5,"sor":5,"v":[2,2,2,2,2,2,2,1,0,1,2,1,2,0,2,2]},{"a":"CT","n":"Connecticut","r":3,"c":9,"b":6,"ev":5,"sor":2,"v":[2,2,2,2,2,2,2,2,1,0,2,2,2,1,1,1]},{"a":"DE","n":"Delaware","r":4,"c":9,"b":5,"ev":5,"sor":3,"v":[2,2,2,1,2,0,1,1,1,0,1,2,1,1,0,0]},{"a":"DC","n":"District of Columbia","r":5,"c":8,"b":2,"ev":2,"sor":1,"v":[1,2,1,1,2,0,1,0,0,0,2,1,1,1,0,1]},{"a":"FL","n":"Florida","r":7,"c":8,"b":7,"ev":7,"sor":1,"v":[2,2,2,2,2,2,2,2,2,2,2,2,2,1,2,2]},{"a":"GA","n":"Georgia","r":6,"c":7,"b":3,"ev":1,"sor":0,"v":[2,2,1,0,2,1,2,0,0,0,2,1,0,1,1,0]},{"a":"HI","n":"Hawaii","r":7,"c":0,"b":null,"ev":null,"sor":null,"v":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},{"a":"ID","n":"Idaho","r":2,"c":1,"b":6,"ev":5,"sor":0,"v":[2,2,1,1,2,2,2,0,0,0,2,1,0,1,2,0]},{"a":"IL","n":"Illinois","r":2,"c":5,"b":5,"ev":2,"sor":0,"v":[2,1,0,0,1,0,0,0,0,1,2,1,2,0,2,0]},{"a":"IN","n":"Indiana","r":3,"c":5,"b":6,"ev":3,"sor":0,"v":[1,1,0,0,1,0,0,0,0,0,1,2,1,0,0,0]},{"a":"IA","n":"Iowa","r":3,"c":4,"b":4,"ev":2,"sor":0,"v":[2,2,1,0,2,0,0,0,0,0,2,1,2,0,0,1]},{"a":"KS","n":"Kansas","r":5,"c":3,"b":3,"ev":3,"sor":2,"v":[0,1,1,0,2,0,1,1,1,1,2,1,2,1,2,0]},{"a":"KY","n":"Kentucky","r":4,"c":5,"b":6,"ev":6,"sor":0,"v":[2,2,2,2,2,2,2,1,1,0,1,1,2,1,2,2]},{"a":"LA","n":"Louisiana","r":6,"c":4,"b":10,"ev":6,"sor":1,"v":[2,2,1,2,2,2,0,2,2,1,2,0,1,1,2,0]},{"a":"ME","n":"Maine","r":0,"c":10,"b":2,"ev":1,"sor":0,"v":[1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0]},{"a":"MD","n":"Maryland","r":4,"c":8,"b":4,"ev":2,"sor":0,"v":[1,2,1,1,2,0,0,0,0,1,1,0,1,1,1,2]},{"a":"MA","n":"Massachusetts","r":2,"c":10,"b":1,"ev":1,"sor":0,"v":[0,0,1,0,2,0,0,1,1,1,0,1,2,0,2,2]},{"a":"MI","n":"Michigan","r":2,"c":7,"b":6,"ev":5,"sor":0,"v":[1,2,2,2,2,2,2,2,2,2,2,1,2,1,2,2]},{"a":"MN","n":"Minnesota","r":2,"c":4,"b":2,"ev":2,"sor":0,"v":[2,1,1,0,2,0,0,0,0,0,2,1,2,0,1,2]},{"a":"MS","n":"Mississippi","r":6,"c":5,"b":6,"ev":6,"sor":0,"v":[1,2,0,0,1,0,1,0,0,0,2,0,1,0,1,0]},{"a":"MO","n":"Missouri","r":4,"c":4,"b":4,"ev":2,"sor":0,"v":[2,2,2,1,2,2,1,2,1,0,2,0,0,1,2,1]},{"a":"MT","n":"Montana","r":2,"c":2,"b":1,"ev":0,"sor":0,"v":[1,1,0,0,2,0,0,0,0,0,2,0,0,0,1,0]},{"a":"NE","n":"Nebraska","r":4,"c":3,"b":1,"ev":1,"sor":0,"v":[0,0,0,1,2,2,0,2,1,1,0,1,2,1,2,0]},{"a":"NV","n":"Nevada","r":3,"c":1,"b":4,"ev":2,"sor":0,"v":[0,1,1,1,2,2,1,1,1,1,1,2,1,1,2,1]},{"a":"NH","n":"New Hampshire","r":1,"c":10,"b":null,"ev":null,"sor":null,"v":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},{"a":"NJ","n":"New Jersey","r":3,"c":8,"b":null,"ev":null,"sor":null,"v":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},{"a":"NM","n":"New Mexico","r":5,"c":2,"b":4,"ev":2,"sor":1,"v":[1,2,1,2,2,0,2,0,1,1,2,1,2,1,2,1]},{"a":"NY","n":"New York","r":2,"c":8,"b":null,"ev":null,"sor":null,"v":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},{"a":"NC","n":"North Carolina","r":5,"c":6,"b":6,"ev":2,"sor":3,"v":[2,2,2,2,2,2,1,2,1,1,0,1,0,1,1,1]},{"a":"ND","n":"North Dakota","r":2,"c":3,"b":3,"ev":1,"sor":0,"v":[2,2,2,2,2,0,0,0,0,0,2,0,0,0,1,0]},{"a":"OH","n":"Ohio","r":3,"c":6,"b":6,"ev":3,"sor":0,"v":[1,2,1,1,2,2,2,1,1,2,2,2,1,1,2,2]},{"a":"OK","n":"Oklahoma","r":6,"c":3,"b":8,"ev":5,"sor":3,"v":[2,2,1,1,2,1,1,1,1,2,2,1,1,1,2,0]},{"a":"OR","n":"Oregon","r":3,"c":0,"b":1,"ev":0,"sor":0,"v":[0,0,0,0,1,0,0,1,0,0,0,1,2,0,1,1]},{"a":"PA","n":"Pennsylvania","r":3,"c":7,"b":2,"ev":1,"sor":0,"v":[2,2,1,0,1,0,0,0,0,0,2,1,0,0,1,1]},{"a":"RI","n":"Rhode Island","r":2,"c":9,"b":3,"ev":3,"sor":1,"v":[2,2,0,2,1,0,0,0,0,0,2,0,0,1,2,0]},{"a":"SC","n":"South Carolina","r":5,"c":7,"b":1,"ev":1,"sor":1,"v":[1,1,1,0,2,0,0,2,1,1,0,1,0,1,1,2]},{"a":"SD","n":"South Dakota","r":3,"c":3,"b":1,"ev":0,"sor":0,"v":[0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0]},{"a":"TN","n":"Tennessee","r":5,"c":5,"b":4,"ev":1,"sor":0,"v":[2,2,2,2,2,0,2,2,2,2,2,1,0,1,2,2]},{"a":"TX","n":"Texas","r":7,"c":3,"b":7,"ev":5,"sor":1,"v":[1,2,1,2,2,1,1,1,1,1,2,2,0,1,1,0]},{"a":"UT","n":"Utah","r":4,"c":1,"b":15,"ev":10,"sor":2,"v":[2,2,2,2,2,1,2,1,1,2,2,1,1,1,2,2]},{"a":"VT","n":"Vermont","r":1,"c":9,"b":1,"ev":1,"sor":0,"v":[1,2,0,2,1,0,1,1,1,0,1,0,0,0,0,1]},{"a":"VA","n":"Virginia","r":4,"c":7,"b":17,"ev":9,"sor":1,"v":[2,2,1,2,2,2,1,2,1,1,2,1,1,1,1,1]},{"a":"WA","n":"Washington","r":2,"c":0,"b":2,"ev":2,"sor":0,"v":[0,1,1,1,1,0,0,1,1,2,1,1,2,0,1,2]},{"a":"WV","n":"West Virginia","r":4,"c":6,"b":null,"ev":null,"sor":null,"v":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},{"a":"WI","n":"Wisconsin","r":2,"c":6,"b":2,"ev":0,"sor":0,"v":[2,0,0,1,1,0,0,0,0,0,2,0,0,0,1,0]},{"a":"WY","n":"Wyoming","r":3,"c":2,"b":2,"ev":2,"sor":0,"v":[0,2,1,0,2,2,1,0,0,1,2,0,0,1,0,0]}];
+var AR=[["prep", "Teacher Preparation", "t"], ["pd", "Professional Development", "t"], ["curr", "Curriculum", "t"], ["lead", "Principal Leadership", "t"], ["assess", "Assessment", "s"], ["plan", "Reading Plan", "s"], ["mtss", "MTSS", "s"], ["summer", "Summer School", "s"], ["after", "After School", "s"], ["tutor", "Tutoring", "s"], ["dys", "Students with Dyslexia", "p"], ["el", "English Learners", "p"], ["crt", "Culturally Relevant", "p"], ["notif", "Parent Notification", "f"], ["family", "Family Engagement", "f"], ["community", "Community Engagement", "f"]];
+var GRP={t:'Teacher supports',s:'Student supports',p:'Student groups',f:'Beyond the classroom'};
+var BINS=[[0,0,'0','#C9CCD1','#5F6670'],[1,2,'1–2','#8FD3EC','#163447'],[3,4,'3–4','#1F93BF','#fff'],[5,6,'5–6','#F2A36A','#3A1A04'],[7,9,'7–9','#D8702C','#fff'],[10,17,'10–17','#263572','#fff']];
+var LV=[['Not discussed','#E4E2DD','#8A8F96'],['Mentioned','#8FD3EC','#163447'],['Discussed extensively','#263572','#fff']];
+var NONE=['No reading law, 2019–2022','#F4F4F2','#A3A8AE'];
+var map=document.getElementById('tilemap'),leg=document.getElementById('ex-legend'),pan=document.getElementById('ex-panel'),ctl=document.getElementById('ex-controls');
+if(!map)return;
+var mode='laws',ai=0,sel=null,tiles={};
+S.forEach(function(s){var b=document.createElement('button');b.type='button';b.className='tile';b.textContent=s.a;
+  b.style.left=((s.c+(s.r%2?0.5:0)+0.03)/11.5*100)+'%';b.style.top=(s.r*0.75*1.1547/7.217*100)+'%';b.setAttribute('aria-label',s.n);
+  b.addEventListener('mouseenter',function(){show(s)});b.addEventListener('focus',function(){show(s)});
+  b.addEventListener('click',function(){sel=(sel===s)?null:s;paint();show(sel)});map.appendChild(b);tiles[s.a]=b;});
+map.addEventListener('mouseleave',function(){show(sel)});
+function bin(n){for(var i=0;i<BINS.length;i++)if(n>=BINS[i][0]&&n<=BINS[i][1])return BINS[i];}
+function sci(s){if(!s.b)return 0;if(s.sor>0)return 3;if(s.ev>0)return 2;return 1}
+var SCI=[NONE,['Neither science nor evidence','#F2A36A','#3A1A04'],['Evidence, not “science of reading”','#8FD3EC','#163447'],['Uses “science of reading”','#263572','#fff']];
+function colorFor(s){
+  if(mode==='laws'){var b=bin(s.b||0);return [b[3],b[4]];}
+  if(mode==='sci'){var c=SCI[sci(s)];return [c[1],c[2]];}
+  if(!s.b)return [NONE[1],NONE[2]];var l=LV[s.v[ai]];return [l[1],l[2]];}
+function paint(){S.forEach(function(s){var c=colorFor(s),t=tiles[s.a];t.style.background=c[0];t.style.color=c[1];t.classList.toggle('sel',sel===s)});legend();}
+function cnt(f){return S.filter(f).length}
+function legend(){var h='';
+  if(mode==='laws'){BINS.forEach(function(b){h+='<span><i style="background:'+b[3]+'"></i>'+b[2]+' laws <b>'+cnt(function(s){var n=s.b||0;return n>=b[0]&&n<=b[1]})+'</b></span>'});}
+  else if(mode==='sci'){[3,2,1,0].forEach(function(k){h+='<span><i style="background:'+SCI[k][1]+'"></i>'+SCI[k][0]+' <b>'+cnt(function(s){return sci(s)===k})+'</b></span>'});}
+  else{[2,1,0].forEach(function(k){var lab=(AR[ai][0]==='notif'&&k===1)?'Present':LV[k][0];if(AR[ai][0]==='notif'&&k===2)return;h+='<span><i style="background:'+LV[k][1]+'"></i>'+lab+' <b>'+cnt(function(s){return s.b&&s.v[ai]===k})+'</b></span>'});h+='<span><i style="background:'+NONE[1]+';border:1px solid #D5DAE1"></i>'+NONE[0]+' <b>5</b></span>';}
+  leg.innerHTML=h;}
+function names(f){return S.filter(f).map(function(s){return s.n}).join(' · ')||'None'}
+function overview(){
+  if(mode==='laws')return '<h3>Laws Enacted, 2019–2022</h3><div class="sum">223</div><p class="sumlab">reading bills in 45 states and DC</p><div class="sub">Most laws</div><div class="names">'+S.filter(function(s){return s.b>=10}).sort(function(a,b){return b.b-a.b}).map(function(s){return s.n+' ('+s.b+')'}).join(' · ')+'</div><div class="sub">No reading law in the period</div><div class="names">'+names(function(s){return !s.b})+'</div><p class="hint">Hover over or select a state for its profile.</p>';
+  if(mode==='sci')return '<h3>Science &amp; Evidence</h3><div class="sum">42</div><p class="sumlab">states call for programs, materials, or training grounded in evidence or scientific research</p><div class="sub">Use the phrase “science of reading” (18)</div><div class="names">'+names(function(s){return sci(s)===3})+'</div><div class="sub">No reference to science or evidence</div><div class="names">'+names(function(s){return sci(s)===1})+'</div>';
+  var a=AR[ai],ex=S.filter(function(s){return s.b&&s.v[ai]===2}),me=S.filter(function(s){return s.b&&s.v[ai]===1});
+  var h='<h3>'+a[1]+'</h3><p class="cl" style="color:#A24E14">'+GRP[a[2]]+'</p>';
+  if(a[0]==='notif')return h+'<div class="sum">'+me.length+'</div><p class="sumlab">states with laws that include parent notification</p><div class="names">'+me.map(function(s){return s.n}).join(' · ')+'</div>';
+  return h+'<div class="sum">'+(ex.length+me.length)+'</div><p class="sumlab">states address it; '+ex.length+' extensively</p><div class="sub">Discussed extensively</div><div class="names">'+(ex.map(function(s){return s.n}).join(' · ')||'None')+'</div>';}
+function show(s){
+  if(!s){pan.innerHTML=overview();return}
+  var h='<h3>'+s.n+'</h3>';
+  if(!s.b){pan.innerHTML=h+'<p class="sumlab">No reading legislation enacted between 2019 and 2022.</p>';return}
+  h+='<p class="cl" style="color:#A24E14">'+(sci(s)===3?'Uses “science of reading”':(sci(s)===2?'References evidence':'No reference to science or evidence'))+'</p>';
+  h+='<div class="sum">'+s.b+'</div><p class="sumlab">reading law'+(s.b>1?'s':'')+' enacted, 2019–2022 · '+s.v.filter(function(v){return v===2}).length+' of 16 areas discussed extensively</p>';
+  var g=null;AR.forEach(function(a,i){if(a[2]!==g){if(g)h+='</ul>';g=a[2];h+='<div class="sub">'+GRP[g]+'</div><ul>';}
+    var v=s.v[i];h+='<li class="'+(v?'y ':'')+'"><span class="dot" style="'+(v===2?'background:#263572;border-color:#263572':(v===1?'background:#8FD3EC;border-color:#8FD3EC':''))+'"></span>'+a[1]+(v===1&&a[0]!=='notif'?' <span style="font-weight:400;color:#6B7280">(mentioned)</span>':'')+'</li>'});
+  pan.innerHTML=h+'</ul><p class="hint">Dark: discussed extensively · Light: mentioned</p>';}
+function controls(){var h='';
+  if(mode==='area'){var g=null;AR.forEach(function(a,i){if(a[2]!==g){if(g)h+='</div>';g=a[2];h+='<div class="drow"><span class="grp" style="min-width:150px">'+GRP[g]+'</span>';}
+    h+='<button type="button" class="dchip'+(i===ai?' on':'')+'" data-i="'+i+'" aria-pressed="'+(i===ai)+'">'+a[1]+'</button>'});h+='</div>';}
+  ctl.innerHTML=h;
+  ctl.querySelectorAll('.dchip').forEach(function(b){b.addEventListener('click',function(){ai=+b.dataset.i;sel=null;controls();paint();show(null)})});}
+document.querySelectorAll('.ex-tab').forEach(function(b){b.addEventListener('click',function(){mode=b.dataset.mode;sel=null;
+  document.querySelectorAll('.ex-tab').forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b)});controls();paint();show(null)})});
+controls();paint();show(null);
+})();
+</script>
+<script>
+(function(){var tabs=document.querySelectorAll('.area-tab');if(!tabs.length)return;
+function sel(i){tabs.forEach(function(b,k){var on=k===i;b.classList.toggle('on',on);b.setAttribute('aria-selected',on);document.getElementById('apanel'+k).hidden=!on;});}
+tabs.forEach(function(b,k){b.addEventListener('click',function(){sel(k)});b.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();var n=(k+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length;sel(n);tabs[n].focus();}});});})();
+</script>
+<script>
+document.querySelectorAll('.share').forEach(function(s){
+  var url=s.dataset.url,msg=s.querySelector('.share-msg');
+  s.querySelector('.share-print').addEventListener('click',function(){window.print()});
+  s.querySelector('.share-copy').addEventListener('click',function(){
+    function ok(){msg.textContent='Link copied';setTimeout(function(){msg.textContent=''},2500)}
+    if(navigator.clipboard){navigator.clipboard.writeText(url).then(ok,function(){prompt('Copy this link:',url)})}else{prompt('Copy this link:',url)}
+  });
+});
+</script>
+</body>
+</html>
