@@ -365,6 +365,36 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
 .secnote{font-size:13px;color:var(--muted);margin-top:.7rem}
 @media(max-width:900px){.scope{grid-template-columns:1fr}}
 @media(max-width:700px){.mrow{grid-template-columns:1fr 70px}.mt{grid-column:1/-1;order:3}}
+
+.cmp-controls{display:flex;flex-wrap:wrap;gap:16px 20px;align-items:flex-end;margin-top:1.2rem}
+.pk{position:relative;min-width:260px}
+.pk-l{display:block;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.pk-b{width:100%;text-align:left;font:15px 'Source Sans 3',sans-serif;padding:8px 34px 8px 12px;border:1px solid var(--gray-border);border-radius:3px;background:var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23263572' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center;color:var(--ink);cursor:pointer}
+.pk-b:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.pk-p{position:absolute;z-index:20;top:100%;left:0;margin-top:4px;width:min(380px,92vw);max-height:420px;display:flex;flex-direction:column;background:var(--white);border:1px solid var(--gray-border);border-radius:3px;box-shadow:0 10px 30px rgba(20,30,60,.18)}
+.pk-p[hidden]{display:none}
+.pk-p input[type=search]{margin:10px;padding:7px 10px;border:1px solid var(--gray-border);border-radius:3px;font:14px 'Source Sans 3',sans-serif}
+.pk-a{display:flex;gap:10px;padding:0 12px 6px}
+.pk-a button{font:600 13px 'Source Sans 3',sans-serif;border:none;background:none;color:var(--blue-deep);text-decoration:underline;cursor:pointer;padding:0}
+.pk-list{overflow:auto;padding:0 6px 10px}
+.pk-g{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--bronze);padding:10px 6px 4px}
+.pk-i{display:flex;align-items:center;gap:8px;padding:4px 6px;font-size:14.5px;color:var(--ink);cursor:pointer;border-radius:3px}
+.pk-i:hover{background:var(--gray-light)}
+.pk-r{font-size:11px;color:var(--muted);margin-left:auto}
+.cmp-dl{font:600 13px 'Source Sans 3',sans-serif;padding:9px 14px;border:1px solid var(--gray-border);border-radius:3px;background:var(--white);color:var(--blue-deep);cursor:pointer}
+.cmp-key{display:flex;gap:18px;margin-top:14px;font-size:13px;color:var(--gray-text)}
+.cmp-wrap{margin-top:12px;overflow-x:auto}
+table.cmp{border-collapse:collapse;font-size:14.5px;min-width:100%}
+table.cmp th,table.cmp td{border-bottom:1px solid var(--gray-border);padding:9px 12px;text-align:center}
+table.cmp thead th{border-bottom:2px solid var(--blue-deep)}
+table.cmp th.gh{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--bronze);border-bottom:1px solid var(--gray-border);border-left:1px solid var(--gray-border)}
+table.cmp th.fh{font-weight:600;color:var(--ink);font-size:13.5px;line-height:1.3;min-width:96px;vertical-align:bottom}
+table.cmp th.fh small{display:block;font-size:10.5px;font-weight:400;color:var(--muted)}
+table.cmp th.st{text-align:left;font-weight:600;color:var(--ink);white-space:nowrap}
+table.cmp tbody tr:hover{background:var(--gray-light)}
+td.nolaw{color:var(--muted);font-size:13px;font-style:italic}
+.cm{font-size:16px;line-height:1}.cm.a{color:var(--blue-deep);font-size:18px}.cm.m{color:#5BA3D9;font-size:17px}.cm.x{color:#C3C7CD}
+.cmp-empty{color:var(--muted);font-size:14px}
 </style>
 </head>
 <body>
@@ -376,6 +406,7 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
     <a class="ext" href="https://www.shankerinstitute.org/issues/literacy/rraa" target="_blank" rel="noopener">RRAA Home &#8599;</a>
     <a href="../reports/">All Reports</a>
     <a href="index.html" aria-current="page">Dashboard</a>
+    <a href="#compare">Compare States</a>
   </nav>
 </header>
 
@@ -476,6 +507,15 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
   </div>
 </section>
 
+
+<section id="compare">
+  <h2>Compare States</h2>
+  <p>Select the states you would like to compare and the fields to include. A dot means the field appears in at least one of the state’s reading laws; a check mark means at least one law addresses it in depth. Fields marked 2023–25 were coded only for laws enacted from 2023 on.</p>
+  <div class="cmp-controls"><div class="pk" id="pk-states"></div><div class="pk" id="pk-fields"></div><button type="button" class="cmp-dl" id="cmp-csv">Download table (CSV)</button></div>
+  <div class="cmp-key"><span><span class="cm a">&#10004;</span> Addressed</span><span><span class="cm m">&#9679;</span> Mentioned</span><span><span class="cm x">&#10007;</span> Absent</span></div>
+  <div class="cmp-wrap" id="cmp-table"></div>
+</section>
+
 <div class="endmark">
   <a href="https://www.shankerinstitute.org/issues/literacy/rraa" target="_blank" rel="noopener"><img src="asi-logo.png" alt="Albert Shanker Institute"></a>
   <p>Reading Reform Across America · State reading laws, 2019–2025.<br>Source: ASI Literacy Policy Database, Albert Shanker Institute.</p>
@@ -534,6 +574,52 @@ function controls(){
 document.querySelectorAll('.ex-tab').forEach(function(b){b.addEventListener('click',function(){stop();mode=b.dataset.mode;yi=YRS.length-1;sel=null;
   document.querySelectorAll('.ex-tab').forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b)});controls();paint();show(null)})});
 controls();paint();show(null);
+})();
+</script>
+<script>(function(){
+var C={"f":[["READ","Phonemic awareness","p",0],["READ","Phonological awareness","p",0],["READ","Phonics","p",0],["READ","Vocabulary","p",0],["READ","Fluency","p",0],["READ","Comprehension","p",0],["READ","All five pillars in one law","p",0],["READ","Background knowledge","p",0],["READ","Oral language","p",0],["READ","Writing","p",0],["READ","Morphology","p",0],["READ","Syntax","p",0],["READ","Psychosocial factors","p",1],["SOR","Research/evidence based","d",0],["SOR","Science of reading","d",0],["SOR","Defines the science of reading","p",0],["SOR","Three-cueing prohibited","p",1],["TEACH","Teacher preparation","d",0],["TEACH","Professional development","d",0],["TEACH","Professional development [list]","p",1],["TEACH","Professional development format","d",1],["TEACH","Coaching","d",0],["TEACH","Curriculum","d",0],["TEACH","Curriculum [list]","p",1],["TEACH","School leadership","d",0],["TEACH","Leader SoR knowledge","p",0],["TEACH","District leadership","d",1],["TEACH","Supervisor/coordinator/specialist","d",0],["TEACH","Support staff","d",1],["TEACH","Teacher voice","d",0],["STUDENTS","Assessment","d",0],["STUDENTS","Screening","d",1],["STUDENTS","Assessment/screening [list]","p",1],["STUDENTS","Reading plan","d",0],["STUDENTS","MTSS","d",0],["STUDENTS","Tutoring","d",0],["STUDENTS","Summer programs","d",0],["STUDENTS","After-school programs","d",0],["STUDENTS","Grade retention","d",0],["STUDENTS","Dyslexia","d",0],["STUDENTS","Reading disability/disorder","d",1],["STUDENTS","Multilingual learners","d",0],["STUDENTS","Bilingual/multilingual","d",0],["STUDENTS","Culturally relevant","d",0],["STUDENTS","Opportunity/achievement gap","d",1],["FAMILY","Parent notification","p",0],["FAMILY","Family engagement","d",0],["FAMILY","Family participation","d",0],["FAMILY","Community engagement","d",0],["SCOPE","Pre-K literacy","p",0],["SCOPE","Beyond 3rd grade","p",0],["SCOPE","Charter schools","p",0],["SCOPE","Title I schools","p",0],["SCOPE","Funding","p",1],["SCOPE","Study/panel/commission","d",0],["SCOPE","Technology","d",0]],"s":[["AL","Alabama",[1,1,1,1,1,1,1,0,1,1,1,0,0,1,1,0,0,2,2,0,1,2,2,0,2,1,1,2,1,1,2,1,1,2,1,1,2,2,2,2,1,1,1,2,1,1,2,2,1,1,1,1,1,1,2,1]],["AK","Alaska",[1,0,1,1,1,1,1,0,1,1,0,0,0,1,0,0,0,1,2,0,0,1,2,0,1,0,0,2,0,0,2,0,0,2,1,1,1,1,2,2,0,2,2,2,0,1,2,2,2,1,1,1,0,0,2,2]],["AZ","Arizona",[1,1,1,1,1,1,1,0,1,1,0,0,1,2,1,0,0,2,2,0,1,2,2,0,2,1,1,1,2,0,2,2,1,0,1,1,1,1,2,2,1,2,2,1,1,1,2,1,1,1,1,1,0,1,2,1]],["AR","Arkansas",[1,1,1,1,1,1,1,0,0,1,0,0,1,2,2,1,0,2,2,0,0,2,2,1,2,0,1,1,0,1,2,2,1,2,2,2,1,1,2,2,0,1,1,0,1,1,2,2,2,1,1,1,0,1,2,2]],["CA","California",[1,1,1,1,1,1,1,1,1,1,0,0,0,2,0,0,1,2,2,1,1,2,2,1,2,1,1,2,1,1,2,2,1,2,2,1,2,2,1,2,1,2,2,2,2,1,2,2,2,1,1,1,1,1,2,2]],["CO","Colorado",[1,1,1,1,1,1,1,0,1,0,0,1,0,2,1,0,0,2,2,1,0,2,2,0,2,1,0,2,0,1,2,2,1,2,2,1,1,0,0,2,1,2,1,2,1,1,2,1,2,1,1,1,0,1,2,2]],["CT","Connecticut",[1,1,1,1,1,1,1,0,1,0,0,0,0,2,2,1,0,2,2,0,0,2,2,1,2,1,2,2,0,1,2,0,1,2,2,1,2,1,0,2,0,2,2,2,1,1,1,1,1,1,1,1,0,1,2,1]],["DE","Delaware",[1,1,1,1,1,1,1,0,1,1,1,0,1,1,1,1,0,2,2,0,0,1,2,0,0,0,0,2,0,2,2,0,0,0,2,0,1,1,1,1,0,2,2,1,0,1,0,1,0,1,1,1,0,1,1,0]],["DC","District of Columbia",[1,1,1,1,1,1,1,0,0,0,0,0,0,1,1,1,0,1,2,1,1,2,1,1,2,1,0,1,0,0,2,0,0,0,0,0,0,0,0,2,1,2,1,1,0,1,1,1,1,0,1,1,0,1,2,1]],["FL","Florida",[1,1,1,1,1,1,1,1,1,1,0,0,1,2,2,1,1,2,2,1,1,2,2,1,2,1,2,2,0,1,2,2,1,2,2,2,2,2,2,2,2,2,2,2,2,1,2,2,2,1,1,1,1,1,2,2]],["GA","Georgia",[1,1,1,1,1,1,1,1,1,1,1,1,0,2,2,1,1,2,2,1,1,2,2,1,1,0,1,1,1,0,2,2,1,2,1,1,0,0,0,2,1,2,2,0,1,1,1,1,2,1,1,1,0,1,2,1]],["HI","Hawaii",null],["ID","Idaho",[1,1,1,1,1,1,1,0,0,0,0,0,0,2,1,0,0,2,2,1,1,2,2,1,2,1,0,0,1,0,2,2,0,2,0,0,0,0,0,2,0,1,1,0,0,1,2,2,0,1,1,1,0,1,2,2]],["IL","Illinois",[1,1,1,1,1,1,1,1,1,1,1,1,1,2,0,0,0,2,2,0,1,1,1,0,1,0,1,1,1,1,1,2,0,1,1,1,0,0,0,2,1,2,2,2,2,0,2,1,1,1,1,1,0,1,2,2]],["IN","Indiana",[1,0,1,1,1,1,1,0,1,1,0,0,0,2,2,1,1,2,2,1,1,2,2,1,2,1,1,0,0,1,2,2,1,2,0,1,2,1,2,1,2,2,1,1,0,1,1,1,1,1,1,1,0,1,2,1]],["IA","Iowa",[1,1,1,1,1,1,1,0,1,1,0,0,0,1,0,0,1,2,2,1,1,0,1,0,0,0,0,2,0,0,2,1,0,1,0,0,0,0,2,2,0,2,1,2,0,1,1,1,1,1,1,1,1,1,2,1]],["KS","Kansas",[1,1,1,1,1,1,1,0,0,1,0,0,0,1,2,1,1,2,2,1,1,1,1,0,2,1,0,1,1,1,2,2,0,0,1,1,1,1,0,2,1,2,2,2,1,1,2,1,2,1,1,1,0,1,2,2]],["KY","Kentucky",[1,0,1,1,1,1,1,0,0,1,0,0,1,2,0,0,0,2,2,1,1,2,2,1,2,0,2,2,0,2,2,2,1,2,2,1,1,1,2,1,2,1,1,2,2,1,2,2,2,1,1,1,0,1,2,2]],["LA","Louisiana",[1,1,1,1,1,1,1,0,0,1,0,0,1,1,1,0,0,2,2,0,1,2,2,1,2,1,1,1,1,1,2,2,1,2,0,2,2,2,2,2,2,1,1,1,2,1,2,2,2,1,1,1,0,1,2,2]],["ME","Maine",[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,1,0,0,1,2,0]],["MD","Maryland",[1,1,1,1,1,1,1,0,1,1,0,0,0,1,1,0,0,2,2,0,0,0,2,0,1,0,0,1,0,2,2,0,0,0,0,1,0,0,0,1,0,1,0,1,1,1,1,2,2,1,1,1,1,1,0,1]],["MA","Massachusetts",[0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,2,1,0,0,0,2,1,1,0,0,1,1,1,2,0,0,2,1,2,1,1,1,0,1,0,1]],["MI","Michigan",[1,1,1,1,1,1,1,1,1,1,1,1,0,2,2,1,0,2,2,1,2,2,2,0,2,1,2,1,1,1,2,2,1,2,2,2,2,2,0,2,2,2,2,2,2,1,2,2,2,1,1,1,1,1,2,2]],["MN","Minnesota",[1,1,1,1,1,1,1,0,1,1,1,1,0,2,1,1,1,2,2,1,1,2,2,1,1,1,1,2,2,1,2,2,1,2,2,0,1,1,1,2,1,2,2,2,1,1,2,2,2,1,1,1,0,1,2,2]],["MS","Mississippi",[1,1,1,1,1,1,1,0,0,1,1,1,0,1,1,0,0,2,2,0,0,0,1,0,1,0,1,2,1,1,1,0,0,0,0,0,0,0,0,2,2,0,0,1,0,0,2,1,0,1,1,0,0,1,0,0]],["MO","Missouri",[1,1,1,1,1,1,1,0,1,1,1,1,1,1,0,0,1,2,2,0,0,2,2,0,1,0,0,1,0,1,2,0,0,2,2,1,2,1,2,2,2,1,1,1,0,1,2,2,2,1,1,1,1,1,1,1]],["MT","Montana",[1,1,1,1,1,1,1,0,0,0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,2,0,0,0,2,0,1,0,0,0,1,0,0,2,0,0,0,0,0,0,2,1,0,0,1,0,0,1,2,0]],["NE","Nebraska",[1,0,1,1,1,1,1,0,0,1,0,0,0,2,0,0,1,0,2,0,1,2,1,0,1,0,0,1,0,1,2,0,0,2,0,1,2,1,1,2,1,1,1,2,1,1,2,2,0,1,1,0,1,1,0,2]],["NV","Nevada",[1,1,1,1,1,1,1,0,0,1,0,0,1,2,2,1,0,1,2,1,0,1,1,1,2,1,1,2,2,1,2,0,1,2,0,1,1,1,2,1,2,2,2,1,0,1,2,2,1,1,1,1,0,1,2,1]],["NH","New Hampshire",[1,0,1,1,1,1,1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,2,0,0,0,0,0,0,0,2,0,1,1,0,0,1,1,1,0,0,1,1,0,0,0,0]],["NJ","New Jersey",[0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,0,0,1,0,0,0,0,0,1,0,0]],["NM","New Mexico",[1,1,1,1,1,1,1,0,1,1,1,1,0,2,2,1,0,2,2,0,0,0,2,1,2,1,0,1,0,1,2,0,0,0,2,1,1,1,1,2,0,2,1,2,1,1,2,1,1,1,1,1,1,1,1,0]],["NY","New York",[1,1,1,1,1,1,1,0,1,1,0,0,0,2,1,0,0,0,1,0,0,0,1,0,1,1,0,1,0,0,0,2,1,0,0,0,0,0,0,2,1,2,1,1,1,1,1,1,0,1,1,0,0,0,2,1]],["NC","North Carolina",[1,1,1,1,1,1,1,0,1,1,0,0,0,1,1,1,0,2,2,0,0,1,2,0,2,1,0,0,0,2,2,0,0,2,1,1,2,1,2,0,0,2,1,0,0,1,1,1,1,1,1,1,1,0,1,2]],["ND","North Dakota",[1,1,1,1,1,1,1,0,0,0,0,0,0,1,2,0,0,2,2,0,0,0,2,0,2,0,0,1,0,1,2,2,1,0,0,0,0,0,0,2,0,0,0,0,0,0,1,1,0,1,1,1,0,1,1,0]],["OH","Ohio",[1,1,1,1,1,1,1,0,0,1,0,0,0,2,2,1,1,2,2,1,0,2,2,1,2,1,1,1,0,2,2,2,1,2,0,2,1,1,2,2,2,2,2,1,0,1,2,1,2,1,1,1,0,1,2,1]],["OK","Oklahoma",[1,1,1,1,1,1,1,0,1,1,0,0,0,2,2,1,1,2,2,0,1,0,1,0,2,1,1,2,0,1,2,2,1,2,1,2,2,1,2,2,2,2,1,1,0,1,2,2,0,1,1,1,0,1,2,2]],["OR","Oregon",[1,0,1,1,1,1,1,0,0,1,0,0,0,2,2,1,0,0,2,0,0,1,2,1,2,1,1,1,2,0,2,0,1,1,0,2,2,0,0,0,1,2,1,2,2,0,2,1,1,1,1,1,1,1,0,2]],["PA","Pennsylvania",[1,1,1,1,1,1,1,1,1,1,0,0,0,2,1,1,1,2,2,1,1,2,2,1,1,0,1,1,1,0,1,2,1,0,1,1,0,1,0,2,1,2,1,0,0,1,1,2,1,1,1,1,0,1,2,1]],["RI","Rhode Island",[0,0,1,0,0,0,0,0,0,0,1,1,0,1,1,1,0,2,2,0,0,0,0,0,1,0,0,1,0,1,1,0,0,0,0,0,0,0,0,2,0,0,0,0,0,1,2,1,0,0,1,1,0,0,2,2]],["SC","South Carolina",[1,1,1,1,1,1,1,1,1,1,0,0,1,2,2,1,1,1,2,1,1,2,1,0,2,1,1,1,1,2,2,2,1,1,0,2,2,1,2,1,1,1,1,0,0,1,2,2,2,1,1,1,0,1,1,1]],["SD","South Dakota",[0,1,1,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]],["TN","Tennessee",[1,0,1,1,1,1,1,0,0,0,0,0,0,1,0,0,0,2,2,0,0,0,2,0,2,1,0,0,0,0,2,1,1,0,0,2,2,2,1,2,0,1,1,0,1,1,2,1,2,1,1,1,0,1,0,1]],["TX","Texas",[1,0,1,1,1,1,1,0,0,1,0,0,1,1,1,0,1,1,2,0,0,0,1,1,2,1,1,1,0,2,2,2,1,1,1,2,1,1,1,2,2,2,2,1,1,1,2,1,2,1,1,1,0,1,2,2]],["UT","Utah",[1,1,1,1,1,1,1,0,1,1,0,0,0,1,2,0,0,2,2,0,0,2,2,0,2,1,0,1,0,1,2,2,1,2,1,2,1,1,0,2,0,1,1,1,0,1,2,2,2,1,1,1,1,1,2,2]],["VT","Vermont",[1,0,1,1,1,1,1,0,0,1,0,0,0,2,0,0,0,2,2,0,0,0,1,0,2,1,0,0,0,1,2,2,1,0,1,0,1,1,0,1,1,0,0,2,1,1,1,1,2,1,1,0,0,0,2,1]],["VA","Virginia",[1,1,1,1,1,1,1,0,1,1,0,0,1,2,2,1,1,2,2,1,1,2,1,1,2,1,2,2,1,1,2,2,1,2,1,1,2,1,1,2,1,2,1,1,2,1,2,2,2,1,1,1,0,1,2,1]],["WA","Washington",[0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,0,0,1,0,1,1,0,1,0,0,1,1,0,0,0,2,1,1,0,1,0,2,1,2,0,0,1,1,2,1,1,1,1,1,1,1]],["WV","West Virginia",[1,1,1,1,1,1,1,0,1,1,0,0,0,2,2,1,1,2,2,1,1,0,1,0,2,1,2,2,2,1,2,2,1,1,2,2,1,1,2,2,2,1,1,1,1,1,2,1,1,1,1,1,0,1,2,1]],["WI","Wisconsin",[1,1,1,1,1,1,1,1,1,1,1,0,0,2,2,0,1,2,2,1,0,2,2,1,2,1,1,2,0,0,2,2,1,2,0,2,2,0,2,2,0,1,1,0,2,1,1,1,1,1,1,1,0,1,2,2]],["WY","Wyoming",[0,1,1,0,1,1,0,0,0,0,0,0,0,2,0,0,0,0,2,0,0,0,1,0,0,0,0,0,0,0,2,2,1,2,0,1,0,0,0,2,1,0,0,0,0,1,0,1,0,0,0,0,0,0,2,1]]]}, F=C.f, ST=C.s;
+var GN={READ:'Reading',SOR:'Science of reading',TEACH:'Teacher supports',STUDENTS:'Student supports and groups',FAMILY:'Families and communities',SCOPE:'Scope'};
+var selS=['IL','KY','OH'], selF=[];
+F.forEach(function(f,i){if(['Phonics','District leadership','Professional development','Support staff','Teacher preparation'].indexOf(f[1])>-1)selF.push(i)});
+function picker(root,items,sel,label,unit){
+  root.innerHTML='<label class="pk-l">'+label+'</label><button type="button" class="pk-b" aria-expanded="false"></button><div class="pk-p" hidden><input type="search" placeholder="Search" aria-label="Search '+label+'"><div class="pk-a"><button type="button" data-a="all">All</button><button type="button" data-a="none">Clear</button></div><div class="pk-list"></div></div>';
+  var btn=root.querySelector('.pk-b'),pan=root.querySelector('.pk-p'),q=root.querySelector('input'),list=root.querySelector('.pk-list');
+  function summary(){btn.textContent=sel.length?(sel.length===1?items.filter(function(x){return x.v==sel[0]})[0].t:sel.length+' '+unit+' selected'):'None selected'}
+  function draw(){var s=q.value.toLowerCase(),h='',g=null;
+    items.forEach(function(x){if(s&&x.t.toLowerCase().indexOf(s)<0&&(x.g||'').toLowerCase().indexOf(s)<0)return;
+      if(x.g&&x.g!==g){g=x.g;h+='<div class="pk-g">'+GN[g]+'</div>'}
+      h+='<label class="pk-i"><input type="checkbox" value="'+x.v+'"'+(sel.indexOf(x.v)>-1?' checked':'')+'> '+x.t+(x.r?' <span class="pk-r">2023–25</span>':'')+'</label>'});
+    list.innerHTML=h||'<div class="pk-g">No matches</div>';
+    list.querySelectorAll('input').forEach(function(c){c.addEventListener('change',function(){var v=isNaN(+c.value)?c.value:+c.value,p=sel.indexOf(v);if(c.checked&&p<0)sel.push(v);if(!c.checked&&p>-1)sel.splice(p,1);summary();render()})})}
+  btn.addEventListener('click',function(){var o=pan.hidden;document.querySelectorAll('.pk-p').forEach(function(p){p.hidden=true});document.querySelectorAll('.pk-b').forEach(function(b){b.setAttribute('aria-expanded','false')});pan.hidden=!o;btn.setAttribute('aria-expanded',o);if(o){q.value='';draw();q.focus()}});
+  q.addEventListener('input',draw);
+  root.querySelectorAll('.pk-a button').forEach(function(b){b.addEventListener('click',function(){sel.length=0;if(b.dataset.a==='all')items.forEach(function(x){sel.push(x.v)});draw();summary();render()})});
+  summary();
+}
+document.addEventListener('click',function(e){if(!e.target.closest('.pk')){document.querySelectorAll('.pk-p').forEach(function(p){p.hidden=true})}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.pk-p').forEach(function(p){p.hidden=true})});
+var mark={2:'<span class="cm a" title="Addressed">&#10004;</span>',1:'<span class="cm m" title="Mentioned">&#9679;</span>',0:'<span class="cm x" title="Absent">&#10007;</span>'};
+function render(){
+  var out=document.getElementById('cmp-table');
+  var fs=F.map(function(f,i){return i}).filter(function(i){return selF.indexOf(i)>-1});
+  var ss=ST.filter(function(s){return selS.indexOf(s[0])>-1});
+  if(!fs.length||!ss.length){out.innerHTML='<p class="cmp-empty">Select at least one state and one field.</p>';return}
+  var groups=[];fs.forEach(function(i){var g=F[i][0];if(!groups.length||groups[groups.length-1][0]!==g)groups.push([g,0]);groups[groups.length-1][1]++});
+  var h='<table class="cmp"><thead><tr><th rowspan="2" class="st">State</th>'+groups.map(function(g){return '<th colspan="'+g[1]+'" class="gh">'+GN[g[0]]+'</th>'}).join('')+'</tr><tr>'+fs.map(function(i){return '<th class="fh">'+F[i][1]+(F[i][3]?'<small>2023–25</small>':'')+'</th>'}).join('')+'</tr></thead><tbody>';
+  ss.forEach(function(s){h+='<tr><th class="st">'+s[1]+'</th>'+(s[2]?fs.map(function(i){return '<td>'+mark[s[2][i]]+'</td>'}).join(''):'<td colspan="'+fs.length+'" class="nolaw">No reading law in the analysis, 2019–2025</td>')+'</tr>'});
+  out.innerHTML=h+'</tbody></table>';
+}
+picker(document.getElementById('pk-states'),ST.map(function(s){return {v:s[0],t:s[1]}}),selS,'Select states','states');
+picker(document.getElementById('pk-fields'),F.map(function(f,i){return {v:i,t:f[1],g:f[0],r:f[3]}}),selF,'Select comparison fields','fields');
+render();
+document.getElementById('cmp-csv').addEventListener('click',function(){
+  var fs=F.map(function(f,i){return i}).filter(function(i){return selF.indexOf(i)>-1});
+  var lab={2:'Addressed',1:'Mentioned',0:'Absent'};
+  var rows=[['State'].concat(fs.map(function(i){return F[i][0]+' | '+F[i][1]}))];
+  ST.filter(function(s){return selS.indexOf(s[0])>-1}).forEach(function(s){rows.push([s[1]].concat(fs.map(function(i){return s[2]?lab[s[2][i]]:'No reading law'})))});
+  var csv=rows.map(function(r){return r.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"'}).join(',')}).join('\n');
+  var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='compare-states-reading-laws.csv';document.body.appendChild(a);a.click();a.remove();
+});
 })();
 </script>
 </body>
