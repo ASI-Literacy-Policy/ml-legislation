@@ -36,10 +36,10 @@ h1{font-family:'Source Serif 4',Georgia,serif;font-weight:400;font-size:clamp(28
 .sub{font-family:'Source Serif 4',Georgia,serif;font-style:italic;color:var(--title);font-size:17px}
 .credit{margin-top:.6rem;font-size:15px}
 .credit b{color:var(--ink);font-weight:600}
-.board{margin-top:1.6rem;display:grid;grid-template-columns:minmax(0,.9fr) 34px minmax(0,1.05fr) 34px minmax(0,1.05fr);grid-template-rows:auto 1fr auto auto auto auto;row-gap:12px}
-.stage{grid-row:1/3;display:grid;grid-template-rows:subgrid;row-gap:12px;min-width:0}
+.board{margin-top:1.6rem;display:grid;grid-template-columns:minmax(0,.9fr) 34px minmax(0,1.05fr) 34px minmax(0,1.05fr);grid-template-rows:auto auto auto auto 1fr auto auto;row-gap:12px}
+.stage{grid-row:1/6;display:grid;grid-template-rows:subgrid;row-gap:12px;min-width:0}
 .s1{grid-column:1}.s2{grid-column:3}.s3{grid-column:5}
-.arrow{grid-row:2;align-self:center;justify-self:center;display:block;width:24px;height:26px}
+.arrow{grid-row:5;align-self:center;justify-self:center;display:block;width:24px;height:26px}
 .a1{grid-column:2}.a2{grid-column:4}
 .hd{color:#fff;padding:16px 18px;display:flex;align-items:baseline;justify-content:center;gap:10px;flex-wrap:wrap;text-align:center}
 .hd .n{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--copper);color:#fff;font-weight:700;font-size:14px;align-self:center}
@@ -48,7 +48,7 @@ h1{font-family:'Source Serif 4',Georgia,serif;font-weight:400;font-size:clamp(28
 .s1 .hd{background:var(--h1)}.s2 .hd{background:var(--h2)}.s3 .hd{background:var(--h3)}
 .box{border:1px solid var(--box-line);background:var(--box-bg);padding:18px 16px;display:flex;flex-direction:column;justify-content:center;gap:12px}
 .s2 .box{justify-content:space-between}
-.s1 .box{justify-content:flex-end}
+.s1 .box{justify-content:flex-start;padding-top:22px}
 .carry{font-family:'Source Serif 4',Georgia,serif;color:var(--blue-txt);font-style:italic;font-size:15.5px}
 
 .lab{color:var(--copper);font-weight:700;font-style:italic;font-size:15px}
@@ -67,7 +67,7 @@ li::before{content:"";position:absolute;left:2px;top:.55em;width:6px;height:6px;
 
 
 
-.st-span,.ml-span{grid-column:1/-1;font-size:14px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin:6px 0 -4px;display:flex;align-items:center;gap:12px}.st-span i,.ml-span i{text-transform:none;letter-spacing:0;font-weight:400;color:var(--muted);font-size:13.5px}.st-span::after,.ml-span::after{content:"";flex:1;height:2px}.st-span{grid-row:3;color:var(--title)}.st-span::after{background:var(--title)}.ml-span{grid-row:5;color:var(--ml-head)}.ml-span::after{background:var(--copper)}.sc,.mc{font-size:14px;line-height:1.4;padding:10px 14px;position:relative}.sc{grid-row:4;background:#E3ECF8;color:var(--title);border-left:4px solid var(--title)}.mc{grid-row:6;background:var(--ml-bg);color:var(--ink);border-left:4px solid var(--copper)}.s1c{grid-column:1}.s2c{grid-column:3}.s3c{grid-column:5}.sc.s1c::after,.sc.s2c::after,.mc.s1c::after,.mc.s2c::after{content:"";position:absolute;right:-34px;top:50%;width:34px;height:3px}.sc::after{background:var(--title)}.mc::after{background:var(--copper)}.sl{display:none}
+.st-span,.ml-span{grid-column:1/-1;font-size:14px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin:6px 0 -4px;display:flex;align-items:center;gap:12px}.st-span i,.ml-span i{text-transform:none;letter-spacing:0;font-weight:400;color:var(--muted);font-size:13.5px}.st-span::after,.ml-span::after{content:"";flex:1;height:2px}.st-span{grid-row:2;color:var(--title)}.st-span::after{background:var(--title)}.ml-span{grid-row:6;color:var(--ml-head)}.ml-span::after{background:var(--copper)}.sc,.mc{font-size:14px;line-height:1.4;padding:10px 14px;position:relative}.sc{grid-row:3;background:#E3ECF8;color:var(--title);border-left:4px solid var(--title)}.mc{grid-row:7;background:var(--ml-bg);color:var(--ink);border-left:4px solid var(--copper)}.s1c{grid-column:1}.s2c{grid-column:3}.s3c{grid-column:5}.sc.s1c::after,.sc.s2c::after,.mc.s1c::after,.mc.s2c::after{content:"";position:absolute;right:-34px;top:50%;width:34px;height:3px}.sc::after{background:var(--title)}.mc::after{background:var(--copper)}.sl{display:none}
 .sys{margin-top:12px;background:linear-gradient(180deg,#243E8B 0%,#07224A 100%);color:#fff;padding:18px 22px}
 .sys h3{font-size:17px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;display:inline}
 .sys .si{font-style:italic;color:var(--sand);font-size:15px}
@@ -85,12 +85,116 @@ li::before{content:"";position:absolute;left:2px;top:.55em;width:6px;height:6px;
 body.png .asibar,body.png .actions{display:none}
 body.png .wrap{max-width:1500px;padding:40px 44px 36px}
 @media print{.asibar,.actions{display:none}}
+.sc .scl{list-style:none;display:grid;gap:4px}.sc .scl li{padding-left:14px;font-size:14px;color:var(--title)}.sc .scl li::before{background:var(--title)}.sc .scl li.wnew{color:var(--wolf)}.mtag{display:inline-block;margin-top:6px;font:700 10px "Source Sans 3",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#2E7D7A;border-radius:2px;padding:1px 5px}.wlegend2{margin-top:.3rem;font-size:13.5px;color:#2E7D7A;display:flex;gap:8px;align-items:center}.wsw2{display:inline-block;width:14px;height:14px;background:#2E7D7A;border-radius:2px}
 .lead{font-family:'Source Serif 4',Georgia,serif;font-style:italic;font-size:15.5px;color:var(--blue-txt)}.ul2{margin-top:10px}.sc .lead{font-size:14.5px;margin-bottom:4px}
+.sc .carry.sc-carry{font-size:14.5px;margin-bottom:6px;white-space:normal}.sc .cp{gap:8px}.sc .lab{font-size:14px}
+.stage>.hd{grid-row:1}.stage>.box{grid-row:5}.fs-span{grid-row:4;grid-column:1/-1;font-size:14px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#56769F;margin:6px 0 -4px;display:flex;align-items:center;gap:12px}.fs-span i{text-transform:none;letter-spacing:0;font-weight:400;color:var(--muted);font-size:13.5px}.fs-span::after{content:"";flex:1;height:2px;background:#56769F}@media(max-width:1240px){.fs-span{display:none}}
+.fn{margin-top:10px;font-size:13px;line-height:1.5;padding:2px 4px}.fn sup,.mc sup,.box sup{font-size:.75em;line-height:0}
+.board{grid-template-rows:auto auto auto auto 1fr auto auto auto auto}
+.su-span{grid-row:6;grid-column:1/-1;font-size:14px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--su);margin:6px 0 -4px;display:flex;align-items:center;gap:12px}
+.su-span i{text-transform:none;letter-spacing:0;font-weight:400;color:var(--muted);font-size:13.5px}
+.su-span::after{content:"";flex:1;height:2px;background:var(--su)}
+.sc.uc{grid-row:7;background:var(--su-bg);border-left-color:var(--su)}
+.sc.uc::after{background:var(--su)}
+.sc.uc .scl li{color:var(--ink)}.sc.uc .scl li::before{background:var(--su)}
+.ml-span{grid-row:8}.mc{grid-row:9}
+:root{--su:#4F6475;--su-bg:#EEF1F4}
+@media(max-width:1240px){.su-span{margin:18px 0 8px}}
+.allc{font-style:italic;font-size:13.5px;color:var(--muted)}
+
+/* continues chip + arrows; plus pinned to bottom */
+.sc{display:flex;flex-direction:column}
+.sc>.cp,.box>.cp{flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+.s3 .box{justify-content:space-between}
+.cp-row.cont{display:inline-flex;align-self:flex-start;align-items:baseline;gap:8px;margin-left:0;border:1.5px dashed var(--copper);border-radius:999px;padding:2px 12px 3px;background:rgba(202,135,48,.07)}
+.sc .cp-row.cont .lab,.cp-row.cont .lab{font-size:13.5px}
+.sc.s1c::after,.sc.s2c::after{top:22px;height:2px;width:28px;right:-28px}
+.sc.s1c::before,.sc.s2c::before{content:"";position:absolute;right:-34px;top:18px;border-left:7px solid var(--title);border-top:5px solid transparent;border-bottom:5px solid transparent}
+.sc.uc.s1c::before,.sc.uc.s2c::before{border-left-color:var(--su)}
+.arrow{align-self:start;margin-top:20px}
+@media(max-width:1240px){.sc::before{display:none}.sc>.cp,.box>.cp{gap:10px}}
+
+:root{--terms-bg:#F3EFF8}
+/* harmonized connectors: thin line + head, aimed at the Continues chip */
+.arrow{display:none}
+.stage .box{position:relative}
+.s1 .box::after,.s2 .box::after{content:"";position:absolute;right:-30px;top:30px;width:30px;height:2px;background:#56769F}
+.s1 .box::before,.s2 .box::before{content:"";position:absolute;right:-35px;top:26px;border-left:7px solid #56769F;border-top:5px solid transparent;border-bottom:5px solid transparent;z-index:1}
+.s1 .box::after,.s2 .box::after{right:-29px}
+.sc.s1c::after,.sc.s2c::after,.mc.s1c::after,.mc.s2c::after{top:22px;height:2px;width:29px;right:-29px}
+.sc.s1c::before,.sc.s2c::before,.mc.s1c::before,.mc.s2c::before{content:"";position:absolute;right:-35px;top:18px;border-left:7px solid var(--title);border-top:5px solid transparent;border-bottom:5px solid transparent}
+.mc.s1c::before,.mc.s2c::before{border-left-color:var(--copper)}
+.mc{position:relative}
+@media(max-width:1240px){.stage .box::after,.stage .box::before,.mc::before{display:none}}
+.approx{margin-top:.9rem;font-size:14.5px;font-style:italic;line-height:1.45}
+.sys li.wnew,.sys .wnew{background:rgba(255,255,255,.10);color:#E9DDFB;border-radius:3px}
+
+.term{text-decoration:underline dotted;text-decoration-thickness:1.5px;text-underline-offset:3px;text-decoration-color:currentColor;cursor:help;position:relative;outline:none}
+.term:hover::after,.term:focus::after{content:attr(data-def);position:absolute;left:0;bottom:calc(100% + 6px);z-index:50;width:max-content;max-width:260px;white-space:normal;background:#1F2A3C;color:#fff;font:400 13px/1.4 'Source Sans 3',-apple-system,Helvetica,sans-serif;font-style:normal;letter-spacing:0;text-transform:none;padding:7px 10px;border-radius:5px;box-shadow:0 4px 14px rgba(0,0,0,.18);pointer-events:none}
+.term:hover,.term:focus{background:rgba(202,135,48,.12);border-radius:2px}
+.hovernote{margin-top:.9rem;font-size:13.5px;color:var(--muted)}
+.hovernote .term{cursor:default}
+.sysg{display:grid;grid-template-columns:1fr 1fr;gap:10px 36px;margin-top:12px}
+.sysg h4{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--sand);margin-bottom:6px}
+.sysg ul{margin-top:0}
+.sys h4.wnew{background:none;color:#E9DDFB}
+@media(max-width:900px){.sysg{grid-template-columns:1fr}}
+
+/* Plus label: fixed width, aligned to first bullet */
+.cp-row.plus{grid-template-columns:40px minmax(0,1fr);align-items:start}
+.cp-row.plus>.lab{padding-top:1px;line-height:1.4}
+/* compact */
+.board{grid-template-columns:minmax(0,.86fr) 34px minmax(0,1fr) 34px minmax(0,1.22fr);row-gap:10px}
+.box{padding:14px 14px}
+.sc{padding:9px 12px}
+.sc .scl{gap:3px}
+.box ul{gap:4px}
+.sc>.cp,.box>.cp{gap:10px}
+.s1 .box{padding-top:16px}
+.s1 .box::after,.s2 .box::after{top:26px}.s1 .box::before,.s2 .box::before{top:22px}
+.sc.s1c::after,.sc.s2c::after,.mc.s1c::after,.mc.s2c::after{top:21px}
+.sc.s1c::before,.sc.s2c::before,.mc.s1c::before,.mc.s2c::before{top:17px}
+/* system band: rows align across the two lists */
+.sysg{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-auto-flow:row}
+.sysg>div,.sysg ul{display:contents}
+.sysg>div:nth-child(1)>*,.sysg>div:nth-child(1) li{grid-column:1}
+.sysg>div:nth-child(2)>*,.sysg>div:nth-child(2) li{grid-column:2}
+.sysg h4{grid-row:1}
+.sysg li:nth-child(1){grid-row:2}.sysg li:nth-child(2){grid-row:3}.sysg li:nth-child(3){grid-row:4}.sysg li:nth-child(4){grid-row:5}
+.sysg li{margin-bottom:6px}
+@media(max-width:900px){.sysg>div,.sysg ul{display:block}.sysg li{grid-row:auto!important}}
+/* source + notes */
+.src{margin-top:14px}
+.notes{margin-top:22px;padding-top:12px;border-top:1px solid var(--box-line)}
+.notes .fn:first-child{margin-top:0}
+/* glossary: print and PNG only */
+.gloss{display:none;margin-top:16px}
+.gloss h4{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--title);margin-bottom:6px}
+.gloss dl{columns:3 260px;column-gap:28px;font-size:12px;line-height:1.4}
+.gloss dl>div{break-inside:avoid;margin-bottom:5px}
+.gloss dt{display:inline;font-weight:700;color:var(--title)}.gloss dt::after{content:": "}
+.gloss dd{display:inline;margin:0}
+body.png .gloss{display:block}
+@media print{.gloss{display:block}.term::after{display:none!important}}
+.sc.s1c .lead{margin-bottom:14px}
+.nowrap{white-space:nowrap}
+
+/* stacked layout: strands in desktop order, system band one column */
+@media(max-width:1240px){
+ .board{display:flex!important;flex-direction:column}
+ .st-span{order:1}.sc:not(.uc){order:2}
+ .fs-span{display:flex!important;order:3;margin:18px 0 8px}.stage{order:4;margin-bottom:8px}
+ .su-span{order:5}.sc.uc{order:6}
+ .ml-span{order:7}.mc{order:8}
+ .arrow{display:none}
+}
+@media(max-width:900px){.sysg{grid-template-columns:1fr!important}.sysg>div,.sysg ul{display:block}.sysg li{grid-row:auto!important;grid-column:auto!important}.sysg>div+div{margin-top:12px}}
+@media(max-width:700px){.ml-span,.fs-span,.st-span,.su-span{flex-wrap:wrap;row-gap:2px}.ml-span::after,.fs-span::after,.st-span::after,.su-span::after{flex-basis:100%;order:3}}
 </style>
 </head>
 <body>
 <header class="asibar">
-  <a class="asibrand" href="https://www.shankerinstitute.org/issues/literacy/rraa" target="_blank" rel="noopener"><img src="asi-logo.png" alt="Albert Shanker Institute"><span>Reading Reform<br>Across America</span></a>
+  <a class="asibrand" href="https://www.shankerinstitute.org/issues/literacy/rraa" target="_blank" rel="noopener"><img src="file:///Users/estherq/Claude/ml-report/asi-logo.png" alt="Albert Shanker Institute"><span>Reading Reform<br>Across America</span></a>
   <nav class="asinav" aria-label="Site">
     <a class="ext" href="https://www.shankerinstitute.org/issues/literacy/rraa" target="_blank" rel="noopener">ASI RRAA &#8599;</a>
     <a href="reports/">Home</a>
@@ -104,56 +208,66 @@ body.png .wrap{max-width:1500px;padding:40px 44px 36px}
 <div id="poster">
   <p class="kicker">Related resource · Early literacy policy framework</p>
   <h1>Home and School Conditions for Literacy by 9</h1>
-  <p class="credit">Adapted from a framework by <b>Claude Goldenberg</b>, “More common sense, I hope” (Substack, July 12, 2026).</p>
+  <p class="credit">by <b>Claude Goldenberg</b></p>
   <div class="board">
     <section class="stage s1" aria-label="Birth to pre-K">
       <div class="hd"><span class="n">1</span><b>Birth – Pre-K</b></div>
-      <div class="box"><p class="lead">In adults’ strongest&nbsp;language(s):</p><ul>
-        <li>Face-to-face verbal&nbsp;interaction</li><li>Poems, songs,&nbsp;rhymes</li><li>Reading with and to children — start&nbsp;early</li>
-      </ul><ul class="ul2">
-        <li>Paper, chalk- and white-boards, &amp; tools for writing and&nbsp;drawing</li>
-        <li>Alphabet blocks, letters, toys, games for literacy&nbsp;play</li>
-        <li>Minimize screen time on personal&nbsp;devices</li>
+      <div class="box"><ul>
+        <li>Make available tools for writing and drawing, such as chalk- and&nbsp;white‑boards</li>
+        <li>Provide toys and games for literacy play, such as alphabet blocks and magnetic&nbsp;letters</li>
+        <li>Minimize children’s screen&nbsp;time</li>
       </ul></div>
     </section>
     <svg class="arrow a1" viewBox="0 0 24 26" aria-hidden="true"><path d="M0 8h11V1l13 12-13 12v-7H0z" fill="#CA8730"/></svg>
     <section class="stage s2" aria-label="Kindergarten">
-      <div class="hd"><span class="n">2</span><b>Kindergarten</b><i>· incl. TK</i></div>
-      <div class="box"><p class="carry">Everything from Birth–Pre-K continues, plus:</p><ul>
-        <li>Explicit, systematic teaching of letters, sounds, phonological&nbsp;awareness</li>
-        <li>Explicit, systematic beginning phonics, decoding,&nbsp;encoding</li>
-        <li>Knowledge‑building&nbsp;curriculum</li>
-        <li>Appropriate screening for potential reading&nbsp;difficulties</li>
-        <li>Ongoing progress monitoring for all&nbsp;students</li>
-        <li>Additional explicit instruction for children at&nbsp;risk</li>
-        <li>Home–school&nbsp;collaboration</li>
+      <div class="hd"><span class="n">2</span><b>Kindergarten</b><i>· incl. <span class="term" tabindex="0" data-def="Transitional kindergarten: a year before kindergarten, offered in some states (e.g., California) for children who turn five later in the year.">TK</span></i></div>
+      <div class="box"><div class="cp">
+        <div class="cp-row cont"><span class="lab cont">Continues</span>
+        <span class="allc">all Birth–Pre-K practices</span></div>
+        <div class="cp-row plus"><span class="lab">Plus</span>
+        <ul>
+        <li>Foster development of <span class="term" tabindex="0" data-def="Hearing and working with the sounds in spoken words, such as rhymes, syllables, and individual sounds.">phonological awareness</span> and teach <span class="term" tabindex="0" data-def="The links between letters (or letter groups) and the sounds they represent.">letter‑sound correspondences</span> explicitly and&nbsp;systematically</li>
+        <li>Teach <span class="term" tabindex="0" data-def="Regular spelling–sound patterns, such as sh, ai, or silent e, taught in a planned sequence.">phonics patterns</span>, <span class="term" tabindex="0" data-def="Using letter-sound knowledge to read (sound out) written words.">decoding</span>, and <span class="term" tabindex="0" data-def="Using letter-sound knowledge to spell words.">encoding</span> explicitly and&nbsp;systematically</li>
       </ul></div>
+      </div></div>
     </section>
     <svg class="arrow a2" viewBox="0 0 24 26" aria-hidden="true"><path d="M0 8h11V1l13 12-13 12v-7H0z" fill="#CA8730"/></svg>
     <section class="stage s3" aria-label="First to third grade">
       <div class="hd"><span class="n">3</span><b>1st – 3rd Grade</b></div>
       <div class="box"><div class="cp">
         <div class="cp-row cont"><span class="lab cont">Continues</span>
-        <ul><li>Foundational skills + spelling&nbsp;instruction</li><li>Knowledge‑building&nbsp;curriculum</li><li>Screening and progress&nbsp;monitoring</li><li>Home‑school&nbsp;collaboration</li></ul></div>
+        <span class="allc">all Kindergarten practices</span></div>
         <div class="cp-row plus"><span class="lab">Plus</span>
-        <ul><li>Increased emphasis on automaticity and&nbsp;fluency</li><li>Additional explicit instruction for at‑risk&nbsp;children</li><li>Intensive systematic literacy support where&nbsp;required</li><li>Phasing out foundational skills instruction as children achieve “escape&nbsp;velocity”</li><li>Exposure to texts diverse in difficulty, complexity, genre, subject&nbsp;matter</li><li>Increased time spent reading, discussing texts in&nbsp;class</li></ul></div>
+        <ul><li>Increasingly focus on <span class="term" tabindex="0" data-def="Recognizing words instantly and without effort, which frees attention for meaning.">automaticity</span> and fluent, expressive reading, built on <span class="term" tabindex="0" data-def="Multicomponent instruction that connects the many aspects of knowing a word, rather than teaching them in isolation. Maryanne Wolf’s POSSUM is one illustration: phonology (including phoneme awareness and phonics), orthography, semantics, syntax, understanding of the alphabetic principle and of words in connected text, and morphology. The more a child knows about a word, the more fluently it is read.">rich word&nbsp;knowledge</span></li><li>Provide instruction in handwriting, spelling rules and patterns, as well as&nbsp;writing</li><li>Phase out instruction in basic foundational skills once <span class="term" tabindex="0" data-def="Mark Seidenberg’s term for the point at which children read well enough that reading itself drives further learning: they can work out new words and learn from texts largely on their own. Children reach it at different times.">“escape&nbsp;velocity”</span> is&nbsp;reached</li><li>Continue instruction in advanced foundational skills and <span class="term" tabindex="0" data-def="Multicomponent instruction that connects the many aspects of knowing a word, rather than teaching them in isolation. Maryanne Wolf’s POSSUM is one illustration: phonology (including phoneme awareness and phonics), orthography, semantics, syntax, understanding of the alphabetic principle and of words in connected text, and morphology. The more a child knows about a word, the more fluently it is read.">word work</span> (e.g., multisyllabic word <span class="term" tabindex="0" data-def="Using letter-sound knowledge to read (sound out) written words.">decoding</span>, <span class="term" tabindex="0" data-def="How words combine into phrases and sentences.">complex syntax</span>, <span class="term" tabindex="0" data-def="Meaningful word parts, such as un-, -ed, or -tion, and how they build words.">morphology</span>) as&nbsp;needed</li></ul></div>
       </div></div>
     </section>
   
-    <p class="st-span">Language &amp; comprehension <i>· built across every stage</i></p>
-    <div class="sc s1c"><span class="sl">Birth – Pre-K</span>Talk, songs and rhymes, and reading aloud, starting from&nbsp;birth</div>
-    <div class="sc s2c"><span class="sl">Kindergarten</span>Oral language development and a knowledge&#8209;building&nbsp;curriculum</div>
-    <div class="sc s3c"><span class="sl">1st – 3rd Grade</span>Knowledge-building curriculum and more time reading and discussing diverse&nbsp;texts</div>
-    <p class="ml-span">+ Promote multilingual opportunities <i>· built across every stage</i></p>
-    <div class="mc s1c"><span class="sl">Birth – Pre-K</span>Bilingual development (L1 + English) for ELs/MLs; bilingual options for monolingual English&nbsp;families</div>
-    <div class="mc s2c"><span class="sl">Kindergarten</span>English language development (ELD); oral language development in English, English + L1, or English + L2, depending on instructional&nbsp;options</div>
-    <div class="mc s3c"><span class="sl">1st – 3rd Grade</span>Continued ELD; long-term bilingual programs that extend beyond grade 3 and build biliteracy; bilingual options for monolingual English&nbsp;students</div>
+    <p class="fs-span">Foundational skills <i>· emphasis shifts with <span class="term" tabindex="0" data-def="Stages are approximate: when, and how much of, each element a child needs depends on where that child is in development, not on age or grade alone.">each child’s&nbsp;development</span><sup>1</sup></i></p>
+    <p class="st-span">Language &amp; comprehension</p>
+    <div class="sc s1c"><span class="sl">Birth – Pre-K</span><p class="lead">In adults’ strongest&nbsp;language(s):</p><ul class="scl"><li>Engage in face-to-face, back-and-forth exchanges with children, even before they&nbsp;talk</li><li>Playfully share poems, songs, and&nbsp;rhymes</li><li>Read with and to children, starting early, asking questions and building on their&nbsp;answers</li></ul></div>
+    <div class="sc s2c"><span class="sl">Kindergarten</span><div class="cp"><div class="cp-row cont"><span class="lab cont">Continues</span><span class="allc">all Birth–Pre-K practices</span></div><div class="cp-row plus"><span class="lab">Plus</span><ul class="scl"><li>Use a <span class="term" tabindex="0" data-def="A curriculum that builds knowledge of the world in a planned sequence of connected topics across subjects and grades.">knowledge-building curriculum</span>, including topic-based <span class="term" tabindex="0" data-def="Groups of texts on the same topic, read together so knowledge and vocabulary build from one text to the next.">text&nbsp;sets</span></li><li>Elicit rich discussions of&nbsp;read-alouds</li><li>Deliberately develop <span class="term" tabindex="0" data-def="Knowledge of word and sentence meanings, including multiple meanings and how words relate to one another.">semantic knowledge</span> and beginning <span class="term" tabindex="0" data-def="Meaningful word parts, such as un-, -ed, or -tion, and how they build words.">morphology</span> and&nbsp;<span class="term" tabindex="0" data-def="How words combine into phrases and sentences.">syntax</span></li></ul></div></div></div>
+    <div class="sc s3c"><span class="sl">1st – 3rd Grade</span><div class="cp"><div class="cp-row cont"><span class="lab cont">Continues</span><span class="allc">all Kindergarten practices</span></div><div class="cp-row plus"><span class="lab">Plus</span><ul class="scl"><li>Increase time spent reading and discussing texts and stories during the school day, both curriculum texts and texts students choose, including whole&nbsp;books</li><li>Offer texts varied in complexity, genre, and socio‑cultural content, so students see themselves in them and learn about&nbsp;others</li><li>As foundational skills become established, increase attention to <span class="term" tabindex="0" data-def="What Maryanne Wolf calls deep reading processes, summarized in her CRICKET: critical reasoning, inference, consciousness of beauty, background knowledge, empathy, and thinking for yourself.">advanced dimensions of comprehension</span> (e.g., inference, perspective-taking, critical&nbsp;thinking)</li></ul></div></div></div>
+    <p class="su-span">Screening &amp; intervention</p>
+    <div class="sc uc s1c"><span class="sl">Birth – Pre-K</span><ul class="scl"><li>Monitor language and overall development, and refer early when concerns&nbsp;arise</li></ul></div>
+    <div class="sc uc s2c"><span class="sl">Kindergarten</span><div class="cp"><div class="cp-row cont"><span class="lab cont">Continues</span><span class="allc">all Birth–Pre-K practices</span></div><div class="cp-row plus"><span class="lab">Plus</span><ul class="scl"><li>Screen all children at K entry and periodically for potential reading and language&nbsp;difficulties</li><li><span class="term" tabindex="0" data-def="Brief, frequent checks of a child’s skills to see whether instruction is working and adjust it.">Monitor progress</span> for all students, more often for those who need reading&nbsp;intervention</li><li>Provide extra instruction for children at&nbsp;risk</li></ul></div></div></div>
+    <div class="sc uc s3c"><span class="sl">1st – 3rd Grade</span><div class="cp"><div class="cp-row cont"><span class="lab cont">Continues</span><span class="allc">all Kindergarten practices</span></div><div class="cp-row plus"><span class="lab">Plus</span><ul class="scl"><li>Provide intensive, systematic support to students who need&nbsp;it</li></ul></div></div></div>
+    <p class="ml-span">+ Promote multilingual opportunities <i>· bilingualism and biliteracy can benefit every child</i></p>
+    <div class="mc s1c"><span class="sl">Birth – Pre-K</span>Bilingual development (first language + English) for English learners<sup>2</sup> (ELs) and, when possible, for monolingual English students as&nbsp;well</div>
+    <div class="mc s2c"><span class="sl">Kindergarten</span>English language development (ELD) for English learners; oral language development in English and, when bilingual programs are possible, in the <span class="term" tabindex="0" data-def="The language other than English used for instruction in a dual-language or bilingual program.">partner&nbsp;language</span></div>
+    <div class="mc s3c"><span class="sl">1st – 3rd Grade</span>Continued ELD; long-term bilingual programs that extend beyond grade 3, build <span class="term" tabindex="0" data-def="Reading and writing in two languages.">biliteracy</span>, and best support English outcomes; bilingual options for monolingual English&nbsp;students</div>
   </div>
   <div class="sys"><h3>System-level conditions</h3> <span class="si">- structural conditions that support every&nbsp;stage&nbsp;above</span>
-    <ul><li>Universal Preschool (3 and 4 year&nbsp;olds)</li><li>Pre-service and in-service teacher, school staff, and leader preparation to support all of the&nbsp;above</li><li>School &amp; community libraries, librarians, and literacy‑supporting&nbsp;programs</li></ul>
+    <div class="sysg">
+      <div><h4>Instructional capacity &amp; coherence</h4><ul><li>Pre-service and in-service preparation and ongoing coaching that build deep knowledge of literacy development and instruction for teachers, school staff, and&nbsp;leaders</li><li>High-quality curriculum and materials that help students integrate all foundational skills and comprehension components through <span class="term" tabindex="0" data-def="Coherent sequences: skills and content build in a planned order across lessons and grades. Routines: predictable lesson structures that free children’s attention for learning.">coherent sequences and routines</span> that are easy for teachers to use and can be adjusted to individual learners’&nbsp;needs</li><li>Coherence across curriculum/instructional materials, assessment, intervention, and professional learning, so all of the above works&nbsp;together</li></ul></div>
+      <div><h4>Families, communities &amp; access</h4><ul><li><span class="term" tabindex="0" data-def="Programs in which trained nurses, educators, or parent coaches visit families at home, often beginning in pregnancy, to support health, parenting, and early language and learning.">Home visiting programs</span> and universal preschool (3- and 4-year-olds)</li><li>Partnership at every stage, from pregnancy onward, among families, educators, pediatricians, and other specialists working with&nbsp;children</li><li>School and community libraries, librarians, and literacy‑supporting&nbsp;programs</li></ul></div>
+    </div>
   </div>
-  <p class="note">Note on bilingual education. All children have the capacity to become multilingual; bi-/multilingualism is an asset for everyone. Short-term ‘transitional’ bilingual education ending in early/elementary school has produced mixed results; long-term bilingual programs offer the greatest likelihood of positively affecting English outcomes while maintaining&nbsp;L1&nbsp;development.</p>
-  <p class="src">Source: adapted from Claude Goldenberg, “More common sense, I hope,” Substack, July 12, 2026 (claudegoldenberg.substack.com). Reproduced&nbsp;with&nbsp;permission.</p>
+  <p class="src">Source: Claude Goldenberg, “More common sense, I hope,” Substack, July 12, 2026 (claudegoldenberg.substack.com). Adapted by the author and reproduced with&nbsp;permission.</p>
+  <div class="gloss"><h4>Key terms</h4><dl><div><dt>Advanced dimensions of comprehension</dt><dd>What Maryanne Wolf calls deep reading processes, summarized in her CRICKET: critical reasoning, inference, consciousness of beauty, background knowledge, empathy, and thinking for yourself.</dd></div><div><dt>Automaticity</dt><dd>Recognizing words instantly and without effort, which frees attention for meaning.</dd></div><div><dt>Biliteracy</dt><dd>Reading and writing in two languages.</dd></div><div><dt>Coherent sequences and routines</dt><dd>Coherent sequences: skills and content build in a planned order across lessons and grades. Routines: predictable lesson structures that free children’s attention for learning.</dd></div><div><dt>Decoding</dt><dd>Using letter-sound knowledge to read (sound out) written words.</dd></div><div><dt>Encoding</dt><dd>Using letter-sound knowledge to spell words.</dd></div><div><dt>Escape velocity</dt><dd>Mark Seidenberg’s term for the point at which children read well enough that reading itself drives further learning: they can work out new words and learn from texts largely on their own. Children reach it at different times.</dd></div><div><dt>Home visiting programs</dt><dd>Programs in which trained nurses, educators, or parent coaches visit families at home, often beginning in pregnancy, to support health, parenting, and early language and learning.</dd></div><div><dt>Knowledge-building curriculum</dt><dd>A curriculum that builds knowledge of the world in a planned sequence of connected topics across subjects and grades.</dd></div><div><dt>Letter‑sound correspondences</dt><dd>The links between letters (or letter groups) and the sounds they represent.</dd></div><div><dt>Morphology</dt><dd>Meaningful word parts, such as un-, -ed, or -tion, and how they build words.</dd></div><div><dt>Partner language</dt><dd>The language other than English used for instruction in a dual-language or bilingual program.</dd></div><div><dt>Phonics patterns</dt><dd>Regular spelling–sound patterns, such as sh, ai, or silent e, taught in a planned sequence.</dd></div><div><dt>Phonological awareness</dt><dd>Hearing and working with the sounds in spoken words, such as rhymes, syllables, and individual sounds.</dd></div><div><dt>Progress monitoring</dt><dd>Brief, frequent checks of a child’s skills to see whether instruction is working and adjust it.</dd></div><div><dt>Semantic knowledge</dt><dd>Knowledge of word and sentence meanings, including multiple meanings and how words relate to one another.</dd></div><div><dt>Syntax</dt><dd>How words combine into phrases and sentences.</dd></div><div><dt>Text sets</dt><dd>Groups of texts on the same topic, read together so knowledge and vocabulary build from one text to the next.</dd></div><div><dt>TK</dt><dd>Transitional kindergarten: a year before kindergarten, offered in some states (e.g., California) for children who turn five later in the year.</dd></div><div><dt>Word work / rich word knowledge</dt><dd>Multicomponent instruction that connects the many aspects of knowing a word, rather than teaching them in isolation. Maryanne Wolf’s POSSUM is one illustration: phonology (including phoneme awareness and phonics), orthography, semantics, syntax, understanding of the alphabetic principle and of words in connected text, and morphology. The more a child knows about a word, the more fluently it is read.</dd></div></dl></div>
+  <div class="notes">
+  <p class="fn"><sup>1</sup> Stages are approximate: when, and how much of, each element a child needs depends on where that child is in development, not on age or grade alone. See Maryanne Wolf, <i>‘Elbow Room’: How the Reading Brain Informs the Teaching of Reading</i> (Albert Shanker Institute, 2025), and “Beyond an Unnecessary Divide: The Reading Brain Connects Us All,” <i>American Educator</i> (in&nbsp;press).</p>
+  <p class="fn"><sup>2</sup> <i>English learner (EL)</i> is the current federal designation for students whose English proficiency is still developing and who qualify for language-acquisition services under Title&nbsp;III of ESSA. Related terms include <i>English language learner (ELL)</i>; <i>limited English proficient (LEP)</i>, an older federal term criticized for its deficit framing; <i>emergent bilingual (EB)</i>; and <i>multilingual learner (ML)</i>, which foregrounds students’ full linguistic&nbsp;repertoires.</p>
+  </div>
 </div>
   <div class="actions">
     <a class="btn pri" href="https://claudegoldenberg.substack.com/p/more-common-sense-i-hope" target="_blank" rel="noopener">Read the original framework ↗</a>
