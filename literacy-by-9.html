@@ -51,7 +51,11 @@ h1{font-family:'Source Serif 4',Georgia,serif;font-weight:700;font-size:clamp(28
 ul{list-style:none;display:grid;gap:6px}
 li{position:relative;padding-left:16px;font-size:14.5px;line-height:1.4;color:var(--ink)}
 li::before{content:"";position:absolute;left:2px;top:.55em;width:6px;height:6px;border-radius:50%;background:var(--h1)}
-.cp{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:16px;row-gap:14px;align-items:center}
+.cp{display:grid;gap:10px}
+.cp-row{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:12px;align-items:center}
+.cp-row.cont{margin-left:26px}
+.cp-row.plus ul{gap:3px}
+.cp-row.plus li{line-height:1.3}
 .ml{background:var(--ml-bg);border:1.5px solid var(--ml-line);padding:14px 18px}
 .ml h3{font-size:14px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ml-head);margin-bottom:8px}
 .ml li{color:var(--ml-ink)}
@@ -69,7 +73,7 @@ li::before{content:"";position:absolute;left:2px;top:.55em;width:6px;height:6px;
 .btn.pri{background:var(--navy);color:#fff}
 .btn:hover{border-color:#2271B3}
 @media(max-width:900px){.board{display:block}.stage{display:flex;flex-direction:column;gap:10px;margin-bottom:22px}.arrow{display:none}}
-@media(max-width:640px){.wrap{padding:24px 16px 48px}.cp{grid-template-columns:1fr;row-gap:6px}}
+@media(max-width:640px){.wrap{padding:24px 16px 48px}.cp-row{grid-template-columns:1fr;row-gap:6px}.cp-row.cont{margin-left:0}}
 body.png .asibar,body.png .actions{display:none}
 body.png .wrap{max-width:1500px;padding:40px 44px 36px}
 @media print{.asibar,.actions{display:none}}
@@ -124,10 +128,10 @@ body.png .wrap{max-width:1500px;padding:40px 44px 36px}
     <section class="stage s3" aria-label="First to third grade">
       <div class="hd"><b>1st – 3rd Grade</b><i>· early elementary</i></div>
       <div class="box"><div class="cp">
-        <span class="lab cont">Continues</span>
-        <ul><li>Foundational skills + spelling instruction</li><li>Knowledge-based curriculum</li><li>Screening and progress monitoring</li><li>Home-school collaboration</li></ul>
-        <span class="lab">Plus</span>
-        <ul><li>Increased emphasis on automaticity and fluency</li><li>Additional explicit instruction for at-risk children</li><li>Intensive systematic literacy support where required</li><li>Phasing out foundational skills instruction as children achieve “escape velocity”</li><li>Exposure to texts diverse in difficulty, complexity, genre, subject matter</li><li>Increased time spent reading, discussing texts in class</li></ul>
+        <div class="cp-row cont"><span class="lab cont">Continues</span>
+        <ul><li>Foundational skills + spelling instruction</li><li>Knowledge-based curriculum</li><li>Screening and progress monitoring</li><li>Home-school collaboration</li></ul></div>
+        <div class="cp-row plus"><span class="lab">Plus</span>
+        <ul><li>Increased emphasis on automaticity and fluency</li><li>Additional explicit instruction for at-risk children</li><li>Intensive systematic literacy support where required</li><li>Phasing out foundational skills instruction as children achieve “escape velocity”</li><li>Exposure to texts diverse in difficulty, complexity, genre, subject matter</li><li>Increased time spent reading, discussing texts in class</li></ul></div>
       </div></div>
       <div class="ml"><h3>+ Promote multilingual opportunities</h3><ul><li>Continued oral language development — English / English + L1 / English + L2</li><li>Bilingual options for English monolingual students</li></ul></div>
     </section>
