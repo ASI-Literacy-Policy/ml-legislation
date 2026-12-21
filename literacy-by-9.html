@@ -47,7 +47,9 @@ h1{font-family:'Source Serif 4',Georgia,serif;font-weight:400;font-size:clamp(28
 .hd i{font-size:14.5px;opacity:.92}
 .s1 .hd{background:var(--h1)}.s2 .hd{background:var(--h2)}.s3 .hd{background:var(--h3)}
 .box{border:1px solid var(--box-line);background:var(--box-bg);padding:18px 20px;display:flex;flex-direction:column;justify-content:center;gap:12px}
-.carry{font-family:'Source Serif 4',Georgia,serif;color:var(--blue-txt);font-style:italic;font-size:16px}
+.carry{font-family:'Source Serif 4',Georgia,serif;color:var(--blue-txt);font-style:italic;font-size:16px;white-space:nowrap}
+li.one{white-space:nowrap}
+@media(max-width:420px){.carry,li.one{white-space:normal}}
 .lab{color:var(--copper);font-weight:700;font-style:italic;font-size:15px}
 .carry::before,.lab.cont::before{content:"↰ ";font-style:normal;color:var(--copper);font-weight:400}
 ul{list-style:none;display:grid;gap:6px}
@@ -112,12 +114,12 @@ body.png .wrap{max-width:1500px;padding:40px 44px 36px}
         <li>Alphabet blocks, letters, toys, games for&nbsp;literacy&nbsp;play</li>
         <li>Minimize screen time on&nbsp;personal&nbsp;devices</li>
       </ul></div>
-      <div class="ml"><h3 class="ml-h">+ Promote multilingual opportunities</h3><ul><li>Bilingual development (L1 + English) for&nbsp;ELs/MLs</li><li>Bilingual options for English&nbsp;monolingual&nbsp;families</li></ul></div>
+      <div class="ml"><h3 class="ml-h">+ Promote multilingual opportunities</h3><ul><li>Bilingual development (L1 + English) for&nbsp;ELs/MLs</li><li class="one">Bilingual options for monolingual English families</li></ul></div>
     </section>
     <svg class="arrow a1" viewBox="0 0 24 26" aria-hidden="true"><path d="M0 8h11V1l13 12-13 12v-7H0z" fill="#CA8730"/></svg>
     <section class="stage s2" aria-label="Kindergarten">
       <div class="hd"><span class="n">2</span><b>Kindergarten</b><i>· incl. TK</i></div>
-      <div class="box"><p class="carry">Everything from Birth–Pre-K continues,&nbsp;plus:</p><ul>
+      <div class="box"><p class="carry">Everything from Birth–Pre-K continues, plus:</p><ul>
         <li>Explicit, systematic teaching of letters, sounds,&nbsp;phonological&nbsp;awareness</li>
         <li>Explicit, systematic beginning phonics,&nbsp;decoding,&nbsp;encoding</li>
         <li>Knowledge-building curriculum</li>
