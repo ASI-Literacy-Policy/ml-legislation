@@ -49,7 +49,10 @@ h1{font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:clamp(34
 .ruler .l{left:0;padding-left:0}.ruler .r{right:0;padding-right:0}
 .ruler .r::after{content:"";position:absolute;right:-2px;top:11px;border:7px solid transparent;border-left:10px solid var(--navy);transform:translateX(100%)}
 
-.stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:stretch}
+.stages{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.75fr);gap:14px;align-items:stretch}
+.stack{display:grid;gap:14px;grid-template-rows:auto 1fr;min-width:0}
+.st[data-i="4"] ol{display:block;column-count:2;column-gap:22px}
+.st[data-i="4"] li{break-inside:avoid;margin-bottom:7px}
 .st{border-radius:6px;padding:16px 16px 14px;display:flex;flex-direction:column;gap:10px;background:var(--tint);border-top:6px solid var(--c)}
 .st[data-i="1"]{--c:#9CC3E6}.st[data-i="2"]{--c:#5C9AD4}.st[data-i="3"]{--c:#2271B3}.st[data-i="4"]{--c:#0C447C}
 .st-h{display:flex;gap:10px;align-items:flex-start}
@@ -78,8 +81,8 @@ sup{font-size:10px;color:var(--bronze);font-weight:700;margin-left:1px}
 .btn.pri{background:var(--navy);color:#fff}
 .btn:hover{border-color:var(--blue)}
 
-@media(max-width:1020px){.stages{grid-template-columns:repeat(2,minmax(0,1fr))}.ruler{display:none}}
-@media(max-width:640px){.wrap{padding:24px 16px 48px}.stages,.found{grid-template-columns:1fr}}
+@media(max-width:1020px){.stages{grid-template-columns:repeat(2,minmax(0,1fr))}.st[data-i="4"]{grid-column:1/-1}.ruler{display:none}}
+@media(max-width:640px){.wrap{padding:24px 16px 48px}.stages,.found{grid-template-columns:1fr}.st[data-i="4"] ol{column-count:1}}
 body.png .asibar,body.png .actions{display:none}
 body.png .wrap{max-width:1500px;padding:44px 48px 40px}
 @media print{.asibar,.actions{display:none}}
@@ -107,6 +110,7 @@ body.png .wrap{max-width:1500px;padding:44px 48px 40px}
   <div class="ruler" aria-hidden="true"><span class="l">Birth</span><span class="r">Age 9</span></div>
 
   <div class="stages">
+    <div class="stack">
     <section class="st" data-i="1">
       <div class="st-h"><span class="num">1</span><h2>Support for families</h2></div>
       <p class="st-sub">to provide home environments to encourage language and literacy development, e.g.,</p>
@@ -127,6 +131,7 @@ body.png .wrap{max-width:1500px;padding:44px 48px 40px}
         <li data-l="b">For monolingual English speakers, bilingual option<sup>1</sup></li>
       </ol>
     </section>
+    </div>
     <section class="st" data-i="3">
       <div class="st-h"><span class="num">3</span><h2>Kindergarten (including “transitional” kindergarten)</h2></div>
       <span class="plus">Same as above PLUS</span>
