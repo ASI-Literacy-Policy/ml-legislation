@@ -214,7 +214,147 @@ body.png .gloss{display:block}
 .scl2{margin-top:5px}
 .wip{margin-top:14px;padding:10px 14px;border:1.5px solid var(--copper);border-left-width:6px;background:#FBF3E6;color:#5A3B0C;font-size:14.5px;line-height:1.45;border-radius:3px}.wip b{display:inline-block;margin-right:8px;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:#8A5A12}
 @media print{.wip{border-width:2px}}
+.sysg li:nth-child(4){grid-row:5}
+
+.p2lab{display:none}
+body.p1 .gloss,body.p1 .notes{display:none}
+body.p2 .board,body.p2 .sys,body.p2 .src{display:none}
+body.p2 .p2lab{display:block;margin-top:22px;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--title)}
+body.p2 .p2lab span{font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+body.p2 .gloss{margin-top:10px}
+body.p2 .gloss h4{display:none}
+body.p2 .gloss dl{columns:2 520px;column-gap:44px;font-size:15px;line-height:1.5}
+body.p2 .gloss dl>div{margin-bottom:9px}
+body.p2 .notes{margin-top:26px}
+body.p2 .notes .fn{font-size:14.5px}
+.p1note{display:none}body.p1 .p1note{display:block;margin-top:12px;font-size:13.5px;font-style:italic;color:var(--muted)}
+
+/* print pages: A = language + foundational; B = screening + multilingual + system */
+body.pa .su-span,body.pa .sc.uc,body.pa .ml-span,body.pa .mc,body.pa .sys,body.pa .src,body.pa .p1note{display:none}
+body.pb .st-span,body.pb .sc:not(.uc),body.pb .fs-span,body.pb .stage>.box,body.pb .arrow,body.pb .wip,body.pb .credit,body.pb .eyebrow{display:none}
+body.pb h1{font-size:22px;margin-bottom:4px}
+.pgno{display:none}body.pa .pgno,body.pb .pgno{display:block;margin-top:10px;font-size:13px;color:var(--muted)}
+
+/* B: screening + multilingual only, no gap from hidden rows */
+body.pb .sys,body.pb .src,body.pb .p1note{display:none}
+body.pb .board,body.pb .stage{row-gap:0}
+body.pb .su-span{margin-top:16px!important}body.pb .sc.uc{margin-top:10px}
+body.pb .ml-span{margin-top:18px!important}body.pb .mc{margin-top:10px}
+/* C: system band + source + endnotes */
+body.pc .board,body.pc .gloss,body.pc .p2lab,body.pc .wip,body.pc .credit,body.pc .eyebrow,body.pc .p1note{display:none}
+body.pc h1{font-size:22px;margin-bottom:10px}
+body.pc .notes{display:block;margin-top:20px}body.pc .notes .fn{font-size:14px}
+/* D: key terms only */
+body.pd .board,body.pd .sys,body.pd .src,body.pd .notes,body.pd .wip,body.pd .credit,body.pd .eyebrow,body.pd .p1note,body.pd .gloss h4{display:none}
+body.pd h1{font-size:22px;margin-bottom:4px}
+body.pd .p2lab{display:block;margin-top:14px;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--title)}
+body.pd .p2lab span{display:none}
+body.pd .gloss{display:block;margin-top:10px}
+body.pd .gloss dl{columns:2 480px;column-gap:40px;font-size:14px;line-height:1.45}
+body.pd .gloss dl>div{margin-bottom:7px}
+/* page numbers */
+body.pa .pgno::before{content:"Page 1 of 4 · Terms with a dotted underline are defined on page 4."}
+body.pb .pgno::before{content:"Page 2 of 4"}
+body.pc .pgno{display:block;margin-top:10px;font-size:13px;color:var(--muted)}body.pc .pgno::before{content:"Page 3 of 4"}
+body.pd .pgno{display:block;margin-top:14px;font-size:13px;color:var(--muted)}body.pd .pgno::before{content:"Page 4 of 4"}
+
+body.pa .pgno::before{content:"Terms with a dotted underline are defined on page 4."}
+body.pb .pgno,body.pc .pgno,body.pd .pgno{display:none!important}
+body.pd .p2lab{font-size:0}body.pd .p2lab::before{content:"Key terms";font-size:15px}
+
+/* ===== calmer variant ===== */
+/* 1 white cells, hairline outline, keep strand left rule */
+.sc,.stage .box,.mc,.sc.uc{background:#fff!important;border-top:1px solid #DCE3EE!important;border-right:1px solid #DCE3EE!important;border-bottom:1px solid #DCE3EE!important}
+.sc .scl li,.stage .box li{color:var(--ink)!important}
+.sc .scl li::before,.stage .box li::before{background:#9AA8BC!important}
+.mc .scl li::before{background:var(--copper)!important}
+/* 2 light stage headers */
+.hd{background:#EEF3FA!important;color:var(--title)!important;border-top:3px solid var(--title)}
+.s2 .hd{border-top-color:#2F5F96}.s3 .hd{border-top-color:#6F8DB3}
+.hd .hcont{color:#4A5C75;opacity:1}
+.hd .term{text-decoration-color:#9AA8BC}
+/* 3 light system band */
+.sys{background:#F4F6F9!important;color:var(--ink)!important;border-top:3px solid var(--title)}
+.sys h3{color:var(--title)}.sys .si{color:var(--muted)!important}
+.sys li{color:var(--ink)!important}.sys li::before{background:var(--copper)!important}
+.sysg h4{color:#8A5A12!important}
+/* 4 underline first occurrence only, fainter */
+.term{text-decoration-color:rgba(10,60,107,.35)!important}
+.term.rep{text-decoration:none!important}
+/* 5 no connector arrows */
+.sc::after,.sc::before,.mc::after,.mc::before,.stage .box::after,.stage .box::before{display:none!important}
+/* a little more air between strands */
+.st-span,.fs-span,.su-span,.ml-span{margin-top:14px!important}
+
+.famband{margin-top:14px;display:grid;grid-template-columns:auto 1fr;column-gap:18px;align-items:baseline;padding:12px 18px;background:#fff;border:1px solid #E7D9C3;border-left:4px solid var(--copper);font-size:14.5px;line-height:1.45;color:var(--ink)}
+.famband b{font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;color:#8A5A12;white-space:nowrap}
+.famband span{display:none}
+.famband p{margin:0}
+.sys2{display:grid;grid-template-columns:1fr 1fr;gap:10px 40px;margin-top:12px}
+.sys2 li{margin:0}
+@media(max-width:900px){.famband{grid-template-columns:1fr;row-gap:4px}.sys2{grid-template-columns:1fr}}
+
+/* system conditions as strand + tiles */
+.sys.sys-tiles{background:none!important;border:0!important;padding:0!important;margin-top:18px;color:var(--ink)!important}
+.sy-span{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--title);margin:0 0 10px}
+.sy-span i{text-transform:none;letter-spacing:0;font-weight:400;color:var(--muted);font-size:13.5px}
+.sy-span::after{content:"";flex:1;height:2px;background:var(--title)}
+.tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.tile{background:#fff;border:1px solid #DCE3EE;border-top:3px solid var(--title);padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.tile b{font-size:14px;color:var(--title);line-height:1.3}
+.tile span{font-size:13.5px;line-height:1.42;color:var(--ink)}
+@media(max-width:1100px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.tiles{grid-template-columns:1fr}}
+body.pc .sys.sys-tiles{display:block}
+
+/* families band inside the board, before multilingual; purple */
+:root{--fam:#6B4C9A;--fam-bg:#F6F2FB;--fam-line:#DCCFEC}
+.board{grid-template-rows:auto auto auto auto 1fr auto auto auto auto auto}
+.famband{grid-column:1/-1;grid-row:8;margin-top:8px!important;background:var(--fam-bg)!important;border:1px solid var(--fam-line)!important;border-left:4px solid var(--fam)!important}
+.famband b{color:var(--fam)!important}
+.ml-span{grid-row:9!important}.mc{grid-row:10!important}
+@media(max-width:1240px){.famband{order:7;margin:18px 0 8px!important}.ml-span{order:8!important}.mc{order:9!important}}
+.tiles{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+@media(max-width:640px){.tiles{grid-template-columns:1fr!important}}
+body.pa .famband{display:none}
+.tiles{column-gap:34px!important;row-gap:12px!important}
+
+.tiles{grid-template-columns:repeat(6,minmax(0,1fr))!important}
+.tile{grid-column:span 2}
+.tile:nth-child(n+4){grid-column:span 3}
+@media(max-width:1100px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))!important}.tile,.tile:nth-child(n+4){grid-column:auto}}
+@media(max-width:640px){.tiles{grid-template-columns:1fr!important}}
+
+.tiles{grid-template-columns:repeat(5,minmax(0,1fr))!important;column-gap:14px!important}
+.tile,.tile:nth-child(n+4){grid-column:auto!important}
+@media(max-width:1100px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:640px){.tiles{grid-template-columns:1fr!important}}
+.tiles{grid-template-columns:repeat(4,minmax(0,1fr))!important;column-gap:16px!important}
+@media(max-width:1100px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:640px){.tiles{grid-template-columns:1fr!important}}
+
+.hd .hcont{display:inline-flex;align-items:center;gap:7px;flex-basis:auto;margin:6px auto 0;padding:3px 12px 3px 9px;background:#fff;border:1px solid #D5DEEA;border-radius:999px;font-size:13.5px;color:#3E4F66!important;font-style:italic}
+.hd .hcont .harr{font-style:normal;font-weight:700;font-size:17px;line-height:1;color:var(--copper)}
+.hd .hcont .hplus{font-style:normal;font-weight:800;color:var(--copper);letter-spacing:.02em}
+.s1 .hd .hcont{background:transparent;border-color:transparent}
+.hd .hline{flex-basis:100%;display:flex;justify-content:center}
+.hd .hline .hcont{margin-top:6px}
+.hd .hcont,.hd .hcont *{text-transform:none!important;letter-spacing:0}
+.hd .hcont .harr{font-size:18px;font-weight:800}
+
+/* softer lines */
+.st-span::after,.fs-span::after,.su-span::after,.ml-span::after,.sy-span::after{height:1px!important;opacity:.45}
+.sc,.stage .box,.mc,.sc.uc{border-left-width:3px!important}
+.sc,.stage .box,.mc,.sc.uc,.tile{border-top-color:#E6EBF2!important;border-right-color:#E6EBF2!important;border-bottom-color:#E6EBF2!important}
+.tile{border-top:2px solid var(--title)!important}
+.hd{border-top-width:2px!important}
+.famband{border-left-width:3px!important}
+.wip{border-left-width:4px!important;border-width:1px}
+
+.mc .mcp{margin:0;font-size:14px;line-height:1.48;color:var(--ink)}
+.sys.sys-tiles{margin-top:30px!important}
+.hd .n{background:var(--title)!important}
 </style>
+
 
 
 
@@ -236,6 +376,7 @@ body.png .gloss{display:block}
 
 
 
+
 <main class="wrap">
 <div id="poster">
   <p class="kicker">Related resource · Early literacy policy framework</p>
@@ -244,45 +385,46 @@ body.png .gloss{display:block}
   <div class="wip" role="note"><b>Work in progress</b> This is a draft adaptation of Claude Goldenberg’s framework. It is under review by the author and may change. Please do not&nbsp;cite.</div>
   <div class="board">
     <section class="stage s1" aria-label="Birth to pre-K">
-      <div class="hd"><span class="n">1</span><b>Birth – Pre-K</b><span class="hcont">At home and in early childhood settings</span></div>
+      <div class="hd"><span class="n">1</span><b>Birth – Pre-K</b><span class="hline"><span class="hcont">At home and in early childhood settings</span></span></div>
       <div class="box"><ul><li>Point out letters, sounds, and print in everyday activities and shared reading, such as children’s names and&nbsp;signs</li><li>Provide toys and games for literacy play, such as alphabet blocks and magnetic&nbsp;letters</li><li>Make available tools for writing and drawing, such as chalk- and&nbsp;white‑boards</li></ul></div>
     </section>
     <svg class="arrow a1" viewBox="0 0 24 26" aria-hidden="true"><path d="M0 8h11V1l13 12-13 12v-7H0z" fill="#CA8730"></path></svg>
     <section class="stage s2" aria-label="Kindergarten">
-      <div class="hd"><span class="n">2</span><b>Kindergarten</b><i>· incl. <span class="term" tabindex="0" data-def="Transitional kindergarten: a year before kindergarten, offered in some states (e.g., California) for children who turn five later in the year.">TK</span></i><span class="hcont">↰ All Birth–Pre-K practices continue, plus:</span></div>
+      <div class="hd"><span class="n">2</span><b>Kindergarten</b><i>· incl. <span class="term" tabindex="0" data-def="Transitional kindergarten: a year before kindergarten, offered in some states (e.g., California) for children who turn five later in the year.">TK</span></i><span class="hline"><span class="hcont"><span class="harr" aria-hidden="true">←</span>All Birth–Pre-K practices continue, <b class="hplus">plus:</b></span></span></div>
       <div class="box"><ul>
-        <li>Develop&nbsp;<span class="term" tabindex="0" data-def="Hearing and working with the sounds in spoken words, such as rhymes, syllables, and individual sounds.">phonological awareness</span> and teach <span class="term" tabindex="0" data-def="The links between letters (or letter groups) and the sounds they represent.">letter‑sound correspondences</span> explicitly and&nbsp;systematically</li>
-        <li>Teach <span class="term" tabindex="0" data-def="Regular spelling–sound patterns, such as sh, ai, or silent e, taught in a planned sequence.">phonics patterns</span>, <span class="term" tabindex="0" data-def="Using letter-sound knowledge to read (sound out) written words.">decoding</span>, and <span class="term" tabindex="0" data-def="Using letter-sound knowledge to spell words.">encoding</span> explicitly and&nbsp;systematically</li><li>Begin handwriting (letter formation) and early&nbsp;writing</li>
+        <li>Develop&nbsp;<span class="term" tabindex="0" data-def="Hearing and working with the sounds in spoken words, such as rhymes, syllables, and individual sounds.">phonological awareness</span> and teach letter‑sound correspondences explicitly and&nbsp;systematically</li>
+        <li>Teach phonics patterns, decoding, and <span class="term" tabindex="0" data-def="Using letter-sound knowledge to spell words.">encoding</span> explicitly and&nbsp;systematically</li><li>Begin handwriting (letter formation) and early&nbsp;writing</li>
       </ul></div>
     </section>
     <svg class="arrow a2" viewBox="0 0 24 26" aria-hidden="true"><path d="M0 8h11V1l13 12-13 12v-7H0z" fill="#CA8730"></path></svg>
     <section class="stage s3" aria-label="First to third grade">
-      <div class="hd"><span class="n">3</span><b>1st – 3rd Grade</b><span class="hcont">↰ All Kindergarten practices continue, plus:</span></div>
-      <div class="box"><ul><li>Teach handwriting, spelling patterns, and&nbsp;writing</li><li>Increasingly focus on <span class="term" tabindex="0" data-def="Recognizing words instantly and without effort, which frees attention for meaning.">automaticity</span> and fluent, expressive reading, built on <span class="term" tabindex="0" data-def="Multicomponent instruction that connects the many aspects of knowing a word, rather than teaching them in isolation. Maryanne Wolf’s POSSUM is one illustration: phonology (including phoneme awareness and phonics), orthography, semantics, syntax, understanding of the alphabetic principle and of words in connected text, and morphology. The more a child knows about a word, the more fluently it is read.">rich word&nbsp;knowledge</span></li><li>Once <span class="term" tabindex="0" data-def="The point at which children read well enough that reading itself drives further learning: they can work out new words and learn from texts largely on their own. Children reach it at different times.">“escape&nbsp;velocity”</span> is reached, phase out basic skills instruction; continue advanced <span class="term" tabindex="0" data-def="Multicomponent instruction that connects the many aspects of knowing a word, rather than teaching them in isolation. Maryanne Wolf’s POSSUM is one illustration: phonology (including phoneme awareness and phonics), orthography, semantics, syntax, understanding of the alphabetic principle and of words in connected text, and morphology. The more a child knows about a word, the more fluently it is read.">word work</span> (multisyllabic <span class="term" tabindex="0" data-def="Using letter-sound knowledge to read (sound out) written words.">decoding</span>, <span class="term" tabindex="0" data-def="How words combine into phrases and sentences.">complex syntax</span>, <span class="term" tabindex="0" data-def="Meaningful word parts, such as un-, -ed, or -tion, and how they build words.">morphology</span>) as&nbsp;needed</li></ul></div>
+      <div class="hd"><span class="n">3</span><b>1st – 3rd Grade</b><span class="hline"><span class="hcont"><span class="harr" aria-hidden="true">←</span>All Kindergarten practices continue, <b class="hplus">plus:</b></span></span></div>
+      <div class="box"><ul><li>Teach handwriting, spelling patterns, and&nbsp;writing</li><li>Increasingly focus on <span class="term" tabindex="0" data-def="Recognizing words instantly and without effort, which frees attention for meaning.">automaticity</span> and fluent, expressive reading, built on <span class="term" tabindex="0" data-def="Multicomponent instruction that connects the many aspects of knowing a word, rather than teaching them in isolation. Maryanne Wolf’s POSSUM is one illustration: phonology (including phoneme awareness and phonics), orthography, semantics, syntax, understanding of the alphabetic principle and of words in connected text, and morphology. The more a child knows about a word, the more fluently it is read.">rich word&nbsp;knowledge</span></li><li>Once <span class="term" tabindex="0" data-def="The point at which children read well enough that reading itself drives further learning: they can work out new words and learn from texts largely on their own. Children reach it at different times.">“escape&nbsp;velocity”</span> is reached, phase out basic skills instruction; continue advanced <span class="term rep" tabindex="0" data-def="Multicomponent instruction that connects the many aspects of knowing a word, rather than teaching them in isolation. Maryanne Wolf’s POSSUM is one illustration: phonology (including phoneme awareness and phonics), orthography, semantics, syntax, understanding of the alphabetic principle and of words in connected text, and morphology. The more a child knows about a word, the more fluently it is read.">word work</span> (multisyllabic decoding, <span class="term" tabindex="0" data-def="How words combine into phrases and sentences.">complex syntax</span>, <span class="term" tabindex="0" data-def="Meaningful word parts, such as un-, -ed, or -tion, and how they build words.">morphology</span>) as&nbsp;needed</li></ul></div>
     </section>
   
-    <p class="fs-span">Foundational skills <i>· emphasis shifts with <span class="term" tabindex="0" data-def="Stages are approximate: when, and how much of, each element a child needs depends on where that child is in development, not on age or grade alone.">each child’s&nbsp;development</span><sup>1</sup></i></p>
+    <p class="fs-span">Foundational skills <i>· emphasis shifts as each child&nbsp;develops<sup>1</sup></i></p>
     <p class="st-span">Language &amp; comprehension</p>
     <div class="sc s1c"><span class="sl">Birth – Pre-K</span><ul class="scl"><li>Engage in face-to-face, back-and-forth exchanges with children in adults’ strongest language(s)</li><li>Playfully share poems, songs, and&nbsp;rhymes</li><li>Read with and to children in adults’ strongest language(s), asking questions and building on children’s answers</li><li>Minimize children’s and adults’ screen time, which can crowd out talk and shared&nbsp;reading</li></ul></div>
-    <div class="sc s2c"><span class="sl">Kindergarten</span><ul class="scl"><li>Develop oral language and <span class="term" tabindex="0" data-def="Knowledge of word and sentence meanings, including multiple meanings and how words relate to one another.">semantic knowledge</span>, including vocabulary, and beginning <span class="term" tabindex="0" data-def="Meaningful word parts, such as un-, -ed, or -tion, and how they build words.">morphology</span> and&nbsp;<span class="term" tabindex="0" data-def="How words combine into phrases and sentences.">syntax</span></li><li>Elicit rich classroom discussions of teacher read-alouds</li><li>Use a <span class="term" tabindex="0" data-def="A curriculum that builds knowledge of the world in a planned sequence of connected topics across subjects and grades.">knowledge-building curriculum</span>, including topic-based <span class="term" tabindex="0" data-def="Groups of texts on the same topic, read together so knowledge and vocabulary build from one text to the next.">text&nbsp;sets</span></li></ul></div>
+    <div class="sc s2c"><span class="sl">Kindergarten</span><ul class="scl"><li>Develop oral language and <span class="term" tabindex="0" data-def="Knowledge of word and sentence meanings, including multiple meanings and how words relate to one another.">semantic knowledge</span>, including vocabulary, and beginning <span class="term rep" tabindex="0" data-def="Meaningful word parts, such as un-, -ed, or -tion, and how they build words.">morphology</span> and&nbsp;<span class="term rep" tabindex="0" data-def="How words combine into phrases and sentences.">syntax</span></li><li>Elicit rich classroom discussions of teacher read-alouds</li><li>Use a <span class="term" tabindex="0" data-def="A curriculum that builds knowledge of the world in a planned sequence of connected topics across subjects and grades.">knowledge-building curriculum</span>, including topic-based <span class="term" tabindex="0" data-def="Groups of texts on the same topic, read together so knowledge and vocabulary build from one text to the next.">text&nbsp;sets</span></li></ul></div>
     <div class="sc s3c"><span class="sl">1st – 3rd Grade</span><ul class="scl"><li>Increase time spent reading and discussing texts and stories during the school day, both curriculum texts and texts children choose, including whole&nbsp;books</li><li>Use texts varied&nbsp;in complexity, genre, and cultural&nbsp;content</li><li>As foundational skills become established, increase attention to <span class="term" tabindex="0" data-def="What Maryanne Wolf calls deep reading processes, summarized in her CRICKET: critical reasoning, inference, consciousness of beauty, background knowledge, empathy, and thinking for yourself.">advanced dimensions of comprehension</span> (e.g., inference, perspective-taking, critical&nbsp;thinking)</li></ul></div>
     <p class="su-span">Screening &amp; intervention</p>
-    <div class="sc uc s1c"><span class="sl">Birth – Pre-K</span><ul class="scl"><li>Monitor language and overall development, and refer early when concerns&nbsp;arise</li><li>Check hearing and vision early and&nbsp;regularly</li></ul></div>
-    <div class="sc uc s2c"><span class="sl">Kindergarten</span><ul class="scl"><li>Screen all children at kindergarten entry and periodically for reading and language difficulties, and evaluate those with persistent difficulties, including for&nbsp;dyslexia</li><li><span class="term" tabindex="0" data-def="Brief, frequent checks of a child’s skills to see whether instruction is working and adjust it.">Monitor progress</span> (more often for those in intervention) and provide extra instruction for children at&nbsp;risk</li></ul></div>
+    <div class="sc uc s1c"><span class="sl">Birth – Pre-K</span><ul class="scl"><li>Monitor language and overall development, and refer early (e.g., to early intervention) when concerns&nbsp;arise</li><li>Check hearing and vision early and&nbsp;regularly</li></ul></div>
+    <div class="sc uc s2c"><span class="sl">Kindergarten</span><ul class="scl"><li>Screen all children at kindergarten entry and periodically for reading and language difficulties, and evaluate those with persistent difficulties, including for&nbsp;dyslexia</li><li>Monitor progress (more often for those in intervention) and provide extra instruction for children at&nbsp;risk</li></ul></div>
     <div class="sc uc s3c"><span class="sl">1st – 3rd Grade</span><ul class="scl"><li>Use screening and progress-monitoring data as well as teacher and family observations to adjust&nbsp;instruction</li><li>Provide intensive, explicit, systematic instruction and support to children who need&nbsp;it</li></ul></div>
+    <div class="famband"><b>Families &amp; communities</b><span>· every stage, from pregnancy onward</span><p>From pregnancy onward, partnership among families, educators, pediatricians, and other specialists working with children, supported by home visiting programs and by school and community libraries and other literacy‑supporting&nbsp;programs.</p></div>
     <p class="ml-span">+ Promote multilingual opportunities <i>· bilingualism and biliteracy can benefit every child</i></p>
-    <div class="mc s1c"><span class="sl">Birth – Pre-K</span><ul class="scl"><li>Encourage families to keep using and building their home&nbsp;language(s)</li><li>Support bilingual development (first language + English) for English learners&nbsp;(ELs)<sup>2</sup></li><li>When possible, promote&nbsp;bilingual development for monolingual English children as&nbsp;well</li></ul></div>
-    <div class="mc s2c"><span class="sl">Kindergarten</span><ul class="scl"><li>Provide English language development (ELD) for ELs</li><li>Screen in the first language where possible, and interpret results in light of English&nbsp;proficiency</li><li>Develop oral language in English and, when bilingual programs are possible, in the <span class="term" tabindex="0" data-def="The language other than English used for instruction in a dual-language or bilingual program.">partner&nbsp;language</span></li></ul></div>
-    <div class="mc s3c"><span class="sl">1st – 3rd Grade</span><ul class="scl"><li>Continue ELD instruction for ELs</li><li>Offer long-term bilingual programs that extend beyond grade 3 as they are more likely than short-term programs to build <span class="term" tabindex="0" data-def="Reading and writing in two languages.">biliteracy</span> and support ELs’ literacy&nbsp;attainment</li><li>Offer bilingual options for monolingual English&nbsp;children</li></ul></div>
+    <div class="mc s1c"><span class="sl">Birth – Pre-K</span><p class="mcp">Encourage families to keep using and building their home language(s). Support bilingual development (first language + English) for English learners (ELs)<sup>2</sup> and, when possible, for monolingual English children as&nbsp;well.</p></div>
+    <div class="mc s2c"><span class="sl">Kindergarten</span><p class="mcp">Provide English language development (ELD) for ELs. Screen in the first language where possible, and interpret results in light of English proficiency. Develop oral language in English and, in bilingual programs, in the <span class="term" tabindex="0" data-def="The language other than English used for instruction in a dual-language or bilingual program.">partner&nbsp;language</span>.</p></div>
+    <div class="mc s3c"><span class="sl">1st – 3rd Grade</span><p class="mcp">Continue ELD for ELs. Offer long-term bilingual programs that extend beyond grade 3, which are more likely than short-term programs to build biliteracy and support ELs’ literacy attainment, and bilingual options for monolingual English&nbsp;children.</p></div>
   </div>
-  <div class="sys"><h3>System-level conditions</h3> <span class="si">— structural conditions that support every&nbsp;stage&nbsp;above</span>
-    <div class="sysg">
-      <div><h4>Instructional capacity &amp; coherence</h4><ul><li>Pre-service and in-service preparation and ongoing coaching that build deep knowledge of literacy development and instruction for teachers, school staff, and&nbsp;leaders</li><li>High-quality curriculum that integrates foundational skills and comprehension through <span class="term" tabindex="0" data-def="Coherent sequences: skills and content build in a planned order across lessons and grades. Routines: predictable lesson structures that free children’s attention for learning.">coherent sequences and routines</span>, is easy for teachers to use, and can be adjusted to individual learners’&nbsp;needs</li><li>Alignment across assessment, intervention, and professional&nbsp;learning</li></ul></div>
-      <div><h4>Families, communities &amp; access</h4><ul><li><span class="term" tabindex="0" data-def="Programs in which trained nurses, educators, or parent coaches visit families at home, often beginning in pregnancy, to support health, parenting, and early language and learning.">Home visiting programs</span> and universal preschool (3- and 4-year-olds)</li><li>Partnership at every stage, from pregnancy onward, among families, educators, pediatricians, and other specialists working with&nbsp;children</li><li>School and community libraries, librarians, and literacy‑supporting&nbsp;programs</li></ul></div>
-    </div>
+  <div class="sys sys-tiles"><p class="sy-span">System capacity</p>
+    <div class="tiles"><div class="tile"><b>Early Learning Access</b><span>Access to high-quality preschool for all 3‑&nbsp;and 4‑year‑olds, quality child care, and early intervention for infants and toddlers who are neurodivergent or have delays or&nbsp;disabilities</span></div><div class="tile"><b>Educator Knowledge and Judgment</b><span>Pre-service preparation, in-service professional development, and ongoing coaching in literacy, and a meaningful role for educators in the design and implementation of literacy policies and materials</span></div><div class="tile"><b>Coherent Instructional Infrastructure</b><span>Curriculum, professional learning, and school leadership that reinforce one another, with screening, progress monitoring, and intervention aligned to the&nbsp;curriculum</span></div><div class="tile"><b>Time, Funding, and Policy Evaluation</b><span>Resources and time to implement well, tracking of whether materials, training, and support reach classrooms, and evaluation of whether the policy improves&nbsp;outcomes</span></div></div>
   </div>
+  <p class="pgno"></p>
+  <p class="p1note">Dotted-underlined terms are defined on page 2, with the endnotes.</p>
   <p class="src">Source: Claude Goldenberg, “More common sense, I hope,” Substack, July 12, 2026 (claudegoldenberg.substack.com). Adapted by the Albert Shanker Institute with permission; this adaptation is under review by the&nbsp;author.</p>
-  <div class="gloss"><h4>Key terms</h4><dl><div><dt>Advanced dimensions of comprehension</dt><dd>What Maryanne Wolf calls deep reading processes, summarized in her CRICKET: critical reasoning, inference, consciousness of beauty, background knowledge, empathy, and thinking for yourself.</dd></div><div><dt>Automaticity</dt><dd>Recognizing words instantly and without effort, which frees attention for meaning.</dd></div><div><dt>Biliteracy</dt><dd>Reading and writing in two languages.</dd></div><div><dt>Coherent sequences and routines</dt><dd>Coherent sequences: skills and content build in a planned order across lessons and grades. Routines: predictable lesson structures that free children’s attention for learning.</dd></div><div><dt>Decoding</dt><dd>Using letter-sound knowledge to read (sound out) written words.</dd></div><div><dt>Encoding</dt><dd>Using letter-sound knowledge to spell words.</dd></div><div><dt>Escape velocity</dt><dd>The point at which children read well enough that reading itself drives further learning: they can work out new words and learn from texts largely on their own. Children reach it at different times.</dd></div><div><dt>Home visiting programs</dt><dd>Programs in which trained nurses, educators, or parent coaches visit families at home, often beginning in pregnancy, to support health, parenting, and early language and learning.</dd></div><div><dt>Knowledge-building curriculum</dt><dd>A curriculum that builds knowledge of the world in a planned sequence of connected topics across subjects and grades.</dd></div><div><dt>Letter‑sound correspondences</dt><dd>The links between letters (or letter groups) and the sounds they represent.</dd></div><div><dt>Morphology</dt><dd>Meaningful word parts, such as un-, -ed, or -tion, and how they build words.</dd></div><div><dt>Partner language</dt><dd>The language other than English used for instruction in a dual-language or bilingual program.</dd></div><div><dt>Phonics patterns</dt><dd>Regular spelling–sound patterns, such as sh, ai, or silent e, taught in a planned sequence.</dd></div><div><dt>Phonological awareness</dt><dd>Hearing and working with the sounds in spoken words, such as rhymes, syllables, and individual sounds.</dd></div><div><dt>Progress monitoring</dt><dd>Brief, frequent checks of a child’s skills to see whether instruction is working and adjust it.</dd></div><div><dt>Semantic knowledge</dt><dd>Knowledge of word and sentence meanings, including multiple meanings and how words relate to one another.</dd></div><div><dt>Syntax</dt><dd>How words combine into phrases and sentences.</dd></div><div><dt>Text sets</dt><dd>Groups of texts on the same topic, read together so knowledge and vocabulary build from one text to the next.</dd></div><div><dt>TK</dt><dd>Transitional kindergarten: a year before kindergarten, offered in some states (e.g., California) for children who turn five later in the year.</dd></div><div><dt>Word work / rich word knowledge</dt><dd>Multicomponent instruction that connects the many aspects of knowing a word, rather than teaching them in isolation. Maryanne Wolf’s POSSUM is one illustration: phonology (including phoneme awareness and phonics), orthography, semantics, syntax, understanding of the alphabetic principle and of words in connected text, and morphology. The more a child knows about a word, the more fluently it is read.</dd></div></dl></div>
+  <p class="p2lab">Key terms and notes <span>· page 2 of 2</span></p>
+  <div class="gloss"><h4>Key terms</h4><dl><div><dt>Advanced dimensions of comprehension</dt><dd>What Maryanne Wolf calls deep reading processes, summarized in her CRICKET: critical reasoning, inference, consciousness of beauty, background knowledge, empathy, and thinking for yourself.</dd></div><div><dt>Automaticity</dt><dd>Recognizing words instantly and without effort, which frees attention for meaning.</dd></div><div><dt>Encoding</dt><dd>Using letter-sound knowledge to spell words.</dd></div><div><dt>Escape velocity</dt><dd>The point at which children read well enough that reading itself drives further learning: they can work out new words and learn from texts largely on their own. Children reach it at different times.</dd></div><div><dt>Knowledge-building curriculum</dt><dd>A curriculum that builds knowledge of the world in a planned sequence of connected topics across subjects and grades.</dd></div><div><dt>Morphology</dt><dd>Meaningful word parts, such as un-, -ed, or -tion, and how they build words.</dd></div><div><dt>Partner language</dt><dd>The language other than English used for instruction in a dual-language or bilingual program.</dd></div><div><dt>Phonological awareness</dt><dd>Hearing and working with the sounds in spoken words, such as rhymes, syllables, and individual sounds.</dd></div><div><dt>Semantic knowledge</dt><dd>Knowledge of word and sentence meanings, including multiple meanings and how words relate to one another.</dd></div><div><dt>Syntax</dt><dd>How words combine into phrases and sentences.</dd></div><div><dt>Text sets</dt><dd>Groups of texts on the same topic, read together so knowledge and vocabulary build from one text to the next.</dd></div><div><dt>TK</dt><dd>Transitional kindergarten: a year before kindergarten, offered in some states (e.g., California) for children who turn five later in the year.</dd></div><div><dt>Word work / rich word knowledge</dt><dd>Multicomponent instruction that connects the many aspects of knowing a word, rather than teaching them in isolation. Maryanne Wolf’s POSSUM is one illustration: phonology (including phoneme awareness and phonics), orthography, semantics, syntax, understanding of the alphabetic principle and of words in connected text, and morphology. The more a child knows about a word, the more fluently it is read.</dd></div></dl></div>
   <div class="notes">
   <p class="fn"><sup>1</sup> Stages are approximate: when, and how much of, each element a child needs depends on where that child is in development, not on age or grade alone. See Maryanne Wolf, <i>‘Elbow Room’: How the Reading Brain Informs the Teaching of Reading</i> (Albert Shanker Institute, 2025), and “Beyond an Unnecessary Divide: The Reading Brain Connects Us All,” <i>American Educator</i> (in&nbsp;press).</p>
   <p class="fn"><sup>2</sup> <i>English learner (EL)</i> is the current federal designation for students whose English proficiency is still developing and who qualify for language-acquisition services under Title&nbsp;III of ESSA. Related terms include <i>English language learner (ELL)</i>; <i>limited English proficient (LEP)</i>, an older federal term criticized for its deficit framing; <i>emergent bilingual (EB)</i>; and <i>multilingual learner (ML)</i>, which foregrounds students’ full linguistic&nbsp;repertoires.</p>
@@ -290,11 +432,12 @@ body.png .gloss{display:block}
 </div>
   <div class="actions">
     <a class="btn pri" href="https://claudegoldenberg.substack.com/p/more-common-sense-i-hope" target="_blank" rel="noopener">Read the original framework ↗</a>
-    <a class="btn" href="literacy-by-9.png" download="Literacy-by-9-framework.png">Download image</a>
+    <a class="btn" href="literacy-by-9.pdf" download="Literacy-by-9-framework.pdf">Download PDF</a>
     <a class="btn" href="index.html#related">Back to the report</a>
   </div>
 </main>
-<script>if(location.search.indexOf('png')>-1)document.body.classList.add('png');</script>
+<script>(function(q){if(q.indexOf('png')>-1)document.body.classList.add('png');if(q.indexOf('p1')>-1)document.body.classList.add('p1');if(q.indexOf('p2')>-1)document.body.classList.add('p2');if(q.indexOf('pa')>-1)document.body.classList.add('pa','p1');if(q.indexOf('pb')>-1)document.body.classList.add('pb','p1');if(q.indexOf('pc')>-1)document.body.classList.add('pc');if(q.indexOf('pd')>-1)document.body.classList.add('pd');})(location.search);</script>
+
 
 
 
