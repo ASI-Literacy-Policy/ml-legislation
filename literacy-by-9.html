@@ -422,6 +422,15 @@ body.pb .wip3,body.pc .wip3,body.pd .wip3{display:none}
 
 .mc{background:#FDF8F0!important}
 .capcard:nth-child(3) .capbadge{background:#B4483C!important;color:#fff!important}
+
+.famrows{display:grid;gap:6px}
+.famrows p{margin:0;display:grid;grid-template-columns:96px minmax(0,1fr);column-gap:12px;align-items:baseline}
+.famk{font-size:12.5px;font-weight:700;color:var(--fam);letter-spacing:.02em}
+.famband{align-items:start!important}
+.famband>b{padding-top:2px}
+@media(max-width:700px){.famrows p{grid-template-columns:1fr}}
+.famband .famk{display:block!important}
+.famband{grid-template-columns:auto minmax(0,1fr)!important}
 </style>
 
 
@@ -491,7 +500,7 @@ body.pb .wip3,body.pc .wip3,body.pd .wip3{display:none}
     <div class="sc uc s1c"><span class="sl">Birth – Pre-K</span><ul class="scl"><li>Monitor language and overall development, and refer early (e.g., to early intervention) when concerns&nbsp;arise</li><li>Check hearing and vision early and&nbsp;regularly</li></ul></div>
     <div class="sc uc s2c"><span class="sl">Kindergarten</span><ul class="scl"><li>Screen all children at kindergarten entry and periodically for reading and language difficulties, and evaluate those with persistent difficulties, including for&nbsp;dyslexia</li><li>Monitor progress (more often for those in intervention) and provide extra instruction for children at&nbsp;risk</li></ul></div>
     <div class="sc uc s3c"><span class="sl">1st – 3rd Grade</span><ul class="scl"><li>Use screening and progress-monitoring data as well as teacher and family observations to adjust&nbsp;instruction</li><li>Provide intensive, explicit, systematic instruction and support to children who need&nbsp;it</li></ul></div>
-    <div class="famband"><b>Families &amp; communities</b><span>· every stage, from pregnancy onward</span><p>From pregnancy onward, partnership among families, educators, pediatricians, and other specialists working with children, supported by home visiting programs and by school and community libraries and other literacy‑supporting&nbsp;programs.</p></div>
+    <div class="famband"><b>Families &amp; communities</b><div class="famrows"><p><span class="famk">Families</span>From pregnancy onward, partnership among families, educators, pediatricians, and other specialists, supported by home visiting programs; from kindergarten on, close home–⁠school collaboration on each child’s reading progress and how to support it at&nbsp;home.</p><p><span class="famk">Communities</span>School and community libraries and other literacy-supporting programs that extend reading and learning beyond the school&nbsp;day.</p></div></div>
     <p class="ml-span">+ Promote multilingual opportunities<i>· bilingualism and biliteracy can benefit every child</i></p>
     <div class="mc s1c"><span class="sl">Birth – Pre-K</span><p class="mcp">Encourage families to keep using and building their home language(s). Support bilingual development (first language + English) for English learners (ELs)<sup>2</sup> and, when possible, for monolingual English children as&nbsp;well.</p></div>
     <div class="mc s2c"><span class="sl">Kindergarten</span><p class="mcp">Provide English language development (ELD) for ELs. Screen in the first language where possible, and interpret results in light of English proficiency. Develop oral language in English and, in bilingual programs, in the <span class="term" tabindex="0" data-def="The language other than English used for instruction in a dual-language or bilingual program.">partner&nbsp;language</span>.</p></div>
