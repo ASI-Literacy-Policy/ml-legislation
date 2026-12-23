@@ -296,6 +296,21 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
 .esfig .dl{display:inline-block;margin-top:.5rem;font:600 13px 'Source Sans 3',sans-serif;color:var(--blue-deep)}
 @media print{.esfig .dl{display:none}}
 </style>
+<style id="navdd-css">
+.navdd{position:relative;display:inline-flex}
+.navdd-b{background:none;border:0;padding:0;cursor:pointer;color:#1F4E79;font:13px Georgia,'Times New Roman',serif;display:inline-flex;align-items:center;gap:4px}
+.navdd-b::after{content:"";width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid currentColor;margin-top:1px}
+.navdd-b:hover{text-decoration:underline}
+.navdd-b.cur{font-weight:bold;border-bottom:2px solid #C98A3C;padding-bottom:2px}
+.navdd-m{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);z-index:200;width:300px;padding:8px 0;margin-top:6px;background:#fff;border:1px solid #D5DAE1;border-radius:6px;box-shadow:0 8px 24px rgba(7,31,59,.14)}
+.navdd-m::before{content:"";position:absolute;top:-8px;left:0;right:0;height:8px}
+.navdd:hover .navdd-m,.navdd:focus-within .navdd-m,.navdd.open .navdd-m{display:block}
+.asinav .navdd-m a{display:block;padding:7px 14px;font:13px Georgia,'Times New Roman',serif;color:#1F4E79;border:0;line-height:1.35;font-weight:normal}
+.asinav .navdd-m a small{display:block;font:11px 'Source Sans 3',Helvetica,sans-serif;color:#854F0B;letter-spacing:.04em;text-transform:uppercase;margin-bottom:1px}
+.asinav .navdd-m a:hover,.asinav .navdd-m a:focus-visible{background:#F3F6FA;text-decoration:none}
+.asinav .navdd-m a[aria-current="page"]{font-weight:bold}
+@media(max-width:700px){.navdd-m{left:auto;right:-10px;transform:none}}
+</style>
 </head>
 <body>
 <header class="asibar">
@@ -303,10 +318,10 @@ dialog#lightbox::backdrop{background:rgba(12,30,50,.7)}
     <img src="asi-logo.png" alt="Albert Shanker Institute"><span>Reading Reform<br>Across America</span></a>
   <nav class="asinav" aria-label="Site">
     <a href="../reports/">RRAA Home</a>
+    <div class="navdd"><button type="button" class="navdd-b" aria-haspopup="true" aria-expanded="false">Reports</button><div class="navdd-m"><a href="../"><small>December 2026</small>The Urgency and Opportunity of Effective Beginning and Early Literacy Instruction for All</a><a href="../reading-reform-2023/"><small>July 2023</small>Reading Reform Across America: A Survey of State Legislation</a></div></div>
     <a href="../dashboard/">Dashboard</a>
     <a href="../policy/">Policy</a>
     <a href="../team/">Team</a>
-    <a href="index.html">Report</a>
   </nav>
 </header>
 
@@ -402,5 +417,6 @@ document.querySelectorAll('.share').forEach(function(s){
   });
 });
 </script>
+<script id="navdd-js">document.querySelectorAll('.navdd-b').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var d=b.parentNode,o=d.classList.toggle('open');b.setAttribute('aria-expanded',o)})});document.addEventListener('click',function(){document.querySelectorAll('.navdd.open').forEach(function(d){d.classList.remove('open');d.querySelector('.navdd-b').setAttribute('aria-expanded','false')})});</script>
 </body>
 </html>
