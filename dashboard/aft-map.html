@@ -421,6 +421,8 @@ h1,h2.page-title,.title,.ttl{font-family:'Source Serif 4',Georgia,serif!importan
 </style>
 
 <style id="typescale">h2{font-size:28px!important}</style>
+<style id="mapqc">#mapsec>h2{font-size:32px!important}
+@media(max-width:700px){.mapctl .row{display:flex;flex-wrap:wrap;gap:6px}.mapctl .rl{width:100%}.mapctl .row button{flex:1 1 calc(50% - 6px);min-width:0}.mapctl .row0{flex-wrap:wrap;justify-content:flex-start}.mapctl .hint{margin-left:0}#mapsec{padding-left:16px!important;padding-right:16px!important}}</style>
 </head>
 <body>
 <header class="asibar">
@@ -438,7 +440,7 @@ h1,h2.page-title,.title,.ttl{font-family:'Source Serif 4',Georgia,serif!importan
 <section id="mapsec">
   <div class="section-kicker">AFT Resolution Alignment</div>
   <h2>Principles by State</h2>
-  <p>Each square is a jurisdiction, placed roughly where it sits on the map and shaded by how far its enacted laws address the nine AFT early reading principles — a principle counts half where only some of its measures are met. Hover a square to see which ones, or click through to that jurisdiction’s profile in the dashboard. Select one or more principles, or a whole group, to see the states whose laws address all of them. States whose laws address at least four of the five core principles are outlined.</p>
+  <p>Each square is a jurisdiction, placed roughly where it sits on the map and shaded by how far its enacted laws address the nine AFT early reading principles — a principle counts half where only some of its measures are met. Hover a square to see which ones, or click through to that jurisdiction’s profile in the dashboard. Select one or more principles, or a whole group, to see the states whose laws address all of them. States scoring at least 4 out of 5 on the core principles are outlined, counting a partially addressed principle as half a point.</p>
 
   <div class="mapwrap">
     <div class="mapctl" id="mapctl"></div>
@@ -446,8 +448,8 @@ h1,h2.page-title,.title,.ttl{font-family:'Source Serif 4',Georgia,serif!importan
     <div class="maplegend" id="maplegend"></div>
   </div>
   <div class="top19" id="core4">
-    <h3>States whose laws address at least four of the five core principles</h3>
-    <p>Nineteen states have enacted laws, from 2019 to 2025, that address at least four of the five core principles drawn from the AFT early reading resolution. They are outlined on the map above.</p>
+    <h3>States scoring at least 4 out of 5 on core principles, counting partially addressed principles as half-points</h3>
+    <p>Nineteen states have enacted laws, from 2019 to 2025, that score at least 4 out of 5 on the core principles drawn from the AFT early reading resolution, counting a partially addressed principle as half a point. They are outlined on the map above.</p>
     <dl class="plegend"><div><dt>Core principles (5)</dt><dd>P2 Instruction aligned with literacy research · P3 Early screening and timely intervention · P5 Research-aligned teacher preparation · P6 Sustained professional learning and coaching · P7 Supported implementation (measured by leaders’ knowledge of the science of reading)</dd></div><div><dt>Other principles (4)</dt><dd>P1 Strong early childhood foundations · P4 Equity for English learners · P8 Meaningful teacher participation · P9 Families engaged in children’s reading</dd></div></dl>
     <ul class="topst"><li>Alabama</li><li>Arizona</li><li>California</li><li>Colorado</li><li>Connecticut</li><li>Florida</li><li>Idaho</li><li>Indiana</li><li>Kentucky</li><li>Louisiana</li><li>Michigan</li><li>Minnesota</li><li>New Mexico</li><li>Ohio</li><li>South Carolina</li><li>Utah</li><li>Virginia</li><li>West Virginia</li><li>Wisconsin</li></ul>
     <p class="topnote">A principle counts as addressed when any enacted bill in the state addresses it, and as half where only some of its measures are met. Scores reflect the breadth of legislative language, not the quality of provisions, their implementation, or student outcomes. Mississippi, often cited for its reading gains, is not on the list; its foundational 2013 law predates the period covered.</p>
@@ -506,7 +508,7 @@ function draw(){
     const on = v==='all'?!sel.length : v==='core'?same(sel,CORE) : v==='other'?same(sel,OTHER) : sel.includes(+v);
     b.classList.toggle('on',on); b.setAttribute('aria-pressed',on);});
   const L=document.getElementById('maplegend'), many=sel.length>1;
-  const ol=' &nbsp;&nbsp;<span class="ol"></span> at least 4 of 5 core principles';
+  const ol=' &nbsp;&nbsp;<span class="ol"></span> core score of at least 4 of 5';
   if(sel.length){
     L.innerHTML='<i style="background:#0C447C"></i> '+(many?'addresses all selected':'fully')+' \u2014 <b>'+MAP.filter(hasAll).length+'</b>'+
       ' &nbsp;&nbsp;<i style="background:#8FB4D6"></i> '+(many?'all at least partly':'partly')+' \u2014 <b>'+MAP.filter(d=>hasSome(d)&&!hasAll(d)).length+'</b>'+
