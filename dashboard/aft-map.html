@@ -10,11 +10,11 @@
 
 <style>
 :root {
-  --blue-deep: #263572;
-  --blue-mid: #1F93BF;
-  --blue-light: #E3F4FA;
-  --amber: #F2934E;
-  --amber-light: #FCE9DC;
+  --blue-deep: #0C447C;
+  --blue-mid: #2271B3;
+  --blue-light: #E8F0F8;
+  --amber: #C98A3C;
+  --amber-light: #FBF5EC;
   --gray-text: #444;
   --gray-light: #F4F6F9;
   --gray-border: #D8D6D0;
@@ -211,7 +211,7 @@ section p {
   width:fit-content;
 }
 .tool-tag.interactive { background:var(--blue-light); color:var(--blue-deep); }
-.tool-tag.analysis { background:var(--amber-light); color:#A24E14; }
+.tool-tag.analysis { background:var(--amber-light); color:#854F0B; }
 .tool-tag.visual { background:#F0EEF9; color:#3C3489; }
 
 .tool-card h3 {
@@ -310,18 +310,18 @@ footer a:hover { color:white; }
 }
 
 .asibar{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;
-  background:#fff;border-bottom:3px solid #263572;box-shadow:inset 0 -6px 0 -3px #EF853F;
+  background:#fff;border-bottom:3px solid #0C447C;box-shadow:inset 0 -6px 0 -3px #C98A3C;
   padding:12px 24px}
 .asibrand img{display:block;height:44px;width:auto}
 .asibrand{display:flex;align-items:center;gap:14px;text-decoration:none}
 .asibrand span{font:bold 11px -apple-system,Helvetica,sans-serif;letter-spacing:.11em;text-transform:uppercase;
-  color:#A24E14;line-height:1.35;border-left:2px solid #EF853F;padding-left:13px}
-.asinav a.ext{color:#A24E14}
+  color:#854F0B;line-height:1.35;border-left:2px solid #C98A3C;padding-left:13px}
+.asinav a.ext{color:#854F0B}
 @media(max-width:700px){.asibrand span{font-size:9.5px;padding-left:9px}}
 
 .asinav{display:flex;gap:20px;flex-wrap:wrap}
-.asinav a{color:#263572;text-decoration:none;font:13px Georgia,'Times New Roman',serif}
-.asinav a:hover{color:#263572;text-decoration:underline}
+.asinav a{color:#0C447C;text-decoration:none;font:13px Georgia,'Times New Roman',serif}
+.asinav a:hover{color:#0C447C;text-decoration:underline}
 @media(max-width:700px){.asibar{padding:10px 16px}.asibrand img{height:34px}.asinav{gap:12px}.asinav a{font-size:12px}}
 
 @media(max-width:620px){}
@@ -329,11 +329,11 @@ footer a:hover { color:white; }
 /* the page's original nav rule was styling the branded header's nav */
 .asibar nav.asinav{background:none;padding:0;height:auto;position:static;display:flex;
   align-items:center;justify-content:flex-end;gap:20px;z-index:auto}
-.asibar nav.asinav a{color:#263572;font:13px Georgia,'Times New Roman',serif;letter-spacing:0;font-weight:400}
-.asibar nav.asinav a.ext{color:#A24E14}
-.asibar nav.asinav a:hover{color:#263572;text-decoration:underline}
+.asibar nav.asinav a{color:#0C447C;font:13px Georgia,'Times New Roman',serif;letter-spacing:0;font-weight:400}
+.asibar nav.asinav a.ext{color:#854F0B}
+.asibar nav.asinav a:hover{color:#0C447C;text-decoration:underline}
 
-.asinav a[aria-current="page"]{color:#263572;font-weight:bold;border-bottom:2px solid #EF853F;padding-bottom:2px}
+.asinav a[aria-current="page"]{color:#0C447C;font-weight:bold;border-bottom:2px solid #C98A3C;padding-bottom:2px}
 
 /* ---- grid cartogram ---- */
 #mapsec .mapwrap{margin-top:1.5rem}
@@ -349,7 +349,7 @@ footer a:hover { color:white; }
 .usmap .cell:hover{transform:scale(1.14);z-index:4;box-shadow:0 2px 10px rgba(12,68,124,.28)}
 .maplegend{display:flex;align-items:center;gap:7px;margin-top:1rem;font-size:11.5px;color:#777;flex-wrap:wrap}
 .maplegend i{width:19px;height:13px;border-radius:2px;display:inline-block}
-#maptip{position:fixed;z-index:60;display:none;max-width:280px;background:#1B2650;color:#fff;
+#maptip{position:fixed;z-index:60;display:none;max-width:280px;background:#071F3B;color:#fff;
   font:12px/1.5 'Source Sans 3',sans-serif;padding:9px 12px;border-radius:5px;box-shadow:0 4px 16px rgba(0,0,0,.28);pointer-events:none}
 #maptip b{display:block;font-size:13px;margin-bottom:2px}
 #maptip .k{color:var(--amber);font-weight:600}
@@ -371,7 +371,7 @@ footer a:hover { color:white; }
 #mapsec>p{max-width:none}
 .endmark{max-width:1240px!important;margin:0 auto!important;padding-left:32px!important;padding-right:32px!important}
 body{font-family:'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;color:#2B3340;background:#FFFFFF}
-h1,h2.page-title,.title,.ttl{font-family:'Source Serif 4',Georgia,serif!important;font-weight:600!important;color:#263572}
+h1,h2.page-title,.title,.ttl{font-family:'Source Serif 4',Georgia,serif!important;font-weight:600!important;color:#0C447C}
 .asinav a{font:13px Georgia,'Times New Roman',serif!important}
 .asibrand span{font:bold 11px -apple-system,Helvetica,sans-serif!important}
 </style>
@@ -419,7 +419,8 @@ h1,h2.page-title,.title,.ttl{font-family:'Source Serif 4',Georgia,serif!importan
 .top19 .topst li{padding:6px 0;border-bottom:1px solid var(--gray-border);font-size:14px;color:#444}
 .top19 .topnote{font-size:13px;color:#777;margin-top:.9rem;max-width:none}
 </style>
-<style id="hsize">section h2{font-size:29px!important}</style>
+
+<style id="typescale">h2{font-size:28px!important}</style>
 </head>
 <body>
 <header class="asibar">
@@ -433,7 +434,7 @@ h1,h2.page-title,.title,.ttl{font-family:'Source Serif 4',Georgia,serif!importan
     <a href="../team/">Team</a>
   </nav>
 </header>
-<div style="max-width:1240px;margin:0 auto;padding:14px 24px 0;font:14px 'Source Sans 3',-apple-system,Helvetica,sans-serif"><a href="index.html#aft" style="color:#263572;text-decoration:none">&larr; Back to the dashboard</a></div>
+<div style="max-width:1240px;margin:0 auto;padding:14px 24px 0;font:14px 'Source Sans 3',-apple-system,Helvetica,sans-serif"><a href="index.html#aft" style="color:#0C447C;text-decoration:none">&larr; Back to the dashboard</a></div>
 <section id="mapsec">
   <div class="section-kicker">AFT Resolution Alignment</div>
   <h2>Principles by State</h2>
@@ -447,9 +448,10 @@ h1,h2.page-title,.title,.ttl{font-family:'Source Serif 4',Georgia,serif!importan
   <div class="top19" id="core4">
     <h3>States whose laws address at least four of the five core principles</h3>
     <p>Nineteen states have enacted laws, from 2019 to 2025, that address at least four of the five core principles drawn from the AFT early reading resolution. They are outlined on the map above.</p>
-    <dl class="plegend"><div><dt>Core principles (5)</dt><dd>P2 Instruction aligned with literacy research · P3 Early screening and timely intervention · P5 Research-aligned teacher preparation · P6 Sustained professional learning and coaching · P7 Supported implementation (leader SoR knowledge)</dd></div><div><dt>Other principles (4)</dt><dd>P1 Strong early childhood foundations · P4 Equity for English learners · P8 Meaningful teacher participation · P9 Families engaged in children’s reading</dd></div></dl>
+    <dl class="plegend"><div><dt>Core principles (5)</dt><dd>P2 Instruction aligned with literacy research · P3 Early screening and timely intervention · P5 Research-aligned teacher preparation · P6 Sustained professional learning and coaching · P7 Supported implementation (measured by leaders’ knowledge of the science of reading)</dd></div><div><dt>Other principles (4)</dt><dd>P1 Strong early childhood foundations · P4 Equity for English learners · P8 Meaningful teacher participation · P9 Families engaged in children’s reading</dd></div></dl>
     <ul class="topst"><li>Alabama</li><li>Arizona</li><li>California</li><li>Colorado</li><li>Connecticut</li><li>Florida</li><li>Idaho</li><li>Indiana</li><li>Kentucky</li><li>Louisiana</li><li>Michigan</li><li>Minnesota</li><li>New Mexico</li><li>Ohio</li><li>South Carolina</li><li>Utah</li><li>Virginia</li><li>West Virginia</li><li>Wisconsin</li></ul>
     <p class="topnote">A principle counts as addressed when any enacted bill in the state addresses it, and as half where only some of its measures are met. Scores reflect the breadth of legislative language, not the quality of provisions, their implementation, or student outcomes. Mississippi, often cited for its reading gains, is not on the list; its foundational 2013 law predates the period covered.</p>
+    <p class="topnote">The AFT resolution says “English learners,” and principle names here keep its wording. Elsewhere on this site, including the policy recommendations and the multilingual learners report, the same students are called multilingual learners (MLs): students whose English proficiency is still developing and who qualify for language-acquisition services.</p>
   </div>
 </section>
 <div id="maptip"></div>
@@ -460,7 +462,7 @@ h1,h2.page-title,.title,.ttl{font-family:'Source Serif 4',Georgia,serif!importan
 </div>
 <script>
 const MAP=[{"a":"AL","n":"Alabama","r":6,"c":6,"k":5.0,"f":[5,6,7,9],"q":[2,3],"b":13},{"a":"AK","n":"Alaska","r":0,"c":0,"k":3.5,"f":[4,9],"q":[2,3,6],"b":1},{"a":"AZ","n":"Arizona","r":5,"c":1,"k":6.0,"f":[1,4,5,6,7],"q":[2,3],"b":13},{"a":"AR","n":"Arkansas","r":5,"c":4,"k":4.5,"f":[3,5,6,9],"q":[2],"b":16},{"a":"CA","n":"California","r":4,"c":0,"k":7.5,"f":[1,3,4,5,6,7,9],"q":[2],"b":19},{"a":"CO","n":"Colorado","r":4,"c":2,"k":6.5,"f":[1,3,4,5,6,7],"q":[2],"b":15},{"a":"CT","n":"Connecticut","r":3,"c":9,"k":6.5,"f":[1,3,4,5,6,7],"q":[2],"b":14},{"a":"DE","n":"Delaware","r":4,"c":9,"k":6.0,"f":[1,3,4,5,8],"q":[2,6],"b":9},{"a":"DC","n":"District of Columbia","r":5,"c":8,"k":4.0,"f":[4,6,7],"q":[2,3],"b":4},{"a":"FL","n":"Florida","r":7,"c":8,"k":7.5,"f":[1,3,4,5,6,7,9],"q":[2],"b":30},{"a":"GA","n":"Georgia","r":6,"c":7,"k":4.5,"f":[2,4,5,6],"q":[3],"b":9},{"a":"HI","n":"Hawaii","r":7,"c":0,"k":0.0,"f":[],"q":[],"b":0},{"a":"ID","n":"Idaho","r":2,"c":1,"k":5.0,"f":[5,6,7,9],"q":[2,3],"b":10},{"a":"IL","n":"Illinois","r":2,"c":5,"k":4.0,"f":[2,4,5],"q":[3,6],"b":11},{"a":"IN","n":"Indiana","r":3,"c":5,"k":5.0,"f":[4,5,6,7],"q":[2,3],"b":19},{"a":"IA","n":"Iowa","r":3,"c":4,"k":3.5,"f":[4,5],"q":[2,3,6],"b":9},{"a":"KS","n":"Kansas","r":5,"c":3,"k":4.5,"f":[4,5,7],"q":[2,3,6],"b":7},{"a":"KY","n":"Kentucky","r":4,"c":5,"k":7.5,"f":[1,3,5,6,7,8,9],"q":[2],"b":15},{"a":"LA","n":"Louisiana","r":6,"c":4,"k":5.0,"f":[5,6,7,9],"q":[2,3],"b":22},{"a":"ME","n":"Maine","r":0,"c":10,"k":0.0,"f":[],"q":[],"b":2},{"a":"MD","n":"Maryland","r":4,"c":8,"k":6.0,"f":[1,5,6,8,9],"q":[2,3],"b":8},{"a":"MA","n":"Massachusetts","r":2,"c":10,"k":1.0,"f":[],"q":[2,3],"b":2},{"a":"MI","n":"Michigan","r":2,"c":7,"k":8.0,"f":[1,2,3,4,5,6,7,9],"q":[],"b":16},{"a":"MN","n":"Minnesota","r":2,"c":4,"k":7.5,"f":[1,3,4,5,6,7,9],"q":[2],"b":9},{"a":"MS","n":"Mississippi","r":6,"c":5,"k":3.0,"f":[1,5],"q":[2,6],"b":9},{"a":"MO","n":"Missouri","r":4,"c":4,"k":5.5,"f":[1,3,5,6,9],"q":[2],"b":9},{"a":"MT","n":"Montana","r":2,"c":2,"k":1.0,"f":[],"q":[2,3],"b":3},{"a":"NE","n":"Nebraska","r":4,"c":3,"k":3.0,"f":[6,9],"q":[2,3],"b":4},{"a":"NV","n":"Nevada","r":3,"c":1,"k":4.5,"f":[4,7,9],"q":[2,3,6],"b":11},{"a":"NH","n":"New Hampshire","r":1,"c":10,"k":1.0,"f":[],"q":[2,3],"b":2},{"a":"NJ","n":"New Jersey","r":3,"c":8,"k":3.5,"f":[4,7],"q":[2,3,6],"b":2},{"a":"NM","n":"New Mexico","r":5,"c":2,"k":5.0,"f":[3,4,5,7],"q":[2,6],"b":8},{"a":"NY","n":"New York","r":2,"c":8,"k":4.0,"f":[1,4,7],"q":[2,3],"b":4},{"a":"NC","n":"North Carolina","r":5,"c":6,"k":6.5,"f":[1,4,5,7,8],"q":[2,3,6],"b":7},{"a":"ND","n":"North Dakota","r":2,"c":3,"k":3.5,"f":[1,5],"q":[2,3,6],"b":4},{"a":"OH","n":"Ohio","r":3,"c":6,"k":6.0,"f":[4,5,6,7,8],"q":[2,3],"b":10},{"a":"OK","n":"Oklahoma","r":6,"c":3,"k":6.5,"f":[1,4,5,7,9],"q":[2,3,6],"b":13},{"a":"OR","n":"Oregon","r":3,"c":0,"k":3.5,"f":[4,7],"q":[2,3,6],"b":4},{"a":"PA","n":"Pennsylvania","r":3,"c":7,"k":6.0,"f":[1,4,5,6,9],"q":[2,3],"b":4},{"a":"RI","n":"Rhode Island","r":2,"c":9,"k":2.0,"f":[5],"q":[2,6],"b":3},{"a":"SC","n":"South Carolina","r":5,"c":7,"k":7.5,"f":[1,2,5,6,7,8,9],"q":[3],"b":3},{"a":"SD","n":"South Dakota","r":3,"c":3,"k":0.5,"f":[],"q":[2],"b":1},{"a":"TN","n":"Tennessee","r":5,"c":5,"k":3.5,"f":[5,7],"q":[2,3,6],"b":5},{"a":"TX","n":"Texas","r":7,"c":3,"k":5.5,"f":[1,4,7,8],"q":[2,3,6],"b":11},{"a":"UT","n":"Utah","r":4,"c":1,"k":6.0,"f":[1,5,6,7,9],"q":[2,3],"b":21},{"a":"VT","n":"Vermont","r":1,"c":9,"k":3.5,"f":[5,7],"q":[2,3,6],"b":3},{"a":"VA","n":"Virginia","r":4,"c":7,"k":6.0,"f":[4,5,6,7,9],"q":[2,3],"b":35},{"a":"WA","n":"Washington","r":2,"c":0,"k":2.0,"f":[4,7],"q":[],"b":6},{"a":"WV","n":"West Virginia","r":4,"c":6,"k":5.0,"f":[1,3,5,7],"q":[2,6],"b":3},{"a":"WI","n":"Wisconsin","r":2,"c":6,"k":5.0,"f":[1,5,6,7],"q":[2,3],"b":5},{"a":"WY","n":"Wyoming","r":3,"c":2,"k":1.0,"f":[],"q":[3,6],"b":3}];
-const PN=["Strong early childhood foundations","Instruction aligned with literacy research","Early screening and timely intervention","Equity for English learners","Research-aligned teacher preparation","Sustained professional learning and coaching","Supported implementation (leader SoR knowledge)","Meaningful teacher participation","Families engaged in children\u2019s reading"];
+const PN=["Strong early childhood foundations","Instruction aligned with literacy research","Early screening and timely intervention","Equity for English learners","Research-aligned teacher preparation","Sustained professional learning and coaching","Supported implementation (measured by leaders\u2019 knowledge of the science of reading)","Meaningful teacher participation","Families engaged in children\u2019s reading"];
 const SCALE=["#F0F6FC", "#DCE5ED", "#CCD7E2", "#BDCAD7", "#AFBDCD", "#A1B2C3", "#94A6B9", "#879BB0", "#7B90A7", "#6E859E", "#627B95", "#56708C", "#4A6684", "#3F5C7B", "#335273", "#28486A", "#1C3E62", "#11355A", "#062B52"];
 const CORE=[2,3,5,6,7],OTHER=[1,4,8,9];
 let sel=[];
@@ -469,7 +471,7 @@ const sc=(d,ps)=>ps.reduce((s,p)=>s+(d.f.includes(p)?1:d.q.includes(p)?.5:0),0);
 const same=(a,b)=>a.length===b.length&&a.every(x=>b.includes(x));
 const hasAll=d=>sel.every(p=>d.f.includes(p));
 const hasSome=d=>sel.every(p=>d.f.includes(p)||d.q.includes(p));
-function colour(d){ if(sel.length) return hasAll(d)?"#263572":(hasSome(d)?"#8FB4D6":"#EDEFF1");
+function colour(d){ if(sel.length) return hasAll(d)?"#0C447C":(hasSome(d)?"#8FB4D6":"#EDEFF1");
   return SCALE[Math.round(d.k*2)]; }
 function grp(d,ps,lab){
   const f=ps.filter(p=>d.f.includes(p)),q=ps.filter(p=>d.q.includes(p));
@@ -491,7 +493,7 @@ function draw(){
     e.addEventListener('mousemove',ev=>{
       tip.innerHTML='<b>'+d.n+'</b>'+(sel.length?'<span class="k">Selected: '+sc(d,sel)+' of '+sel.length+'</span><br>':'')+
         '<span class="k">Addresses '+d.k+' of 9 principles</span>'+grp(d,CORE,'Core')+grp(d,OTHER,'Other')+
-        '<div style="margin-top:6px;color:#F2934E;font-size:11px">Click for the full profile →</div>';
+        '<div style="margin-top:6px;color:#C98A3C;font-size:11px">Click for the full profile →</div>';
       tip.style.display='block';
       const w=tip.offsetWidth,h=tip.offsetHeight;
       tip.style.left=Math.min(ev.clientX+14, innerWidth-w-10)+'px';
@@ -506,7 +508,7 @@ function draw(){
   const L=document.getElementById('maplegend'), many=sel.length>1;
   const ol=' &nbsp;&nbsp;<span class="ol"></span> at least 4 of 5 core principles';
   if(sel.length){
-    L.innerHTML='<i style="background:#263572"></i> '+(many?'addresses all selected':'fully')+' \u2014 <b>'+MAP.filter(hasAll).length+'</b>'+
+    L.innerHTML='<i style="background:#0C447C"></i> '+(many?'addresses all selected':'fully')+' \u2014 <b>'+MAP.filter(hasAll).length+'</b>'+
       ' &nbsp;&nbsp;<i style="background:#8FB4D6"></i> '+(many?'all at least partly':'partly')+' \u2014 <b>'+MAP.filter(d=>hasSome(d)&&!hasAll(d)).length+'</b>'+
       ' &nbsp;&nbsp;<i style="background:#EDEFF1"></i> '+(many?'missing one or more':'not addressed')+ol;
   } else {
