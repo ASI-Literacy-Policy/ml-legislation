@@ -390,6 +390,24 @@ h1,h2.page-title,.title,.ttl{font-family:'Source Serif 4',Georgia,serif!importan
 .asinav .navdd-m a[aria-current="page"]{font-weight:bold}
 @media(max-width:700px){.navdd-m{left:auto;right:-10px;transform:none}}
 </style>
+<style id="multisel">
+.mapctl{flex-direction:column;align-items:flex-start;gap:7px}
+.mapctl .row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.mapctl .rl{font:600 10px 'Source Sans 3',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--blue-mid);min-width:44px}
+.mapctl .hint{font-size:12px;color:#777;margin-left:4px}
+.usmap .cell.on19{box-shadow:inset 0 0 0 2px var(--amber)}
+.usmap .cell.on19:hover{box-shadow:inset 0 0 0 2px var(--amber),0 2px 10px rgba(12,68,124,.28)}
+.maplegend .ol{width:19px;height:13px;border-radius:2px;display:inline-block;background:#fff;box-shadow:inset 0 0 0 2px var(--amber)}
+#maptip .grp{margin-top:5px}#maptip .gl{color:#9FC0E0;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+#maptip li.pt{color:#B9C6D2}
+.top19{margin-top:2.2rem;padding-top:1.6rem;border-top:1px solid var(--gray-border)}
+.top19 h3{font-family:'Source Serif 4','Source Sans 3',-apple-system,Helvetica,Arial,sans-serif;font-size:18px;font-weight:600;color:var(--blue-deep);margin-bottom:.5rem}
+.top19 .plegend{margin:.8rem 0 1rem;padding:.6rem .9rem;border:1px solid var(--gray-border);border-radius:4px;font-size:13px;display:grid;gap:.35rem}
+.top19 .plegend dt{font-weight:700;color:#444}.top19 .plegend dd{margin:0;color:#666}
+.top19 .topst{list-style:none;padding:0;margin:.6rem 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:0 28px}
+.top19 .topst li{padding:6px 0;border-bottom:1px solid var(--gray-border);font-size:14px;color:#444}
+.top19 .topnote{font-size:13px;color:#777;margin-top:.9rem;max-width:none}
+</style>
 </head>
 <body>
 <header class="asibar">
@@ -407,12 +425,19 @@ h1,h2.page-title,.title,.ttl{font-family:'Source Serif 4',Georgia,serif!importan
 <section id="mapsec">
   <div class="section-kicker">AFT Resolution Alignment</div>
   <h2>Where the Principles Land</h2>
-  <p>Each square is a jurisdiction, placed roughly where it sits on the map and shaded by how far its enacted laws address the nine AFT early reading principles — a principle counts half where only some of its measures are met. Hover a square to see which ones, or click through to that jurisdiction’s profile in the dashboard. Select a principle to see the states whose laws speak to it.</p>
+  <p>Each square is a jurisdiction, placed roughly where it sits on the map and shaded by how far its enacted laws address the nine AFT early reading principles — a principle counts half where only some of its measures are met. Hover a square to see which ones, or click through to that jurisdiction’s profile in the dashboard. Select one or more principles, or a whole group, to see the states whose laws address all of them. States whose laws address at least four of the five core principles are outlined.</p>
 
   <div class="mapwrap">
     <div class="mapctl" id="mapctl"></div>
     <div class="usmap" id="usmap"></div>
     <div class="maplegend" id="maplegend"></div>
+  </div>
+  <div class="top19" id="core4">
+    <h3>States whose laws address at least four of the five core principles</h3>
+    <p>Nineteen states have enacted laws, from 2019 to 2025, that address at least four of the five core principles drawn from the AFT early reading resolution. They are outlined on the map above.</p>
+    <dl class="plegend"><div><dt>Core principles (5)</dt><dd>P2 Instruction aligned with literacy research · P3 Early screening and timely intervention · P5 Research-aligned teacher preparation · P6 Sustained professional learning and coaching · P7 Supported implementation (leader SoR knowledge)</dd></div><div><dt>Other principles (4)</dt><dd>P1 Strong early childhood foundations · P4 Equity for English learners · P8 Meaningful teacher participation · P9 Families engaged in children’s reading</dd></div></dl>
+    <ul class="topst"><li>Alabama</li><li>Arizona</li><li>California</li><li>Colorado</li><li>Connecticut</li><li>Florida</li><li>Idaho</li><li>Indiana</li><li>Kentucky</li><li>Louisiana</li><li>Michigan</li><li>Minnesota</li><li>New Mexico</li><li>Ohio</li><li>South Carolina</li><li>Utah</li><li>Virginia</li><li>West Virginia</li><li>Wisconsin</li></ul>
+    <p class="topnote">A principle counts as addressed when any enacted bill in the state addresses it, and as half where only some of its measures are met. Scores reflect the breadth of legislative language, not the quality of provisions, their implementation, or student outcomes. Mississippi, often cited for its reading gains, is not on the list; its foundational 2013 law predates the period covered.</p>
   </div>
 </section>
 <div id="maptip"></div>
@@ -425,25 +450,36 @@ h1,h2.page-title,.title,.ttl{font-family:'Source Serif 4',Georgia,serif!importan
 const MAP=[{"a":"AL","n":"Alabama","r":6,"c":6,"k":5.0,"f":[5,6,7,9],"q":[2,3],"b":13},{"a":"AK","n":"Alaska","r":0,"c":0,"k":3.5,"f":[4,9],"q":[2,3,6],"b":1},{"a":"AZ","n":"Arizona","r":5,"c":1,"k":6.0,"f":[1,4,5,6,7],"q":[2,3],"b":13},{"a":"AR","n":"Arkansas","r":5,"c":4,"k":4.5,"f":[3,5,6,9],"q":[2],"b":16},{"a":"CA","n":"California","r":4,"c":0,"k":7.5,"f":[1,3,4,5,6,7,9],"q":[2],"b":19},{"a":"CO","n":"Colorado","r":4,"c":2,"k":6.5,"f":[1,3,4,5,6,7],"q":[2],"b":15},{"a":"CT","n":"Connecticut","r":3,"c":9,"k":6.5,"f":[1,3,4,5,6,7],"q":[2],"b":14},{"a":"DE","n":"Delaware","r":4,"c":9,"k":6.0,"f":[1,3,4,5,8],"q":[2,6],"b":9},{"a":"DC","n":"District of Columbia","r":5,"c":8,"k":4.0,"f":[4,6,7],"q":[2,3],"b":4},{"a":"FL","n":"Florida","r":7,"c":8,"k":7.5,"f":[1,3,4,5,6,7,9],"q":[2],"b":30},{"a":"GA","n":"Georgia","r":6,"c":7,"k":4.5,"f":[2,4,5,6],"q":[3],"b":9},{"a":"HI","n":"Hawaii","r":7,"c":0,"k":0.0,"f":[],"q":[],"b":0},{"a":"ID","n":"Idaho","r":2,"c":1,"k":5.0,"f":[5,6,7,9],"q":[2,3],"b":10},{"a":"IL","n":"Illinois","r":2,"c":5,"k":4.0,"f":[2,4,5],"q":[3,6],"b":11},{"a":"IN","n":"Indiana","r":3,"c":5,"k":5.0,"f":[4,5,6,7],"q":[2,3],"b":19},{"a":"IA","n":"Iowa","r":3,"c":4,"k":3.5,"f":[4,5],"q":[2,3,6],"b":9},{"a":"KS","n":"Kansas","r":5,"c":3,"k":4.5,"f":[4,5,7],"q":[2,3,6],"b":7},{"a":"KY","n":"Kentucky","r":4,"c":5,"k":7.5,"f":[1,3,5,6,7,8,9],"q":[2],"b":15},{"a":"LA","n":"Louisiana","r":6,"c":4,"k":5.0,"f":[5,6,7,9],"q":[2,3],"b":22},{"a":"ME","n":"Maine","r":0,"c":10,"k":0.0,"f":[],"q":[],"b":2},{"a":"MD","n":"Maryland","r":4,"c":8,"k":6.0,"f":[1,5,6,8,9],"q":[2,3],"b":8},{"a":"MA","n":"Massachusetts","r":2,"c":10,"k":1.0,"f":[],"q":[2,3],"b":2},{"a":"MI","n":"Michigan","r":2,"c":7,"k":8.0,"f":[1,2,3,4,5,6,7,9],"q":[],"b":16},{"a":"MN","n":"Minnesota","r":2,"c":4,"k":7.5,"f":[1,3,4,5,6,7,9],"q":[2],"b":9},{"a":"MS","n":"Mississippi","r":6,"c":5,"k":3.0,"f":[1,5],"q":[2,6],"b":9},{"a":"MO","n":"Missouri","r":4,"c":4,"k":5.5,"f":[1,3,5,6,9],"q":[2],"b":9},{"a":"MT","n":"Montana","r":2,"c":2,"k":1.0,"f":[],"q":[2,3],"b":3},{"a":"NE","n":"Nebraska","r":4,"c":3,"k":3.0,"f":[6,9],"q":[2,3],"b":4},{"a":"NV","n":"Nevada","r":3,"c":1,"k":4.5,"f":[4,7,9],"q":[2,3,6],"b":11},{"a":"NH","n":"New Hampshire","r":1,"c":10,"k":1.0,"f":[],"q":[2,3],"b":2},{"a":"NJ","n":"New Jersey","r":3,"c":8,"k":3.5,"f":[4,7],"q":[2,3,6],"b":2},{"a":"NM","n":"New Mexico","r":5,"c":2,"k":5.0,"f":[3,4,5,7],"q":[2,6],"b":8},{"a":"NY","n":"New York","r":2,"c":8,"k":4.0,"f":[1,4,7],"q":[2,3],"b":4},{"a":"NC","n":"North Carolina","r":5,"c":6,"k":6.5,"f":[1,4,5,7,8],"q":[2,3,6],"b":7},{"a":"ND","n":"North Dakota","r":2,"c":3,"k":3.5,"f":[1,5],"q":[2,3,6],"b":4},{"a":"OH","n":"Ohio","r":3,"c":6,"k":6.0,"f":[4,5,6,7,8],"q":[2,3],"b":10},{"a":"OK","n":"Oklahoma","r":6,"c":3,"k":6.5,"f":[1,4,5,7,9],"q":[2,3,6],"b":13},{"a":"OR","n":"Oregon","r":3,"c":0,"k":3.5,"f":[4,7],"q":[2,3,6],"b":4},{"a":"PA","n":"Pennsylvania","r":3,"c":7,"k":6.0,"f":[1,4,5,6,9],"q":[2,3],"b":4},{"a":"RI","n":"Rhode Island","r":2,"c":9,"k":2.0,"f":[5],"q":[2,6],"b":3},{"a":"SC","n":"South Carolina","r":5,"c":7,"k":7.5,"f":[1,2,5,6,7,8,9],"q":[3],"b":3},{"a":"SD","n":"South Dakota","r":3,"c":3,"k":0.5,"f":[],"q":[2],"b":1},{"a":"TN","n":"Tennessee","r":5,"c":5,"k":3.5,"f":[5,7],"q":[2,3,6],"b":5},{"a":"TX","n":"Texas","r":7,"c":3,"k":5.5,"f":[1,4,7,8],"q":[2,3,6],"b":11},{"a":"UT","n":"Utah","r":4,"c":1,"k":6.0,"f":[1,5,6,7,9],"q":[2,3],"b":21},{"a":"VT","n":"Vermont","r":1,"c":9,"k":3.5,"f":[5,7],"q":[2,3,6],"b":3},{"a":"VA","n":"Virginia","r":4,"c":7,"k":6.0,"f":[4,5,6,7,9],"q":[2,3],"b":35},{"a":"WA","n":"Washington","r":2,"c":0,"k":2.0,"f":[4,7],"q":[],"b":6},{"a":"WV","n":"West Virginia","r":4,"c":6,"k":5.0,"f":[1,3,5,7],"q":[2,6],"b":3},{"a":"WI","n":"Wisconsin","r":2,"c":6,"k":5.0,"f":[1,5,6,7],"q":[2,3],"b":5},{"a":"WY","n":"Wyoming","r":3,"c":2,"k":1.0,"f":[],"q":[3,6],"b":3}];
 const PN=["Strong early childhood foundations","Instruction aligned with literacy research","Early screening and timely intervention","Equity for English learners","Research-aligned teacher preparation","Sustained professional learning and coaching","Supported implementation (leader SoR knowledge)","Meaningful teacher participation","Families engaged in children\u2019s reading"];
 const SCALE=["#F0F6FC", "#DCE5ED", "#CCD7E2", "#BDCAD7", "#AFBDCD", "#A1B2C3", "#94A6B9", "#879BB0", "#7B90A7", "#6E859E", "#627B95", "#56708C", "#4A6684", "#3F5C7B", "#335273", "#28486A", "#1C3E62", "#11355A", "#062B52"];
-let sel=0;
+const CORE=[2,3,5,6,7],OTHER=[1,4,8,9];
+let sel=[];
 const tip=document.getElementById('maptip');
-function colour(d){ if(sel) return d.f.includes(sel)?"#263572":(d.q.includes(sel)?"#8FB4D6":"#EDEFF1");
+const sc=(d,ps)=>ps.reduce((s,p)=>s+(d.f.includes(p)?1:d.q.includes(p)?.5:0),0);
+const same=(a,b)=>a.length===b.length&&a.every(x=>b.includes(x));
+const hasAll=d=>sel.every(p=>d.f.includes(p));
+const hasSome=d=>sel.every(p=>d.f.includes(p)||d.q.includes(p));
+function colour(d){ if(sel.length) return hasAll(d)?"#263572":(hasSome(d)?"#8FB4D6":"#EDEFF1");
   return SCALE[Math.round(d.k*2)]; }
+function grp(d,ps,lab){
+  const f=ps.filter(p=>d.f.includes(p)),q=ps.filter(p=>d.q.includes(p));
+  if(!f.length&&!q.length) return '<div class="grp"><span class="gl">'+lab+' (0 of '+ps.length+')</span></div>';
+  return '<div class="grp"><span class="gl">'+lab+' ('+sc(d,ps)+' of '+ps.length+')</span><ul>'+
+    f.map(p=>'<li>'+p+'. '+PN[p-1]+'</li>').join('')+q.map(p=>'<li class="pt">'+p+'. '+PN[p-1]+' (partly)</li>').join('')+'</ul></div>';
+}
 function draw(){
   const g=document.getElementById('usmap'); g.innerHTML='';
   MAP.forEach(d=>{
     const e=document.createElement('a');
     e.href='state.html?s='+d.a;
-    e.className='cell'; e.style.gridRow=d.r+1; e.style.gridColumn=d.c+1;
+    e.className='cell'+(sc(d,CORE)>=4?' on19':''); e.style.gridRow=d.r+1; e.style.gridColumn=d.c+1;
     e.style.background=colour(d);
-    const dark = sel ? d.f.includes(sel) : d.k>=4;
+    const dark = sel.length ? hasAll(d) : d.k>=4;
     e.style.color = dark ? '#fff' : '#51606E';
     e.textContent=d.a;
+    e.setAttribute('aria-label',d.n+': addresses '+d.k+' of 9 principles, '+sc(d,CORE)+' of 5 core');
     e.addEventListener('mousemove',ev=>{
-      tip.innerHTML='<b>'+d.n+'</b><span class="k">'+d.f.length+' fully'+(d.q.length?', '+d.q.length+' partly':'')+' of 9</span>'+
-        (d.f.length? '<ul>'+d.f.map(p=>'<li>'+p+'. '+PN[p-1]+'</li>').join('')+'</ul>':'')+
-        (d.q.length? '<div class="part">Partly \u2014 '+d.q.map(p=>'P'+p).join(', ')+'</div>':'')+
-        (!d.f.length&&!d.q.length? '<div class="none">No principle addressed</div>':'')+'<div style="margin-top:6px;color:#F2934E;font-size:11px">Click for the full profile →</div>';
+      tip.innerHTML='<b>'+d.n+'</b>'+(sel.length?'<span class="k">Selected: '+sc(d,sel)+' of '+sel.length+'</span><br>':'')+
+        '<span class="k">Addresses '+d.k+' of 9 principles</span>'+grp(d,CORE,'Core')+grp(d,OTHER,'Other')+
+        '<div style="margin-top:6px;color:#F2934E;font-size:11px">Click for the full profile →</div>';
       tip.style.display='block';
       const w=tip.offsetWidth,h=tip.offsetHeight;
       tip.style.left=Math.min(ev.clientX+14, innerWidth-w-10)+'px';
@@ -452,18 +488,29 @@ function draw(){
     e.addEventListener('mouseleave',()=>tip.style.display='none');
     g.appendChild(e);
   });
-  document.querySelectorAll('#mapctl button').forEach(b=>b.classList.toggle('on', +b.dataset.p===sel));
-  const L=document.getElementById('maplegend');
-  if(sel){
-    L.innerHTML='<i style="background:#263572"></i> fully \u2014 <b>'+MAP.filter(d=>d.f.includes(sel)).length+'</b>'+' &nbsp;&nbsp;<i style="background:#8FB4D6"></i> partly \u2014 <b>'+MAP.filter(d=>d.q.includes(sel)).length+'</b>'+' &nbsp;&nbsp;<i style="background:#EDEFF1"></i> not addressed';
+  document.querySelectorAll('#mapctl button').forEach(b=>{const v=b.dataset.p;
+    const on = v==='all'?!sel.length : v==='core'?same(sel,CORE) : v==='other'?same(sel,OTHER) : sel.includes(+v);
+    b.classList.toggle('on',on); b.setAttribute('aria-pressed',on);});
+  const L=document.getElementById('maplegend'), many=sel.length>1;
+  const ol=' &nbsp;&nbsp;<span class="ol"></span> at least 4 of 5 core principles';
+  if(sel.length){
+    L.innerHTML='<i style="background:#263572"></i> '+(many?'addresses all selected':'fully')+' \u2014 <b>'+MAP.filter(hasAll).length+'</b>'+
+      ' &nbsp;&nbsp;<i style="background:#8FB4D6"></i> '+(many?'all at least partly':'partly')+' \u2014 <b>'+MAP.filter(d=>hasSome(d)&&!hasAll(d)).length+'</b>'+
+      ' &nbsp;&nbsp;<i style="background:#EDEFF1"></i> '+(many?'missing one or more':'not addressed')+ol;
   } else {
     L.innerHTML='<span>Principles addressed</span>'+SCALE.map((c,i)=>'<i style="background:'+c+'" title="'+i+'"></i>').join('')+
-      '<span>none &rarr; all nine &nbsp;(a principle counts half where only some of its measures are met)</span>';
+      '<span>none &rarr; all nine &nbsp;(a principle counts half where only some of its measures are met)</span>'+ol;
   }
 }
-document.getElementById('mapctl').innerHTML='<button class="on" data-p="0">All principles</button>'+
-  PN.map((n,i)=>'<button data-p="'+(i+1)+'" title="'+n+'">P'+(i+1)+'</button>').join('');
-document.querySelectorAll('#mapctl button').forEach(b=>b.addEventListener('click',()=>{sel=+b.dataset.p;draw();}));
+const btn=(v,t,ti)=>'<button type="button" data-p="'+v+'"'+(ti?' title="'+ti+'"':'')+'>'+t+'</button>';
+document.getElementById('mapctl').innerHTML=
+  '<div class="row">'+btn('all','All principles')+'<span class="hint">Select one or more principles to show the states whose laws address all of them.</span></div>'+
+  '<div class="row"><span class="rl">Core</span>'+btn('core','All core')+CORE.map(p=>btn(p,'P'+p,PN[p-1])).join('')+'</div>'+
+  '<div class="row"><span class="rl">Other</span>'+btn('other','All other')+OTHER.map(p=>btn(p,'P'+p,PN[p-1])).join('')+'</div>';
+document.querySelectorAll('#mapctl button').forEach(b=>b.addEventListener('click',()=>{const v=b.dataset.p;
+  if(v==='all') sel=[]; else if(v==='core') sel=same(sel,CORE)?[]:CORE.slice(); else if(v==='other') sel=same(sel,OTHER)?[]:OTHER.slice();
+  else { const p=+v,i=sel.indexOf(p); if(i>=0) sel.splice(i,1); else sel.push(p); }
+  draw();}));
 draw();
 </script>
 <script id="navdd-js">document.querySelectorAll('.navdd-b').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var d=b.parentNode,o=d.classList.toggle('open');b.setAttribute('aria-expanded',o)})});document.addEventListener('click',function(){document.querySelectorAll('.navdd.open').forEach(function(d){d.classList.remove('open');d.querySelector('.navdd-b').setAttribute('aria-expanded','false')})});</script>
